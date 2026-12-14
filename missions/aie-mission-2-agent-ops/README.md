@@ -43,6 +43,7 @@ Each folder has:
 ## Build checklist
 
 - [ ] Agent graph in LangGraph: state, nodes, conditional edges, memory (`src/agent.py`)
+- [ ] Check policy using your Mission 1 RAG chatbot (or the policy file in your domain folder)
 - [ ] Expose the tools through your own MCP server (`src/mcp_server.py`)
 - [ ] Human-in-the-loop when confidence is below 0.85 or the action is irreversible
 - [ ] Measure: % auto-resolved and % of risky tickets correctly escalated (aim for close to 100%)

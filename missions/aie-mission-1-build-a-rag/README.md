@@ -35,6 +35,8 @@ Each folder has:
 | `roles.yaml` | 5 roles and the departments each one can see |
 | `eval_questions.csv` | 60 questions: 50 answerable, 6 access-denied, 4 out of scope |
 
+Prefer the free Codebasics RAG + RBAC challenge as your dataset and brief? It works the same way with this kit: https://bit.ly/47SttUq
+
 ## Build checklist
 
 - [ ] Ingestion: chunk, embed and store in a vector DB (`src/ingest.py`)
