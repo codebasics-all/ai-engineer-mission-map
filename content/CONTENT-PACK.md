@@ -1,6 +1,6 @@
 # AI Engineer Mission Map: content pack
 
-Version 2026.12.14.0830 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.14.0831 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
