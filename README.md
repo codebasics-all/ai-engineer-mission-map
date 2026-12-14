@@ -51,3 +51,9 @@ Edit `content/mission-map.yaml` on GitHub and commit. A GitHub job checks it and
 
 ### Public access
 The page reads this repo through `raw.githubusercontent.com`, which only works for a **public** repo. Keep it public (or move it to the public Codebasics org) before sharing the page.
+
+## For the team
+- Edit content: `content/mission-map.yaml` (see `content/HOW-TO-EDIT.md`).
+- Page code: `page/` (build with `cd page && npm install && cd .. && python page/build.py`; the Build Action does this for you).
+- Change log for Dhaval: `docs/Mission Map changes.html` (source `docs/changes.py`).
+- Prompt to continue this work with Claude: `docs/PROMPT-FOR-CLAUDE.md`.
