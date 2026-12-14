@@ -1,6 +1,6 @@
 # AI Engineer Mission Map: content pack
 
-Version 2026.12.14.0831 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.14.0851 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
@@ -102,7 +102,7 @@ Focus: GROUP BY and joins, Using a database from Python
 
 Done when: Store your LLM app's chat history in SQLite and answer 3 questions about it with SQL.
 
-### CS fundamentals: OOP, databases, operating systems and networking  (6 h, skill: none, id: `csfund`)
+### CS fundamentals: OOP, databases, operating systems and networking  (6 h, skill: cs, id: `csfund`)
 
 Companies now pay engineers to debug, secure and scale AI-written code. That needs the basics: OOP, how databases work, processes and memory, and how the web works. Product-company interviews still ask them.
 
@@ -115,7 +115,7 @@ Focus: Indexes and transactions, Processes vs threads, HTTP and DNS
 
 Done when: Explain processes vs threads, a database index, and what happens when you open a URL, in 3 lines each, out loud.
 
-### Coding with AI agents: Claude Code and Cursor  (3 h, skill: none, id: `aicoding`)
+### Coding with AI agents: Claude Code and Cursor  (3 h, skill: genai, id: `aicoding`)
 
 Half of an engineer's day is now describing work to coding agents and reviewing what they write. Use them well, and never ship code you cannot explain.
 
@@ -279,7 +279,7 @@ Build:
 
 ## Phase 4: Machine learning that still matters
 
-### Pandas and just-enough statistics  (4 h, skill: sql, id: `data`)
+### Pandas and just-enough statistics  (4 h, skill: stats, id: `data`)
 
 You need clean data and enough statistics to know when a model's numbers are lying to you. You learned SQL in Phase 1; here you use it on real data.
 
@@ -476,7 +476,7 @@ Focus: One number in every bullet
 
 Done when: A one-page resume with one quantified bullet per project, and a LinkedIn post for every project you shipped.
 
-### AI system design and DSA interviews  (8 h, skill: dsa, id: `interview`)
+### AI system design and DSA interviews  (8 h, skill: none, id: `interview`)
 
 Interviews test how you would build a RAG or agent system, coding basics, and how well you tell the story of each project.
 

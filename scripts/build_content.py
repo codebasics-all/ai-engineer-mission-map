@@ -8,7 +8,7 @@ import json, re, sys, datetime, os
 import yaml
 
 SRC, OUT, PACK = "content/mission-map.yaml", "content/mission-map.json", "content/CONTENT-PACK.md"
-SKILLS = {"python", "dsa", "git", "sql", "stats", "ml", "genai", "llm", "web", "cloud", "comms"}
+SKILLS = {"python", "dsa", "cs", "git", "sql", "stats", "ml", "genai", "llm", "web", "cloud", "comms"}
 TYPES = {"video", "course", "docs", "article", "tool"}
 STAGES = {"student", "fresher", "tech", "data", "nontech", "break"}
 TS = re.compile(r"^(\d+:)?\d{1,2}:\d{2}$")

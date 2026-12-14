@@ -133,13 +133,16 @@ skill_map:
 audience:
   intro: 'The core is the same for both: LLMs, Python, RAG and machine learning. The difference is how much production depth is expected.'
   rows:
-    - who: Fresher (0 to 2 years)
-      deep: Python, LLMs, RAG, ML fundamentals, one solid agent project
-      light: Kubernetes and MLOps. Fewer junior posts require cloud, though one live deployment still sets you apart.
-    - who: Experienced (6+ years)
-      deep: Agents, cloud, CI/CD, MLOps, AI system design
-      light: DSA drills. Spend that time on system design and production stories.
-  tip: If you already code professionally, skim Phase 1 and Phase 4 and spend your time on Phases 2, 3 and 5.
+    - who: Student or fresher (0 to 2 years)
+      deep: Python, CS fundamentals, LLMs, RAG, one solid agent project. DSA if you target big product companies.
+      light: Kubernetes and MLOps. Fewer junior posts ask for them, though one live deployment still sets you apart.
+    - who: Software engineer
+      deep: LLMs, RAG, agents, evaluation and cost, AI system design
+      light: 'Python, Git, SQL and CS basics: skim them. Keep DSA only if you target big product companies.'
+    - who: Data analyst or scientist
+      deep: APIs, agents, cloud and deployment, AI system design
+      light: 'Pandas, statistics and classical ML: skim them. You know most of Phase 4.'
+  tip: Software engineers and data professionals skim Phases 1 and 4 automatically when they pick their role in Customize. Set your skill levels to skip even more.
 specializations:
   - name: Deep learning and PyTorch
     when: You want to understand or train models, not just call them
@@ -512,7 +515,7 @@ blocks:
   - id: csfund
     phase: 1
     hours: 6
-    skill: null
+    skill: cs
     for_stages:
       - student
       - fresher
@@ -551,7 +554,7 @@ blocks:
   - id: aicoding
     phase: 1
     hours: 3
-    skill: null
+    skill: genai
     name: 'Coding with AI agents: Claude Code and Cursor'
     why: Half of an engineer's day is now describing work to coding agents and reviewing what they write. Use them well, and never ship code you cannot explain.
     topics:
@@ -912,7 +915,7 @@ blocks:
   - id: data
     phase: 4
     hours: 4
-    skill: sql
+    skill: stats
     name: Pandas and just-enough statistics
     why: You need clean data and enough statistics to know when a model's numbers are lying to you. You learned SQL in Phase 1; here you use it on real data.
     topics:
@@ -1340,7 +1343,7 @@ blocks:
   - id: interview
     phase: 7
     hours: 8
-    skill: dsa
+    skill: null
     name: AI system design and DSA interviews
     why: Interviews test how you would build a RAG or agent system, coding basics, and how well you tell the story of each project.
     topics:
