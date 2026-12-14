@@ -2,7 +2,7 @@
 
 **From answers to actions.** Build an agent that reads support tickets, looks up the record, checks policy and either resolves the ticket or hands it to a human.
 
-> Learn first: the **Learn** weeks before Mission 2 in your Mission Map (APIs & FastAPI, Agents & MCP basics).
+> Learn first: **Phase 3: APIs and AI agents** in your Mission Map (FastAPI, tool calling, LangGraph, MCP, guardrails, evaluation, observability).
 > Time: about 30 hours. Reuses your Mission 1 RAG for policy questions.
 
 ## The brief
@@ -48,6 +48,7 @@ Each folder has:
 - [ ] Measure: % auto-resolved and % of risky tickets correctly escalated (aim for close to 100%)
 
 **Stretch:** split it into a multi-agent system (triage agent + resolution agent) and compare results with the single agent.
+- [ ] Trace every run with LangSmith or Langfuse
 
 ## Run it
 
@@ -61,10 +62,13 @@ python src/evaluate.py --limit 100       # terminal 2, once your agent works
 
 ## Learn just enough, in this order
 
-1. Agentic AI with LangGraph (Codebasics): https://www.youtube.com/watch?v=CnXdddeZ4tQ
-2. Build your MCP server: https://youtu.be/jLM6n4mdRuA
-3. CrewAI tutorial: https://www.youtube.com/watch?v=G42J2MSKyc8
-4. LangChain Academy, LangGraph: https://academy.langchain.com/
+1. FastAPI tutorial: https://bit.ly/497p6Ex and Pydantic docs: https://docs.pydantic.dev/
+2. Agentic AI crash course using LangChain: https://youtu.be/D74el9mvNak
+3. What is MCP?: https://youtu.be/tzrwxLNHtRY and Build your MCP server: https://youtu.be/jLM6n4mdRuA
+4. Build agents that don't break, harness engineering explained: https://youtu.be/T4Xjplt-ZKs
+5. JEV explained in 17 minutes, with code: https://youtu.be/_yD790y_gq4
+6. LangGraph tutorial: https://www.youtube.com/watch?v=CnXdddeZ4tQ
+7. Optional: CrewAI tutorial: https://www.youtube.com/watch?v=G42J2MSKyc8
 
 ## Ship, show, prove
 

@@ -63,19 +63,27 @@ def main():
     if d.get("map") != "ai-engineer":
         err("map", "must be ai-engineer")
     ids = set()
-    phases = {int(k): v for k, v in (d.get("phases") or {}).items()}
-    if sorted(phases) != [1, 2, 3, 4, 5]:
-        err("phases", "need names for phases 1 to 5")
+    plist = d.get("phases") or []
+    phases = {}
+    for p in plist:
+        if not isinstance(p, dict) or "id" not in p or not p.get("name"):
+            err("phases", "each phase needs an id and a name"); continue
+        if p["id"] in phases:
+            err("phases", f"phase id {p['id']} is used twice")
+        phases[p["id"]] = p
+    linked = [p.get("mission") for p in plist if isinstance(p, dict) and p.get("mission")]
+    if sorted(linked) != ["M1", "M2", "M3", "M4"]:
+        err("phases", f"missions M1 to M4 must each close exactly one phase, got {linked}")
     for b in d.get("blocks") or []:
         w = f"block '{b.get('id', '?')}'"
         for k in ("id", "name", "phase", "hours", "why", "links"):
-            if not b.get(k):
+            if b.get(k) in (None, "", []):
                 err(w, f"missing '{k}'")
         if b.get("id") in ids:
             err(w, "id is used twice")
         ids.add(b.get("id"))
-        if b.get("phase") not in (1, 2, 3, 4, 5):
-            err(w, "phase must be 1 to 5")
+        if b.get("phase") not in phases:
+            err(w, f"phase must be one of the phase ids {sorted(phases)}")
         if not isinstance(b.get("hours"), (int, float)) or b.get("hours", 0) <= 0:
             err(w, "hours must be a number above 0")
         if b.get("skill") and b["skill"] not in SKILLS:
@@ -105,7 +113,6 @@ def main():
     now = datetime.datetime.now(datetime.timezone.utc)
     d["version"] = os.environ.get("MM_VERSION") or now.strftime("%Y.%m.%d.%H%M")
     d["updated"] = f"{now.day} {now.strftime('%b %Y')}"
-    d["phases"] = {str(k): v for k, v in phases.items()}
     json.dump(d, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     write_pack(d)
     print(f"OK. Published version {d['version']}: {len(d['blocks'])} learning blocks, {sum(b['hours'] for b in d['blocks'])} hours, {len(d['missions'])} missions.")
@@ -113,8 +120,10 @@ def main():
 def write_pack(d):
     L = [f"# AI Engineer Mission Map: content pack", "",
          f"Version {d['version']} · {d['updated']} · generated from `content/mission-map.yaml`. Edit the YAML, not this file.", ""]
-    for p in range(1, 6):
-        L += [f"## Phase {p}: {d['phases'][str(p)]}", ""]
+    ms = {m["code"]: m for m in d["missions"]}
+    for ph in d["phases"]:
+        p = ph["id"]
+        L += [f"## {ph['name']}" + (" (optional)" if ph.get("optional") else ""), ""] + ([ph["note"], ""] if ph.get("note") else [])
         for b in [b for b in d["blocks"] if b["phase"] == p]:
             L += [f"### {b['name']}  ({b['hours']} h, skill: {b.get('skill') or 'none'}, id: `{b['id']}`)", "", b["why"], ""]
             if b.get("focus"):
@@ -125,9 +134,10 @@ def write_pack(d):
                     sk = f" · skip at level {c['skip_if']}+" + (f" in {c['skill']}" if c.get("skill") else "") if c.get("skip_if") else " · always watch"
                     L.append(f"  - {c['at']} {c['title']}{sk}")
             L += ["", f"Done when: {b.get('task', '')}", ""]
-        if p <= 4:
-            m = d["missions"][p - 1]
-            L += [f"### Mission {p}: {m['title']} ({m['hours']} h)", "", m["scenario"], "", "Build:"] + [f"- {x}" for x in m["build"]] + [""]
+        if ph.get("mission"):
+            m = ms[ph["mission"]]
+            L += [f"### Build: Mission {m['code'][1]}: {m['title']} ({m['hours']} h)", "", m["scenario"], "", "Build:"] + [f"- {x}" for x in m["build"]] + [""]
+    L += ["## Optional specializations", ""] + [f"- **{x['name']}**: {x['when']}. " + ", ".join(f"[{l['title']}]({l['url']})" for l in x["links"]) for x in d.get("specializations") or []] + [""]
     L += ["## What 1,000 job posts map to (skill_map)", ""] + [f"- {k} → {v}" for k, v in d["skill_map"].items()]
     open(PACK, "w", encoding="utf-8").write("\n".join(L) + "\n")
 

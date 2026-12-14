@@ -2,7 +2,7 @@
 
 **Chat with company documents, safely.** Build a RAG chatbot that answers with citations and respects who is allowed to see what.
 
-> Learn first: the **Learn** weeks before Mission 1 in your Mission Map (Python, Git, LLM building blocks).
+> Learn first: **Phase 1: Foundations** and **Phase 2: RAG** in your Mission Map (Python, Git, how LLMs work, embeddings, vector databases, retrieval).
 > Time: about 30 hours.
 
 ## The brief
@@ -41,7 +41,8 @@ Each folder has:
 - [ ] Retrieval with citations and an honest "I don't know" (`src/retrieve.py`)
 - [ ] Role-based access filter on retrieval, not after it
 - [ ] Chat UI in Streamlit (`src/app.py`, done for you)
-- [ ] Score yourself with `python src/evaluate.py` and put the score in your README
+- [ ] Score your chatbot on at least 20 test questions with expected answers (`python src/evaluate.py` has 50 to start from) and put the score in your README
+- [ ] Post it on LinkedIn with a 2-minute demo video
 
 **Stretch:** add hybrid search (BM25 + vectors) and a re-ranker. Show the before and after scores.
 
@@ -59,12 +60,11 @@ streamlit run src/app.py
 
 ## Learn just enough, in this order
 
-1. AI in 30 Days: RAG, chunking, vector DBs: https://codebasics.io/ai-in-30-days#software-engineer
-2. Gen AI crash course, RAG section: https://bit.ly/3Fn7Zoh
-3. Chroma: getting started: https://docs.trychroma.com/
-4. Codebasics RAG + RBAC challenge: https://bit.ly/47SttUq
-
-Rules: build first, use AI as a tutor (not an answer key), and find and fix 3 issues in any AI-written code before you commit it.
+1. RAG explained: all about retrieval augmented generation: https://youtu.be/dDkynerzV-Q
+2. Agentic AI crash course, hands-on Gen AI and LangChain sections: https://youtu.be/D74el9mvNak
+3. Gen AI project playlist: https://bit.ly/4ilzEnX
+4. Chroma docs: https://docs.trychroma.com/
+5. Codebasics RAG + RBAC challenge (dataset and brief): https://bit.ly/47SttUq
 
 ## Ship, show, prove
 

@@ -2,7 +2,7 @@
 
 **Regex + ML + LLM, used wisely.** Calling an LLM for every log line costs a fortune. Build a classifier that uses the cheapest tool that is good enough for each line.
 
-> Learn first: the **Learn** weeks before Mission 3 in your Mission Map (Pandas & SQL, Math & stats intuition, ML foundations).
+> Learn first: **Phase 4: Machine learning that still matters** in your Mission Map (Pandas, SQL, just-enough statistics, the ML workflow, evaluation).
 > Time: about 30 hours.
 
 ## The brief
@@ -60,8 +60,9 @@ python src/evaluate.py --file rare_cases_500.csv --limit 500
 ## Learn just enough, in this order
 
 1. Log classification project (Codebasics): https://bit.ly/4hu5EoL
-2. NLP playlist: https://bit.ly/3XnjfEZ
-3. MLflow tutorial: https://www.youtube.com/watch?v=6ngxBkx05Fs
+2. Machine learning full course for beginners: https://youtu.be/SkvBO4ROl3Q
+3. Feature engineering playlist: https://bit.ly/3IFa3Yf
+4. MLflow tutorial: https://www.youtube.com/watch?v=6ngxBkx05Fs
 
 ## Ship, show, prove
 

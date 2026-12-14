@@ -2,7 +2,7 @@
 
 **Live, monitored, on the cloud.** Demos do not get offers; production does. Take your Mission 1 to 3 work live with Docker, CI/CD and monitoring, and make your first open-source pull request.
 
-> Learn first: the **Learn** weeks before Mission 4 in your Mission Map (Docker & cloud essentials, AI security).
+> Learn first: **Phase 5: Ship it** in your Mission Map (Docker, CI/CD with GitHub Actions, one cloud, MLOps, AI system design).
 > Time: about 24 hours.
 
 ## What is done for you
@@ -21,7 +21,7 @@
 
 ## Build checklist
 
-- [ ] Plug your best mission into `app/model.py`
+- [ ] Plug your Phase 3 agent (Mission 2), or your best mission, into `app/model.py`
 - [ ] Containerise with Docker and push to a registry
 - [ ] CI/CD with GitHub Actions: lint, test, build, deploy
 - [ ] Deploy on Azure or AWS with a public URL
@@ -45,10 +45,12 @@ docker compose up --build               # same thing, in a container
 
 ## Learn just enough, in this order
 
-1. Docker tutorial: https://bit.ly/3uCNpeE
-2. What is MLOps: https://bit.ly/3R4uGA0
-3. GitHub Actions docs: https://docs.github.com/actions
-4. Good first issues on GitHub: https://github.com/topics/good-first-issue
+1. Docker tutorial for beginners: https://youtu.be/_YEUMen_khg
+2. AI system design tutorial: https://youtu.be/S6jy0T85DFs
+3. What is MLOps?: https://bit.ly/3R4uGA0 and MLflow tutorial: https://www.youtube.com/watch?v=6ngxBkx05Fs
+4. GitHub Actions docs: https://docs.github.com/actions
+5. Microsoft Learn, Azure training: https://learn.microsoft.com/training/azure/
+6. Good first issues on GitHub: https://github.com/topics/good-first-issue
 
 ## Ship, show, prove
 

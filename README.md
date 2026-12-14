@@ -20,7 +20,7 @@ No job guarantee. This map builds real skills and proof of work.
 |---|---|
 | `download/` | The offline page and the starter Excel tracker |
 | `missions/` | The 4 mission kits: brief, starter code, data for 6 industries, tests |
-| `content/mission-map.yaml` | Everything on the page, in one file the team edits: learning blocks, video chapters, missions, cohort box |
+| `content/mission-map.yaml` | Everything in the mission map, built from Dhaval's AI Engineer Roadmap 2027, in one file the team edits: learning blocks, video chapters, missions, cohort box |
 | `content/mission-map.json` | Built automatically from the YAML. The page reads this |
 | `data/job-pulse.json` | Tech and core skills the latest 1,000 AI engineer jobs ask for, refreshed every Monday |
 | `data/ai-engineer-jobs.csv` | The job list behind the pulse: title, company, location, source, date, link, skills |
