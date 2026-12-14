@@ -54,6 +54,7 @@ Need more data, for example to test speed? Run `python scripts/make_data.py --do
 - [ ] Build the CRUD endpoints in `src/main.py`: list (filter by status, newest first), get one, create, update status, delete
 - [ ] Write the 3 reports in plain SQL: `/reports/daily`, `/reports/top`, `/reports/attention`
 - [ ] Make every test pass: `python -m pytest -q`
+- [ ] Try every endpoint by hand on the `/docs` page or in Postman
 - [ ] Push to GitHub with a README a recruiter can run in 5 minutes
 - [ ] Post it on LinkedIn with a 1-minute demo of the API docs page
 
@@ -70,6 +71,8 @@ python src/load_data.py
 uvicorn main:app --reload --app-dir src
 # open http://127.0.0.1:8000/docs
 ```
+
+There is no UI to build in this mission. Test your endpoints on the `/docs` page FastAPI gives you, or in [Postman](https://www.postman.com/downloads/) (free): send a GET to `http://127.0.0.1:8000/health` to start, then try each endpoint. Save your requests as a Postman collection and add it to your repo, so a recruiter can try your API in one click.
 
 ## Learn just enough, in this order
 
