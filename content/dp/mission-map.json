@@ -23,7 +23,7 @@
    "M3",
    "M4"
   ],
-  "built": "2026-12-14T20:47:42Z"
+  "built": "2026-12-14T21:02:45Z"
  },
  "four_things": {
   "title": "The market is competitive.",
@@ -300,11 +300,6 @@
        "title": "Operating Systems: Three Easy Pieces (free book)",
        "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
        "type": "book"
-      },
-      {
-       "title": "High Performance Browser Networking (free book)",
-       "url": "https://hpbn.co/",
-       "type": "book"
       }
      ],
      "practice": "Explain processes vs threads, a database index, and what happens when you open a URL, in 3 lines each, out loud."
@@ -487,10 +482,31 @@
    "fast_track": "Already built a RAG with citations? Skim the topics, do Advanced RAG, then build.",
    "topics": [
     {
+     "id": "aibasics",
+     "name": "AI basics: the AI landscape",
+     "skill": "llm",
+     "learn_hours": 2,
+     "subtopics": [
+      "What AI, machine learning and deep learning are, and how they fit inside each other",
+      "Classical ML vs deep learning, and where classical ML still wins",
+      "Generative AI and large language models",
+      "AI agents and agentic AI",
+      "What an AI engineer does with all of this"
+     ],
+     "resources": [
+      {
+       "title": "AI basics in one video (how ML, deep learning, Gen AI and agentic AI fit together)",
+       "url": "https://www.youtube.com/watch?v=VGFpV3Qj4as",
+       "type": "video"
+      }
+     ],
+     "practice": "Draw the AI family tree from memory (AI, ML, deep learning, Gen AI, LLMs, agents) and explain to a friend where each one is used."
+    },
+    {
      "id": "llm",
      "name": "How LLMs work, prompting and model APIs",
      "skill": "llm",
-     "learn_hours": 7,
+     "learn_hours": 6,
      "subtopics": [
       "Tokens, embeddings, the transformer intuition",
       "Temperature and reasoning models",
@@ -498,11 +514,6 @@
       "Calling OpenAI, Claude or Gemini from Python"
      ],
      "resources": [
-      {
-       "title": "AI basics in one video (how ML, deep learning, Gen AI and agentic AI fit together)",
-       "url": "https://www.youtube.com/watch?v=VGFpV3Qj4as",
-       "type": "video"
-      },
       {
        "title": "Agentic AI crash course (Gen AI basics, hands-on)",
        "url": "https://youtu.be/D74el9mvNak",
@@ -959,6 +970,11 @@
        "title": "LinkedIn and ATS resume checklists (Codebasics)",
        "url": "https://codebasics.io/resources/ai-engineer-roadmap-2026",
        "type": "tool"
+      },
+      {
+       "title": "AI prompt: rewrite my resume",
+       "type": "prompt",
+       "text": "Here is my resume and the READMEs of my 5 projects. Rewrite my resume as one page for an AI engineer role, with one number in each project bullet. No buzzwords."
       }
      ],
      "practice": "Finish the resume and get it reviewed by 2 people."
@@ -1019,6 +1035,36 @@
        "title": "AI engineer jobs on LinkedIn",
        "url": "https://www.linkedin.com/jobs/search/?keywords=AI%20Engineer",
        "type": "tool"
+      },
+      {
+       "title": "Cold email templates for job seekers (Hunter)",
+       "url": "https://hunter.io/templates/networking/job",
+       "type": "tool"
+      },
+      {
+       "title": "How to ace a cold email, according to hiring experts (CNBC)",
+       "url": "https://www.cnbc.com/2023/07/03/how-to-ace-a-cold-email-according-to-hiring-experts.html",
+       "type": "article"
+      },
+      {
+       "title": "Email templates for hiring managers (Workable)",
+       "url": "https://resources.workable.com/career-center/4-templates-for-emails-to-hiring-managers/",
+       "type": "article"
+      },
+      {
+       "title": "How to use your network to get a job, with a referral note example",
+       "url": "https://dev.to/launchdarkly/how-to-use-your-network-to-get-a-job-4j08",
+       "type": "article"
+      },
+      {
+       "title": "Codebasics Discord (ask for referrals)",
+       "url": "https://discord.gg/r42Kbuk",
+       "type": "tool"
+      },
+      {
+       "title": "AI prompt: cold email, LinkedIn note and call script",
+       "type": "prompt",
+       "text": "Here is a job post and my best project. Write a cold email to the hiring manager: a specific subject line and 4 short lines (who I am, why this company, one project link, a small ask). Then a 40-word LinkedIn version and a 60-second cold call script. Plain words, no flattery."
       }
      ],
      "practice": "Send 10 matched applications and 5 cold emails this week, and track every one."
@@ -1069,15 +1115,47 @@
    "who": "Everyone",
    "weekly_hours": 1,
    "tasks": [
-    "Comment meaningfully on 3 AI posts",
+    "Week 1: set up your profile with the LinkedIn checklist and join a study group of 5 on Discord",
+    "Send 5 personal connection notes a week. Give before you ask",
+    "Comment meaningfully on 3 AI posts a week",
     "Post every mission you ship",
     "Answer questions on the Codebasics Discord"
    ],
    "resources": [
     {
-     "title": "Codebasics Discord",
+     "title": "LinkedIn and ATS resume checklists (Codebasics)",
+     "url": "https://codebasics.io/resources/ai-engineer-roadmap-2026",
+     "type": "tool"
+    },
+    {
+     "title": "Codebasics Discord: find a study group partner",
      "url": "https://discord.gg/r42Kbuk",
      "type": "tool"
+    },
+    {
+     "title": "How to build a professional network as a student or new grad (Harvard)",
+     "url": "https://careerservices.fas.harvard.edu/blog/2025/12/01/building-a-professional-network-in-a-digital-world-a-guide-for-college-students-and-new-grads/",
+     "type": "article"
+    },
+    {
+     "title": "Developer communities: long-term and short-term networking strategy (freeCodeCamp)",
+     "url": "https://www.freecodecamp.org/news/developer-community-guide/",
+     "type": "article"
+    },
+    {
+     "title": "How to build a tech network when you know no one (Cisco)",
+     "url": "https://talentbridge.cisco.com/blog/candidates/how-build-tech-network-when-you-know-no-one",
+     "type": "article"
+    },
+    {
+     "title": "AI prompt: review my LinkedIn profile",
+     "type": "prompt",
+     "text": "Review my LinkedIn headline, About section and Featured section for an aspiring AI engineer. Make it specific and honest, no buzzwords. Score it against the Codebasics LinkedIn checklist and tell me the 3 changes that matter most."
+    },
+    {
+     "title": "AI prompt: write a connection note",
+     "type": "prompt",
+     "text": "Help me write a short, personal LinkedIn connection note to an AI engineer at a company I admire. Ask one genuine question about their journey. No flattery, no request for a job."
     }
    ]
   }
