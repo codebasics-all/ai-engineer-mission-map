@@ -1,0 +1,301 @@
+txn_id,customer_id,item,amount,status,date,refunded
+WO-10001,C1090,Compressor overhaul,25572,delivered,2026-10-20,no
+WO-10002,C1057,Compressor overhaul,156087,delivered,2026-11-25,no
+WO-10003,C1081,CNC spindle repair,58413,delivered,2026-11-16,no
+WO-10004,C1068,CNC spindle repair,84850,delivered,2026-10-23,no
+WO-10005,C1112,PLC module swap,190514,delivered,2026-10-29,no
+WO-10006,C1117,CNC spindle repair,18810,delivered,2026-11-01,no
+WO-10007,C1010,Compressor overhaul,60494,delivered,2026-11-01,no
+WO-10008,C1063,Compressor overhaul,59809,delivered,2026-11-03,no
+WO-10009,C1024,Conveyor belt replacement,7053,delivered,2026-11-25,no
+WO-10010,C1038,Conveyor belt replacement,76715,delivered,2026-11-21,no
+WO-10011,C1089,Hydraulic press service,38248,delivered,2026-11-06,no
+WO-10012,C1021,PLC module swap,100652,delivered,2026-11-28,no
+WO-10013,C1105,Conveyor belt replacement,54272,delivered,2026-11-24,no
+WO-10014,C1041,Conveyor belt replacement,29581,delivered,2026-11-23,no
+WO-10015,C1056,Conveyor belt replacement,122196,delivered,2026-10-22,no
+WO-10016,C1001,Conveyor belt replacement,80805,delivered,2026-11-14,no
+WO-10017,C1049,PLC module swap,98365,delivered,2026-10-30,no
+WO-10018,C1034,Conveyor belt replacement,64351,cancelled,2026-11-14,no
+WO-10019,C1034,PLC module swap,59305,delivered,2026-11-21,no
+WO-10020,C1076,Conveyor belt replacement,102962,delivered,2026-11-04,no
+WO-10021,C1090,CNC spindle repair,122220,delivered,2026-11-09,no
+WO-10022,C1073,Compressor overhaul,184981,delivered,2026-11-26,yes
+WO-10023,C1066,CNC spindle repair,34257,delivered,2026-11-10,no
+WO-10024,C1108,Hydraulic press service,136750,delivered,2026-10-25,no
+WO-10025,C1076,PLC module swap,21707,delivered,2026-10-28,yes
+WO-10026,C1025,Conveyor belt replacement,114585,in_progress,2026-11-12,no
+WO-10027,C1054,PLC module swap,71381,in_progress,2026-11-10,no
+WO-10028,C1022,Compressor overhaul,114991,delivered,2026-11-27,no
+WO-10029,C1108,Compressor overhaul,196676,delivered,2026-10-27,no
+WO-10030,C1049,Compressor overhaul,38738,delivered,2026-11-09,yes
+WO-10031,C1115,Conveyor belt replacement,169962,delivered,2026-10-28,no
+WO-10032,C1061,Conveyor belt replacement,132896,delivered,2026-11-20,no
+WO-10033,C1001,PLC module swap,82288,delivered,2026-11-19,no
+WO-10034,C1095,Hydraulic press service,120187,delivered,2026-11-27,no
+WO-10035,C1065,PLC module swap,22191,delivered,2026-10-20,yes
+WO-10036,C1059,Conveyor belt replacement,112898,delivered,2026-11-18,yes
+WO-10037,C1079,Compressor overhaul,59606,delivered,2026-11-02,no
+WO-10038,C1089,Compressor overhaul,47677,delivered,2026-10-06,no
+WO-10039,C1060,PLC module swap,107585,delivered,2026-11-14,no
+WO-10040,C1066,CNC spindle repair,182198,delivered,2026-11-22,no
+WO-10041,C1046,Compressor overhaul,113597,delivered,2026-10-22,no
+WO-10042,C1014,Hydraulic press service,28639,delivered,2026-10-23,no
+WO-10043,C1118,Conveyor belt replacement,169588,delivered,2026-10-08,no
+WO-10044,C1028,Conveyor belt replacement,75074,delivered,2026-11-18,yes
+WO-10045,C1109,Hydraulic press service,143809,delivered,2026-11-14,no
+WO-10046,C1040,Hydraulic press service,137395,delivered,2026-11-03,no
+WO-10047,C1063,Conveyor belt replacement,89150,delivered,2026-11-21,no
+WO-10048,C1012,Compressor overhaul,49633,delivered,2026-11-26,no
+WO-10049,C1046,Hydraulic press service,15477,in_progress,2026-11-25,no
+WO-10050,C1011,PLC module swap,27234,cancelled,2026-11-11,no
+WO-10051,C1074,Compressor overhaul,110062,delivered,2026-11-20,no
+WO-10052,C1053,CNC spindle repair,20231,in_progress,2026-11-18,no
+WO-10053,C1047,Hydraulic press service,22818,delivered,2026-11-21,no
+WO-10054,C1033,Compressor overhaul,124946,delivered,2026-11-19,no
+WO-10055,C1113,Compressor overhaul,51801,delivered,2026-10-07,no
+WO-10056,C1019,PLC module swap,21902,delivered,2026-11-19,no
+WO-10057,C1058,PLC module swap,40270,delivered,2026-11-14,no
+WO-10058,C1101,PLC module swap,193018,in_progress,2026-11-29,no
+WO-10059,C1027,PLC module swap,182444,delivered,2026-11-28,no
+WO-10060,C1091,CNC spindle repair,20820,delivered,2026-11-11,no
+WO-10061,C1113,PLC module swap,103072,delivered,2026-11-12,no
+WO-10062,C1061,Compressor overhaul,110853,delivered,2026-10-13,no
+WO-10063,C1036,Hydraulic press service,133171,delivered,2026-11-21,no
+WO-10064,C1086,Conveyor belt replacement,210896,delivered,2026-11-24,no
+WO-10065,C1114,Conveyor belt replacement,77402,delivered,2026-11-13,no
+WO-10066,C1034,CNC spindle repair,82528,delivered,2026-11-09,no
+WO-10067,C1110,CNC spindle repair,70178,delivered,2026-10-16,no
+WO-10068,C1015,Conveyor belt replacement,174845,delivered,2026-11-18,no
+WO-10069,C1018,Conveyor belt replacement,23607,delivered,2026-11-05,no
+WO-10070,C1023,CNC spindle repair,110415,delivered,2026-11-15,no
+WO-10071,C1080,Compressor overhaul,131825,delivered,2026-11-13,no
+WO-10072,C1021,Compressor overhaul,25269,delivered,2026-10-16,no
+WO-10073,C1046,Hydraulic press service,189153,delivered,2026-11-05,no
+WO-10074,C1102,PLC module swap,132696,cancelled,2026-11-19,no
+WO-10075,C1025,Hydraulic press service,61207,delivered,2026-11-06,no
+WO-10076,C1078,PLC module swap,23506,delivered,2026-11-11,no
+WO-10077,C1096,Hydraulic press service,11160,delivered,2026-11-15,no
+WO-10078,C1087,Hydraulic press service,100518,delivered,2026-11-16,no
+WO-10079,C1102,Hydraulic press service,131150,delivered,2026-11-04,no
+WO-10080,C1045,Compressor overhaul,81709,in_progress,2026-10-26,no
+WO-10081,C1000,PLC module swap,48968,delivered,2026-11-15,no
+WO-10082,C1034,Compressor overhaul,18616,delivered,2026-11-19,no
+WO-10083,C1079,Conveyor belt replacement,107054,in_progress,2026-11-02,no
+WO-10084,C1018,Hydraulic press service,39194,delivered,2026-11-11,no
+WO-10085,C1102,Compressor overhaul,24005,delivered,2026-10-26,no
+WO-10086,C1072,Compressor overhaul,60897,in_progress,2026-11-23,no
+WO-10087,C1002,PLC module swap,17851,delivered,2026-11-17,no
+WO-10088,C1020,Conveyor belt replacement,20615,in_progress,2026-10-09,no
+WO-10089,C1021,CNC spindle repair,91093,cancelled,2026-11-01,no
+WO-10090,C1045,Hydraulic press service,136685,delivered,2026-11-28,no
+WO-10091,C1025,PLC module swap,138793,delivered,2026-11-04,no
+WO-10092,C1025,Conveyor belt replacement,67632,delivered,2026-11-23,no
+WO-10093,C1099,CNC spindle repair,53941,delivered,2026-11-14,no
+WO-10094,C1105,Compressor overhaul,78317,in_progress,2026-10-30,no
+WO-10095,C1070,Compressor overhaul,162992,delivered,2026-11-12,no
+WO-10096,C1076,Conveyor belt replacement,38097,delivered,2026-11-19,no
+WO-10097,C1005,Conveyor belt replacement,132526,delivered,2026-11-16,no
+WO-10098,C1023,CNC spindle repair,57936,delivered,2026-10-26,no
+WO-10099,C1047,Conveyor belt replacement,88746,delivered,2026-11-05,no
+WO-10100,C1064,CNC spindle repair,115844,delivered,2026-11-20,no
+WO-10101,C1117,Conveyor belt replacement,37580,delivered,2026-11-10,no
+WO-10102,C1066,Hydraulic press service,63357,delivered,2026-11-03,no
+WO-10103,C1082,CNC spindle repair,181453,delivered,2026-11-09,no
+WO-10104,C1043,Conveyor belt replacement,101532,cancelled,2026-11-12,no
+WO-10105,C1046,Compressor overhaul,153770,delivered,2026-11-03,no
+WO-10106,C1080,PLC module swap,150241,delivered,2026-11-16,no
+WO-10107,C1070,Conveyor belt replacement,14569,delivered,2026-11-06,no
+WO-10108,C1012,Compressor overhaul,86075,delivered,2026-11-07,no
+WO-10109,C1007,CNC spindle repair,15100,delivered,2026-11-28,no
+WO-10110,C1082,Compressor overhaul,44057,delivered,2026-11-11,no
+WO-10111,C1094,Compressor overhaul,57440,delivered,2026-11-24,no
+WO-10112,C1010,PLC module swap,16000,delivered,2026-11-03,no
+WO-10113,C1020,Conveyor belt replacement,50478,delivered,2026-11-26,no
+WO-10114,C1054,Conveyor belt replacement,101428,delivered,2026-10-29,no
+WO-10115,C1116,PLC module swap,94206,delivered,2026-10-10,no
+WO-10116,C1055,PLC module swap,144818,in_progress,2026-11-11,no
+WO-10117,C1008,Compressor overhaul,36018,delivered,2026-11-05,no
+WO-10118,C1019,PLC module swap,137893,delivered,2026-11-13,no
+WO-10119,C1059,Compressor overhaul,68107,delivered,2026-10-25,no
+WO-10120,C1082,Hydraulic press service,35039,delivered,2026-11-03,no
+WO-10121,C1071,CNC spindle repair,34672,delivered,2026-11-02,no
+WO-10122,C1090,PLC module swap,65362,delivered,2026-11-20,no
+WO-10123,C1070,Conveyor belt replacement,228423,cancelled,2026-11-03,no
+WO-10124,C1029,PLC module swap,101355,delivered,2026-10-30,no
+WO-10125,C1105,Hydraulic press service,24782,delivered,2026-11-14,no
+WO-10126,C1115,PLC module swap,168427,delivered,2026-11-07,no
+WO-10127,C1055,CNC spindle repair,71122,cancelled,2026-10-26,no
+WO-10128,C1025,PLC module swap,173220,delivered,2026-11-06,no
+WO-10129,C1115,PLC module swap,116530,delivered,2026-11-06,no
+WO-10130,C1097,PLC module swap,178821,delivered,2026-11-21,no
+WO-10131,C1040,Conveyor belt replacement,84279,delivered,2026-11-18,no
+WO-10132,C1062,PLC module swap,56906,in_progress,2026-11-23,no
+WO-10133,C1108,PLC module swap,50677,delivered,2026-11-01,no
+WO-10134,C1092,Compressor overhaul,64168,delivered,2026-11-25,no
+WO-10135,C1067,Compressor overhaul,172560,delivered,2026-11-02,no
+WO-10136,C1109,CNC spindle repair,120386,delivered,2026-11-03,no
+WO-10137,C1077,Compressor overhaul,70906,delivered,2026-11-24,no
+WO-10138,C1096,PLC module swap,41796,delivered,2026-11-27,no
+WO-10139,C1049,Conveyor belt replacement,68907,delivered,2026-11-13,no
+WO-10140,C1100,CNC spindle repair,12340,delivered,2026-11-11,no
+WO-10141,C1089,Compressor overhaul,18658,delivered,2026-10-19,no
+WO-10142,C1073,Compressor overhaul,181841,delivered,2026-11-24,no
+WO-10143,C1032,CNC spindle repair,60009,delivered,2026-11-16,no
+WO-10144,C1083,Compressor overhaul,66253,cancelled,2026-10-23,no
+WO-10145,C1039,Conveyor belt replacement,83213,delivered,2026-11-19,no
+WO-10146,C1084,PLC module swap,99679,delivered,2026-11-26,no
+WO-10147,C1035,Conveyor belt replacement,89035,delivered,2026-10-20,no
+WO-10148,C1043,Compressor overhaul,94081,delivered,2026-11-24,no
+WO-10149,C1006,Compressor overhaul,40078,delivered,2026-11-19,no
+WO-10150,C1115,Conveyor belt replacement,189194,delivered,2026-11-21,no
+WO-10151,C1104,Conveyor belt replacement,57894,delivered,2026-11-10,no
+WO-10152,C1083,Conveyor belt replacement,132725,delivered,2026-11-25,no
+WO-10153,C1060,Compressor overhaul,25861,in_progress,2026-11-13,no
+WO-10154,C1095,PLC module swap,21973,delivered,2026-11-07,no
+WO-10155,C1031,Conveyor belt replacement,129937,delivered,2026-11-14,no
+WO-10156,C1099,Hydraulic press service,177532,delivered,2026-11-05,no
+WO-10157,C1118,Compressor overhaul,122479,delivered,2026-10-27,no
+WO-10158,C1066,PLC module swap,48133,delivered,2026-11-23,no
+WO-10159,C1061,CNC spindle repair,92690,delivered,2026-11-25,no
+WO-10160,C1086,Compressor overhaul,130101,delivered,2026-11-10,no
+WO-10161,C1055,PLC module swap,113725,delivered,2026-11-02,no
+WO-10162,C1076,Compressor overhaul,137804,in_progress,2026-10-18,no
+WO-10163,C1063,Compressor overhaul,78604,delivered,2026-11-23,no
+WO-10164,C1068,Conveyor belt replacement,35369,in_progress,2026-11-15,no
+WO-10165,C1073,Compressor overhaul,232877,delivered,2026-11-07,no
+WO-10166,C1075,Hydraulic press service,94948,in_progress,2026-11-23,no
+WO-10167,C1082,CNC spindle repair,178471,delivered,2026-11-01,no
+WO-10168,C1082,CNC spindle repair,123314,in_progress,2026-10-26,no
+WO-10169,C1114,Conveyor belt replacement,60889,delivered,2026-11-08,no
+WO-10170,C1105,PLC module swap,60943,in_progress,2026-11-27,no
+WO-10171,C1027,PLC module swap,37776,delivered,2026-11-12,no
+WO-10172,C1110,PLC module swap,93300,delivered,2026-11-22,no
+WO-10173,C1029,Conveyor belt replacement,56568,delivered,2026-11-13,yes
+WO-10174,C1022,CNC spindle repair,18940,delivered,2026-10-10,no
+WO-10175,C1088,Hydraulic press service,44233,delivered,2026-11-13,no
+WO-10176,C1086,CNC spindle repair,173989,delivered,2026-11-16,no
+WO-10177,C1082,CNC spindle repair,123413,delivered,2026-11-19,no
+WO-10178,C1075,Hydraulic press service,112680,delivered,2026-11-13,yes
+WO-10179,C1118,CNC spindle repair,30235,delivered,2026-11-12,no
+WO-10180,C1022,Hydraulic press service,19563,delivered,2026-10-12,yes
+WO-10181,C1065,Hydraulic press service,30387,delivered,2026-11-13,no
+WO-10182,C1076,Hydraulic press service,158885,delivered,2026-11-23,no
+WO-10183,C1059,Compressor overhaul,27412,in_progress,2026-10-26,no
+WO-10184,C1014,Hydraulic press service,28704,delivered,2026-11-12,yes
+WO-10185,C1048,CNC spindle repair,81242,delivered,2026-11-24,no
+WO-10186,C1008,Conveyor belt replacement,46275,delivered,2026-11-04,no
+WO-10187,C1106,Conveyor belt replacement,42771,delivered,2026-11-07,no
+WO-10188,C1044,Conveyor belt replacement,125348,cancelled,2026-11-06,no
+WO-10189,C1094,Compressor overhaul,38840,delivered,2026-10-28,no
+WO-10190,C1096,Conveyor belt replacement,17018,delivered,2026-10-16,no
+WO-10191,C1084,Compressor overhaul,154964,delivered,2026-11-04,no
+WO-10192,C1117,PLC module swap,130735,delivered,2026-11-10,no
+WO-10193,C1076,Compressor overhaul,53939,delivered,2026-11-14,no
+WO-10194,C1067,Hydraulic press service,137147,delivered,2026-11-10,no
+WO-10195,C1119,Conveyor belt replacement,84249,delivered,2026-11-02,no
+WO-10196,C1045,Conveyor belt replacement,21850,delivered,2026-11-23,no
+WO-10197,C1061,Hydraulic press service,103091,delivered,2026-10-25,no
+WO-10198,C1090,PLC module swap,193909,delivered,2026-11-17,no
+WO-10199,C1094,Conveyor belt replacement,96749,in_progress,2026-11-13,no
+WO-10200,C1063,Conveyor belt replacement,54671,delivered,2026-10-09,no
+WO-10201,C1002,Conveyor belt replacement,120141,delivered,2026-11-19,no
+WO-10202,C1080,Compressor overhaul,51700,cancelled,2026-11-21,no
+WO-10203,C1010,PLC module swap,113051,delivered,2026-11-01,no
+WO-10204,C1071,PLC module swap,92650,delivered,2026-11-11,no
+WO-10205,C1012,Hydraulic press service,104434,delivered,2026-11-24,no
+WO-10206,C1004,CNC spindle repair,59376,in_progress,2026-11-09,no
+WO-10207,C1000,CNC spindle repair,100144,delivered,2026-11-17,no
+WO-10208,C1033,Compressor overhaul,84159,delivered,2026-11-01,no
+WO-10209,C1063,CNC spindle repair,102876,delivered,2026-11-18,no
+WO-10210,C1033,Compressor overhaul,49221,delivered,2026-11-21,no
+WO-10211,C1045,Hydraulic press service,137818,in_progress,2026-11-19,no
+WO-10212,C1115,CNC spindle repair,13956,in_progress,2026-11-24,no
+WO-10213,C1101,Hydraulic press service,152482,delivered,2026-10-26,no
+WO-10214,C1094,Conveyor belt replacement,72134,delivered,2026-11-02,no
+WO-10215,C1015,Hydraulic press service,161442,delivered,2026-11-12,no
+WO-10216,C1113,Conveyor belt replacement,205602,delivered,2026-10-25,no
+WO-10217,C1095,PLC module swap,10685,delivered,2026-11-21,no
+WO-10218,C1037,CNC spindle repair,125242,delivered,2026-11-15,no
+WO-10219,C1012,PLC module swap,173156,in_progress,2026-11-11,no
+WO-10220,C1108,Conveyor belt replacement,54374,delivered,2026-11-10,no
+WO-10221,C1003,CNC spindle repair,22290,delivered,2026-11-19,yes
+WO-10222,C1069,CNC spindle repair,200525,delivered,2026-11-18,no
+WO-10223,C1004,PLC module swap,189419,delivered,2026-11-12,no
+WO-10224,C1086,CNC spindle repair,86953,in_progress,2026-11-15,no
+WO-10225,C1092,Conveyor belt replacement,20542,delivered,2026-11-09,no
+WO-10226,C1032,Conveyor belt replacement,183997,in_progress,2026-11-22,no
+WO-10227,C1017,Conveyor belt replacement,115939,delivered,2026-11-22,no
+WO-10228,C1037,Compressor overhaul,73591,delivered,2026-11-19,no
+WO-10229,C1038,Conveyor belt replacement,96072,delivered,2026-11-18,yes
+WO-10230,C1009,Compressor overhaul,111806,delivered,2026-11-10,yes
+WO-10231,C1079,Compressor overhaul,20541,delivered,2026-11-21,no
+WO-10232,C1105,Compressor overhaul,85038,delivered,2026-10-22,no
+WO-10233,C1009,Hydraulic press service,138640,delivered,2026-11-20,no
+WO-10234,C1068,Hydraulic press service,57269,delivered,2026-11-07,no
+WO-10235,C1084,Hydraulic press service,27651,delivered,2026-11-10,no
+WO-10236,C1050,Hydraulic press service,29359,in_progress,2026-11-25,no
+WO-10237,C1001,PLC module swap,196208,delivered,2026-11-11,no
+WO-10238,C1030,Hydraulic press service,39767,delivered,2026-11-04,no
+WO-10239,C1106,Hydraulic press service,24758,delivered,2026-11-22,no
+WO-10240,C1107,CNC spindle repair,77129,delivered,2026-11-21,no
+WO-10241,C1007,Compressor overhaul,40228,delivered,2026-11-03,no
+WO-10242,C1053,Hydraulic press service,141705,delivered,2026-10-31,no
+WO-10243,C1039,CNC spindle repair,33323,in_progress,2026-11-07,no
+WO-10244,C1058,PLC module swap,34585,delivered,2026-11-16,no
+WO-10245,C1021,Compressor overhaul,204590,in_progress,2026-11-12,no
+WO-10246,C1035,Compressor overhaul,22725,delivered,2026-10-30,no
+WO-10247,C1077,PLC module swap,220995,cancelled,2026-11-04,no
+WO-10248,C1050,CNC spindle repair,33777,delivered,2026-11-22,no
+WO-10249,C1086,CNC spindle repair,51823,delivered,2026-11-12,no
+WO-10250,C1050,CNC spindle repair,115276,in_progress,2026-11-21,no
+WO-10251,C1025,Hydraulic press service,159217,delivered,2026-11-17,no
+WO-10252,C1086,Compressor overhaul,81294,cancelled,2026-10-20,no
+WO-10253,C1097,Hydraulic press service,143297,delivered,2026-11-03,no
+WO-10254,C1067,CNC spindle repair,44460,delivered,2026-11-06,no
+WO-10255,C1115,CNC spindle repair,73603,delivered,2026-11-23,no
+WO-10256,C1096,Compressor overhaul,162017,delivered,2026-11-16,no
+WO-10257,C1055,PLC module swap,70339,cancelled,2026-10-31,no
+WO-10258,C1080,CNC spindle repair,158687,delivered,2026-11-26,no
+WO-10259,C1030,Hydraulic press service,19943,delivered,2026-11-09,no
+WO-10260,C1119,CNC spindle repair,18839,delivered,2026-11-12,no
+WO-10261,C1091,Hydraulic press service,102704,delivered,2026-11-25,no
+WO-10262,C1003,Conveyor belt replacement,236858,delivered,2026-11-08,no
+WO-10263,C1027,Hydraulic press service,136228,delivered,2026-11-12,no
+WO-10264,C1066,PLC module swap,127561,delivered,2026-10-22,no
+WO-10265,C1113,CNC spindle repair,139526,delivered,2026-10-31,no
+WO-10266,C1037,Compressor overhaul,55918,delivered,2026-10-28,no
+WO-10267,C1109,Compressor overhaul,35731,delivered,2026-10-17,no
+WO-10268,C1037,Compressor overhaul,38684,delivered,2026-11-12,no
+WO-10269,C1034,Compressor overhaul,160146,delivered,2026-11-21,no
+WO-10270,C1089,Conveyor belt replacement,159250,in_progress,2026-11-13,no
+WO-10271,C1060,Hydraulic press service,223752,in_progress,2026-11-26,no
+WO-10272,C1071,PLC module swap,63786,delivered,2026-11-23,no
+WO-10273,C1050,CNC spindle repair,174653,delivered,2026-10-11,no
+WO-10274,C1004,Compressor overhaul,86397,cancelled,2026-11-24,no
+WO-10275,C1021,Compressor overhaul,208746,delivered,2026-10-11,no
+WO-10276,C1049,Conveyor belt replacement,101232,in_progress,2026-11-20,no
+WO-10277,C1097,CNC spindle repair,37556,delivered,2026-11-25,no
+WO-10278,C1047,CNC spindle repair,198237,delivered,2026-11-13,no
+WO-10279,C1006,Conveyor belt replacement,21428,in_progress,2026-10-19,no
+WO-10280,C1046,Hydraulic press service,16478,delivered,2026-10-16,no
+WO-10281,C1064,Hydraulic press service,13580,delivered,2026-10-30,no
+WO-10282,C1006,Hydraulic press service,58851,delivered,2026-10-31,no
+WO-10283,C1041,Conveyor belt replacement,83985,delivered,2026-10-23,no
+WO-10284,C1089,PLC module swap,199370,in_progress,2026-11-18,no
+WO-10285,C1039,PLC module swap,13970,delivered,2026-11-29,no
+WO-10286,C1101,Conveyor belt replacement,164621,delivered,2026-11-13,no
+WO-10287,C1040,Conveyor belt replacement,67065,in_progress,2026-11-12,no
+WO-10288,C1008,Hydraulic press service,48231,delivered,2026-11-21,no
+WO-10289,C1080,CNC spindle repair,88143,delivered,2026-10-18,no
+WO-10290,C1117,Conveyor belt replacement,30961,delivered,2026-11-12,no
+WO-10291,C1111,Conveyor belt replacement,27087,delivered,2026-11-13,no
+WO-10292,C1076,PLC module swap,156429,delivered,2026-10-24,no
+WO-10293,C1049,CNC spindle repair,46052,delivered,2026-11-10,no
+WO-10294,C1064,CNC spindle repair,131236,delivered,2026-10-20,no
+WO-10295,C1112,PLC module swap,174296,delivered,2026-11-09,no
+WO-10296,C1007,CNC spindle repair,23739,delivered,2026-11-06,no
+WO-10297,C1043,Compressor overhaul,38167,delivered,2026-11-18,no
+WO-10298,C1015,CNC spindle repair,48320,in_progress,2026-11-14,no
+WO-10299,C1014,CNC spindle repair,50924,delivered,2026-10-30,no
+WO-10300,C1111,Compressor overhaul,110900,delivered,2026-11-09,no

@@ -1,0 +1,7 @@
+{
+  "refund_window_days": 8,
+  "damage_report_hours": 48,
+  "auto_refund_limit": 34000,
+  "sla_hours": 41,
+  "note": "These rules match the AtliQ Bank policy documents in Mission 1."
+}

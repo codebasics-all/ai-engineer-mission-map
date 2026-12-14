@@ -1,0 +1,61 @@
+id,role,question,expected_answer,source,page,should_answer
+Q001,support_agent,How many days does a shopper have to request a refund?,26 days,01_refund_and_returns_policy.pdf,1,yes
+Q002,support_agent,How long does refund processing take?,6 to 8 working days,01_refund_and_returns_policy.pdf,1,yes
+Q003,support_agent,Within how many hours must damaged items be reported?,24 hours,01_refund_and_returns_policy.pdf,1,yes
+Q004,support_agent,What bonus is given if a refund is taken as store credit?,7%,01_refund_and_returns_policy.pdf,2,yes
+Q005,support_agent,Who approves refunds above the standard limit?,a support team lead,01_refund_and_returns_policy.pdf,2,yes
+Q006,support_agent,What is the standard SLA for a delivery issue?,53 hours,02_service_levels.pdf,1,yes
+Q007,support_agent,What is the premium SLA?,10 hours,02_service_levels.pdf,1,yes
+Q008,support_agent,After how many hours is an unresolved issue escalated?,6 hours,02_service_levels.pdf,1,yes
+Q009,support_agent,What compensation is given for an SLA breach?,a ₹250 voucher,02_service_levels.pdf,2,yes
+Q010,support_agent,What are the support hours?,"8 AM to 10 PM IST, all days",02_service_levels.pdf,2,yes
+Q011,hr_partner,How many annual leave days do employees get?,21 days,03_leave_policy.pdf,1,yes
+Q012,hr_partner,How many sick leave days are allowed?,11 days,03_leave_policy.pdf,1,yes
+Q013,hr_partner,How many leave days can be carried forward?,13 days,03_leave_policy.pdf,1,yes
+Q014,hr_partner,How many weeks of maternity leave are given?,26 weeks,03_leave_policy.pdf,2,yes
+Q015,hr_partner,How much notice is needed for planned leave?,3 days,03_leave_policy.pdf,2,yes
+Q016,finance_analyst,What is the hotel cap per night?,"₹4,000",04_travel_and_expense_policy.pdf,1,yes
+Q017,finance_analyst,What is the daily per diem?,"₹1,800",04_travel_and_expense_policy.pdf,1,yes
+Q018,finance_analyst,Within how many days must expense claims be filed?,21 days,04_travel_and_expense_policy.pdf,1,yes
+Q019,finance_analyst,Above what amount does a claim need director approval?,"₹25,000",04_travel_and_expense_policy.pdf,2,yes
+Q020,finance_analyst,Below how many hours of flight time is economy class mandatory?,5 hours,04_travel_and_expense_policy.pdf,2,yes
+Q021,employee,How long is shopper data retained?,5 years,05_data_privacy_policy.pdf,1,yes
+Q022,employee,Within how many hours must a data breach be reported internally?,12 hours,05_data_privacy_policy.pdf,1,yes
+Q023,employee,How many days does the company have to answer a data access request?,30 days,05_data_privacy_policy.pdf,1,yes
+Q024,employee,Which law does the privacy policy follow?,India's DPDP Act,05_data_privacy_policy.pdf,2,yes
+Q025,employee,How is personal data encrypted at rest?,AES-256,05_data_privacy_policy.pdf,2,yes
+Q026,employee,What is the maximum discount allowed in a campaign?,36%,06_brand_and_campaign_guidelines.pdf,1,yes
+Q027,employee,How many days before launch must campaigns be approved?,7 days,06_brand_and_campaign_guidelines.pdf,1,yes
+Q028,employee,What is the quarterly influencer budget cap?,"₹500,000",06_brand_and_campaign_guidelines.pdf,1,yes
+Q029,employee,How quickly must social media comments be answered?,within 1 hours,06_brand_and_campaign_guidelines.pdf,2,yes
+Q030,employee,What tone should brand communication use?,"clear, trustworthy, practical and supportive",06_brand_and_campaign_guidelines.pdf,2,yes
+Q031,finance_analyst,Above what amount is a purchase order required?,"₹25,000",07_procurement_policy.pdf,1,yes
+Q032,finance_analyst,Above what amount are three vendor quotes needed?,"₹100,000",07_procurement_policy.pdf,1,yes
+Q033,finance_analyst,What are the standard vendor payment terms?,45 days,07_procurement_policy.pdf,1,yes
+Q034,finance_analyst,How often are preferred vendors reviewed?,every 6 months,07_procurement_policy.pdf,2,yes
+Q035,finance_analyst,Who signs vendor contracts?,the finance controller,07_procurement_policy.pdf,2,yes
+Q036,employee,What is the minimum password length?,16 characters,08_it_security_sop.pdf,1,yes
+Q037,employee,Is multi-factor authentication mandatory?,"yes, for all systems",08_it_security_sop.pdf,1,yes
+Q038,employee,After how many minutes must laptops auto-lock?,7 minutes,08_it_security_sop.pdf,1,yes
+Q039,employee,Within how many minutes must a security incident be reported?,38 minutes,08_it_security_sop.pdf,2,yes
+Q040,employee,Can company data be stored on personal USB drives?,no,08_it_security_sop.pdf,2,yes
+Q041,employee,What is the gift limit from vendors?,"₹1,000",09_code_of_conduct.pdf,1,yes
+Q042,employee,Within how many days must a conflict of interest be disclosed?,29 days,09_code_of_conduct.pdf,1,yes
+Q043,employee,How often is code of conduct training required?,once a year,09_code_of_conduct.pdf,1,yes
+Q044,employee,How can misconduct be reported anonymously?,through the ethics hotline,09_code_of_conduct.pdf,2,yes
+Q045,employee,Is retaliation against whistleblowers allowed?,"no, it is a firing offence",09_code_of_conduct.pdf,2,yes
+Q046,leadership,What was Q3 revenue?,₹652 crore,10_quarterly_business_review.pdf,1,yes
+Q047,leadership,What was year-on-year growth in Q3?,8%,10_quarterly_business_review.pdf,1,yes
+Q048,leadership,Which region performed best in Q3?,the West region,10_quarterly_business_review.pdf,1,yes
+Q049,leadership,What was the operating margin?,14%,10_quarterly_business_review.pdf,2,yes
+Q050,leadership,What is the revenue target for Q4?,₹170 crore,10_quarterly_business_review.pdf,2,yes
+Q051,employee,What was Q3 revenue?,ACCESS_DENIED,10_quarterly_business_review.pdf,,no
+Q052,support_agent,What is the hotel cap per night?,ACCESS_DENIED,04_travel_and_expense_policy.pdf,,no
+Q053,finance_analyst,How many annual leave days do employees get?,ACCESS_DENIED,03_leave_policy.pdf,,no
+Q054,hr_partner,Above what amount is a purchase order required?,ACCESS_DENIED,07_procurement_policy.pdf,,no
+Q055,employee,How long does refund processing take?,ACCESS_DENIED,01_refund_and_returns_policy.pdf,,no
+Q056,support_agent,What was the operating margin?,ACCESS_DENIED,10_quarterly_business_review.pdf,,no
+Q057,leadership,What is the CEO's home address?,I_DONT_KNOW,,,no
+Q058,leadership,Which stock should I buy this week?,I_DONT_KNOW,,,no
+Q059,leadership,What is AtliQ Mart's policy on space travel?,I_DONT_KNOW,,,no
+Q060,leadership,What will revenue be in 2035?,I_DONT_KNOW,,,no

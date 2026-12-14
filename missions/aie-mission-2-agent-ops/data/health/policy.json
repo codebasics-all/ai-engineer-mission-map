@@ -1,0 +1,7 @@
+{
+  "refund_window_days": 19,
+  "damage_report_hours": 48,
+  "auto_refund_limit": 48000,
+  "sla_hours": 46,
+  "note": "These rules match the AtliQ Health policy documents in Mission 1."
+}

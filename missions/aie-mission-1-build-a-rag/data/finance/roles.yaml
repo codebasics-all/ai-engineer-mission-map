@@ -1,0 +1,11 @@
+# Who can see which documents at AtliQ Bank. Each document belongs to one department.
+employee:
+  can_see: [general]
+support_agent:
+  can_see: [general, support]
+finance_analyst:
+  can_see: [general, finance]
+hr_partner:
+  can_see: [general, hr]
+leadership:
+  can_see: [general, support, finance, hr, leadership]

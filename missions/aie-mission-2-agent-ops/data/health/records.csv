@@ -1,0 +1,301 @@
+txn_id,customer_id,item,amount,status,date,refunded
+CLM-10001,C1040,Day-care procedure,6212,cancelled,2026-11-24,no
+CLM-10002,C1027,Pharmacy bill,29903,delivered,2026-10-30,no
+CLM-10003,C1041,Day-care procedure,95426,delivered,2026-11-14,no
+CLM-10004,C1118,Physiotherapy,5486,delivered,2026-11-26,no
+CLM-10005,C1093,Pharmacy bill,20284,delivered,2026-11-03,no
+CLM-10006,C1059,Lab tests,29571,delivered,2026-11-14,no
+CLM-10007,C1052,Pharmacy bill,10863,delivered,2026-11-04,no
+CLM-10008,C1050,Day-care procedure,8483,delivered,2026-11-11,no
+CLM-10009,C1031,Day-care procedure,15718,delivered,2026-11-01,no
+CLM-10010,C1101,Day-care procedure,22721,in_progress,2026-11-13,no
+CLM-10011,C1098,Pharmacy bill,53212,delivered,2026-11-22,no
+CLM-10012,C1113,Dental treatment,77469,delivered,2026-10-22,no
+CLM-10013,C1047,Dental treatment,72021,delivered,2026-10-25,no
+CLM-10014,C1015,Lab tests,38243,delivered,2026-11-12,no
+CLM-10015,C1012,Dental treatment,31733,delivered,2026-10-30,no
+CLM-10016,C1005,OPD consultation,61570,delivered,2026-11-21,no
+CLM-10017,C1038,Physiotherapy,15678,delivered,2026-11-21,no
+CLM-10018,C1072,Dental treatment,8755,delivered,2026-11-18,no
+CLM-10019,C1033,Pharmacy bill,37151,delivered,2026-10-29,no
+CLM-10020,C1056,Physiotherapy,27914,delivered,2026-11-22,no
+CLM-10021,C1078,Day-care procedure,65489,delivered,2026-11-07,no
+CLM-10022,C1109,Physiotherapy,46162,delivered,2026-11-16,no
+CLM-10023,C1057,Day-care procedure,26280,delivered,2026-11-19,no
+CLM-10024,C1069,Dental treatment,64997,delivered,2026-11-24,yes
+CLM-10025,C1048,Dental treatment,77382,delivered,2026-11-16,no
+CLM-10026,C1045,Pharmacy bill,23984,delivered,2026-11-03,no
+CLM-10027,C1048,Pharmacy bill,24928,delivered,2026-11-12,no
+CLM-10028,C1114,Pharmacy bill,58861,in_progress,2026-11-05,no
+CLM-10029,C1087,Lab tests,18461,delivered,2026-10-08,no
+CLM-10030,C1100,Lab tests,77923,delivered,2026-10-25,no
+CLM-10031,C1091,Day-care procedure,52343,delivered,2026-10-28,yes
+CLM-10032,C1013,Pharmacy bill,30385,delivered,2026-11-03,no
+CLM-10033,C1088,OPD consultation,13782,cancelled,2026-10-27,no
+CLM-10034,C1091,Pharmacy bill,80585,delivered,2026-11-27,yes
+CLM-10035,C1092,Dental treatment,26196,delivered,2026-10-22,no
+CLM-10036,C1005,Day-care procedure,14863,in_progress,2026-11-07,no
+CLM-10037,C1055,Lab tests,58150,delivered,2026-11-09,no
+CLM-10038,C1053,Lab tests,90036,delivered,2026-11-11,no
+CLM-10039,C1075,Pharmacy bill,67285,delivered,2026-11-25,no
+CLM-10040,C1023,OPD consultation,63183,in_progress,2026-11-02,no
+CLM-10041,C1079,OPD consultation,55975,delivered,2026-11-25,no
+CLM-10042,C1044,Pharmacy bill,35798,delivered,2026-11-06,no
+CLM-10043,C1112,OPD consultation,17171,delivered,2026-11-26,no
+CLM-10044,C1006,Dental treatment,13699,delivered,2026-11-28,no
+CLM-10045,C1044,Dental treatment,33570,delivered,2026-10-13,no
+CLM-10046,C1045,OPD consultation,29864,delivered,2026-11-09,no
+CLM-10047,C1068,Pharmacy bill,7343,delivered,2026-11-21,no
+CLM-10048,C1054,Lab tests,19577,delivered,2026-11-26,yes
+CLM-10049,C1016,Lab tests,56071,delivered,2026-11-22,no
+CLM-10050,C1083,Pharmacy bill,40455,delivered,2026-10-20,no
+CLM-10051,C1058,OPD consultation,75414,in_progress,2026-11-29,no
+CLM-10052,C1057,Pharmacy bill,66236,delivered,2026-10-15,no
+CLM-10053,C1078,Day-care procedure,79893,delivered,2026-10-19,no
+CLM-10054,C1046,OPD consultation,45961,in_progress,2026-11-10,no
+CLM-10055,C1055,Dental treatment,50306,delivered,2026-10-24,no
+CLM-10056,C1027,Lab tests,21268,delivered,2026-11-15,no
+CLM-10057,C1070,OPD consultation,43975,in_progress,2026-10-23,no
+CLM-10058,C1046,Pharmacy bill,20531,delivered,2026-11-15,no
+CLM-10059,C1114,Lab tests,90503,delivered,2026-10-31,no
+CLM-10060,C1011,Lab tests,7460,delivered,2026-10-17,no
+CLM-10061,C1037,Lab tests,12467,delivered,2026-11-27,no
+CLM-10062,C1077,Day-care procedure,55894,delivered,2026-11-24,no
+CLM-10063,C1011,Day-care procedure,10312,in_progress,2026-11-24,no
+CLM-10064,C1031,Dental treatment,12152,in_progress,2026-11-23,no
+CLM-10065,C1099,Physiotherapy,20822,cancelled,2026-11-19,no
+CLM-10066,C1005,Dental treatment,96209,delivered,2026-11-09,no
+CLM-10067,C1099,Lab tests,3707,delivered,2026-11-25,no
+CLM-10068,C1065,Physiotherapy,19803,delivered,2026-11-25,no
+CLM-10069,C1056,Dental treatment,12018,delivered,2026-11-04,no
+CLM-10070,C1044,Dental treatment,6950,delivered,2026-11-16,no
+CLM-10071,C1088,OPD consultation,42157,delivered,2026-10-26,no
+CLM-10072,C1093,Lab tests,103761,delivered,2026-11-16,no
+CLM-10073,C1119,Day-care procedure,37136,in_progress,2026-11-17,no
+CLM-10074,C1114,Dental treatment,75274,delivered,2026-11-03,no
+CLM-10075,C1085,Day-care procedure,92557,delivered,2026-10-24,no
+CLM-10076,C1044,Pharmacy bill,15899,delivered,2026-10-31,no
+CLM-10077,C1080,OPD consultation,38592,in_progress,2026-11-27,no
+CLM-10078,C1067,OPD consultation,17961,delivered,2026-11-25,no
+CLM-10079,C1058,Physiotherapy,19180,delivered,2026-10-30,no
+CLM-10080,C1004,Physiotherapy,42923,delivered,2026-11-23,no
+CLM-10081,C1062,Lab tests,17529,delivered,2026-10-25,no
+CLM-10082,C1072,Physiotherapy,63264,delivered,2026-11-21,no
+CLM-10083,C1019,Physiotherapy,18658,delivered,2026-11-15,no
+CLM-10084,C1055,Day-care procedure,16994,delivered,2026-11-01,no
+CLM-10085,C1075,Pharmacy bill,68049,delivered,2026-12-01,no
+CLM-10086,C1113,OPD consultation,6678,delivered,2026-11-11,yes
+CLM-10087,C1047,OPD consultation,88500,delivered,2026-10-24,no
+CLM-10088,C1000,Pharmacy bill,32467,in_progress,2026-11-16,no
+CLM-10089,C1005,OPD consultation,83141,delivered,2026-11-20,no
+CLM-10090,C1039,OPD consultation,31560,in_progress,2026-10-19,no
+CLM-10091,C1049,Physiotherapy,63352,delivered,2026-11-24,no
+CLM-10092,C1032,Day-care procedure,38946,delivered,2026-11-20,no
+CLM-10093,C1116,Day-care procedure,72906,delivered,2026-10-22,no
+CLM-10094,C1103,Lab tests,31931,in_progress,2026-11-30,no
+CLM-10095,C1020,Pharmacy bill,49229,delivered,2026-11-20,yes
+CLM-10096,C1047,Physiotherapy,38087,in_progress,2026-11-24,no
+CLM-10097,C1008,Physiotherapy,6684,delivered,2026-11-20,no
+CLM-10098,C1077,Lab tests,20275,in_progress,2026-11-11,no
+CLM-10099,C1085,Physiotherapy,15058,delivered,2026-11-15,no
+CLM-10100,C1037,OPD consultation,47522,delivered,2026-11-12,no
+CLM-10101,C1114,Lab tests,72716,delivered,2026-11-30,no
+CLM-10102,C1052,OPD consultation,88844,delivered,2026-11-14,no
+CLM-10103,C1051,OPD consultation,16259,in_progress,2026-11-18,no
+CLM-10104,C1008,Physiotherapy,66776,delivered,2026-10-26,no
+CLM-10105,C1042,Day-care procedure,21606,delivered,2026-11-11,no
+CLM-10106,C1072,Lab tests,9848,delivered,2026-11-12,no
+CLM-10107,C1036,OPD consultation,27255,delivered,2026-11-02,no
+CLM-10108,C1097,Physiotherapy,10737,delivered,2026-10-12,no
+CLM-10109,C1008,Pharmacy bill,25122,delivered,2026-11-22,no
+CLM-10110,C1060,Day-care procedure,11360,delivered,2026-11-23,yes
+CLM-10111,C1094,Lab tests,36550,delivered,2026-11-25,no
+CLM-10112,C1016,Lab tests,103588,delivered,2026-11-11,no
+CLM-10113,C1012,Lab tests,104629,delivered,2026-11-25,no
+CLM-10114,C1056,Pharmacy bill,20312,delivered,2026-11-21,no
+CLM-10115,C1110,Pharmacy bill,47182,cancelled,2026-10-08,no
+CLM-10116,C1080,Lab tests,67680,delivered,2026-11-25,no
+CLM-10117,C1061,Pharmacy bill,11916,delivered,2026-11-11,no
+CLM-10118,C1048,Day-care procedure,28108,delivered,2026-10-23,no
+CLM-10119,C1112,Pharmacy bill,33414,delivered,2026-10-24,no
+CLM-10120,C1096,Day-care procedure,20414,delivered,2026-10-15,no
+CLM-10121,C1080,Lab tests,42585,delivered,2026-11-02,no
+CLM-10122,C1057,Lab tests,4891,delivered,2026-11-07,no
+CLM-10123,C1003,Dental treatment,26204,delivered,2026-11-27,no
+CLM-10124,C1056,Physiotherapy,15307,delivered,2026-11-11,no
+CLM-10125,C1021,OPD consultation,10210,delivered,2026-11-08,no
+CLM-10126,C1038,Pharmacy bill,17496,delivered,2026-11-21,no
+CLM-10127,C1016,Pharmacy bill,97504,delivered,2026-11-21,no
+CLM-10128,C1069,Dental treatment,57190,delivered,2026-10-18,no
+CLM-10129,C1092,OPD consultation,42556,delivered,2026-11-19,no
+CLM-10130,C1068,Lab tests,8430,delivered,2026-10-23,no
+CLM-10131,C1081,Lab tests,66279,delivered,2026-11-23,no
+CLM-10132,C1013,Physiotherapy,90141,delivered,2026-11-21,no
+CLM-10133,C1020,Dental treatment,15142,delivered,2026-10-29,no
+CLM-10134,C1042,OPD consultation,62643,delivered,2026-11-15,no
+CLM-10135,C1098,Physiotherapy,88029,delivered,2026-10-16,no
+CLM-10136,C1102,OPD consultation,51623,delivered,2026-10-25,no
+CLM-10137,C1091,OPD consultation,96499,delivered,2026-11-20,no
+CLM-10138,C1060,Lab tests,24231,delivered,2026-11-09,yes
+CLM-10139,C1058,Lab tests,56287,in_progress,2026-11-02,no
+CLM-10140,C1034,Lab tests,16911,delivered,2026-10-31,no
+CLM-10141,C1108,Physiotherapy,52648,delivered,2026-11-06,no
+CLM-10142,C1000,Day-care procedure,89885,in_progress,2026-11-15,no
+CLM-10143,C1103,Dental treatment,55347,delivered,2026-11-16,no
+CLM-10144,C1006,Day-care procedure,90109,delivered,2026-10-21,no
+CLM-10145,C1065,Pharmacy bill,7432,delivered,2026-11-10,no
+CLM-10146,C1025,OPD consultation,67494,cancelled,2026-11-12,no
+CLM-10147,C1002,Pharmacy bill,50694,delivered,2026-10-28,no
+CLM-10148,C1114,Lab tests,33058,delivered,2026-11-06,no
+CLM-10149,C1109,Day-care procedure,22161,delivered,2026-11-15,no
+CLM-10150,C1026,Pharmacy bill,100686,delivered,2026-11-18,no
+CLM-10151,C1089,Dental treatment,76756,delivered,2026-11-14,no
+CLM-10152,C1012,Physiotherapy,11599,delivered,2026-11-12,no
+CLM-10153,C1076,Pharmacy bill,10385,delivered,2026-11-07,no
+CLM-10154,C1078,Lab tests,16391,delivered,2026-11-01,no
+CLM-10155,C1064,Dental treatment,65166,delivered,2026-11-24,no
+CLM-10156,C1039,OPD consultation,10088,delivered,2026-11-14,no
+CLM-10157,C1044,Physiotherapy,26171,delivered,2026-11-04,no
+CLM-10158,C1074,Lab tests,41123,delivered,2026-11-15,no
+CLM-10159,C1015,Physiotherapy,40016,delivered,2026-11-16,no
+CLM-10160,C1019,Pharmacy bill,58059,delivered,2026-11-22,no
+CLM-10161,C1114,OPD consultation,14639,delivered,2026-11-02,no
+CLM-10162,C1044,Day-care procedure,20482,in_progress,2026-11-16,no
+CLM-10163,C1097,Day-care procedure,80118,delivered,2026-10-20,no
+CLM-10164,C1024,Dental treatment,74211,delivered,2026-11-24,no
+CLM-10165,C1019,Dental treatment,84835,delivered,2026-11-03,no
+CLM-10166,C1039,Pharmacy bill,4895,delivered,2026-11-15,no
+CLM-10167,C1116,Lab tests,14616,delivered,2026-11-17,no
+CLM-10168,C1051,Day-care procedure,43752,delivered,2026-11-24,no
+CLM-10169,C1033,Day-care procedure,25442,delivered,2026-11-13,no
+CLM-10170,C1036,Day-care procedure,16405,delivered,2026-11-06,no
+CLM-10171,C1063,Lab tests,5763,delivered,2026-11-18,no
+CLM-10172,C1042,Dental treatment,25888,delivered,2026-10-31,no
+CLM-10173,C1096,Lab tests,53317,delivered,2026-10-19,no
+CLM-10174,C1001,Pharmacy bill,27769,delivered,2026-11-09,no
+CLM-10175,C1025,Pharmacy bill,82482,delivered,2026-11-05,yes
+CLM-10176,C1048,Dental treatment,35980,in_progress,2026-11-24,no
+CLM-10177,C1098,Physiotherapy,42049,delivered,2026-11-21,no
+CLM-10178,C1079,Day-care procedure,80045,delivered,2026-11-16,no
+CLM-10179,C1072,Physiotherapy,63005,delivered,2026-11-08,no
+CLM-10180,C1110,Physiotherapy,66746,delivered,2026-10-19,no
+CLM-10181,C1003,Dental treatment,15284,delivered,2026-11-21,no
+CLM-10182,C1024,OPD consultation,93401,delivered,2026-10-07,no
+CLM-10183,C1033,Day-care procedure,57891,delivered,2026-11-19,no
+CLM-10184,C1043,OPD consultation,41907,delivered,2026-11-02,no
+CLM-10185,C1101,OPD consultation,77363,delivered,2026-10-04,no
+CLM-10186,C1088,Day-care procedure,18948,delivered,2026-11-26,no
+CLM-10187,C1082,Physiotherapy,30315,delivered,2026-11-04,no
+CLM-10188,C1033,Dental treatment,14326,delivered,2026-11-10,no
+CLM-10189,C1101,Lab tests,58447,delivered,2026-11-10,no
+CLM-10190,C1095,Physiotherapy,20380,delivered,2026-10-25,no
+CLM-10191,C1068,OPD consultation,53407,cancelled,2026-10-18,no
+CLM-10192,C1102,Lab tests,36457,delivered,2026-11-30,no
+CLM-10193,C1091,Day-care procedure,64784,delivered,2026-10-23,no
+CLM-10194,C1114,Physiotherapy,21954,delivered,2026-11-19,no
+CLM-10195,C1114,Dental treatment,19521,delivered,2026-10-31,no
+CLM-10196,C1023,Day-care procedure,9735,in_progress,2026-11-15,no
+CLM-10197,C1004,Dental treatment,22408,delivered,2026-10-31,no
+CLM-10198,C1042,Physiotherapy,67671,delivered,2026-11-22,no
+CLM-10199,C1084,Lab tests,30862,delivered,2026-11-12,no
+CLM-10200,C1117,Day-care procedure,12305,in_progress,2026-11-21,no
+CLM-10201,C1014,Pharmacy bill,65129,delivered,2026-10-21,no
+CLM-10202,C1002,Dental treatment,22847,delivered,2026-11-03,no
+CLM-10203,C1045,Physiotherapy,18891,delivered,2026-11-10,no
+CLM-10204,C1058,Physiotherapy,62049,in_progress,2026-11-03,no
+CLM-10205,C1079,Physiotherapy,101134,delivered,2026-11-22,no
+CLM-10206,C1034,OPD consultation,58922,delivered,2026-11-07,no
+CLM-10207,C1046,OPD consultation,35565,delivered,2026-11-05,no
+CLM-10208,C1107,Pharmacy bill,26243,delivered,2026-11-18,no
+CLM-10209,C1076,Day-care procedure,25968,delivered,2026-10-30,no
+CLM-10210,C1083,Day-care procedure,54433,delivered,2026-11-10,no
+CLM-10211,C1107,Pharmacy bill,43223,delivered,2026-10-15,no
+CLM-10212,C1032,Lab tests,25095,delivered,2026-11-23,no
+CLM-10213,C1059,Lab tests,6555,delivered,2026-11-17,no
+CLM-10214,C1006,OPD consultation,26694,delivered,2026-11-18,no
+CLM-10215,C1068,Day-care procedure,55140,delivered,2026-11-11,no
+CLM-10216,C1107,Lab tests,10281,delivered,2026-11-22,no
+CLM-10217,C1105,OPD consultation,14340,delivered,2026-11-18,no
+CLM-10218,C1119,Lab tests,9789,delivered,2026-11-15,no
+CLM-10219,C1067,Day-care procedure,7416,delivered,2026-11-22,no
+CLM-10220,C1014,Dental treatment,22084,delivered,2026-11-10,no
+CLM-10221,C1048,OPD consultation,23627,delivered,2026-11-26,no
+CLM-10222,C1094,Day-care procedure,115392,cancelled,2026-11-20,no
+CLM-10223,C1045,OPD consultation,14920,in_progress,2026-11-16,no
+CLM-10224,C1101,Dental treatment,60817,delivered,2026-10-31,no
+CLM-10225,C1072,Day-care procedure,36550,delivered,2026-11-23,no
+CLM-10226,C1011,OPD consultation,73260,delivered,2026-10-29,no
+CLM-10227,C1070,Day-care procedure,45828,delivered,2026-11-21,no
+CLM-10228,C1112,Lab tests,17411,delivered,2026-11-26,no
+CLM-10229,C1046,Physiotherapy,53167,cancelled,2026-10-27,no
+CLM-10230,C1052,Dental treatment,62347,delivered,2026-10-29,no
+CLM-10231,C1040,Dental treatment,7976,in_progress,2026-10-27,no
+CLM-10232,C1097,OPD consultation,16305,in_progress,2026-11-24,no
+CLM-10233,C1001,Physiotherapy,39330,delivered,2026-11-19,no
+CLM-10234,C1109,Day-care procedure,72468,in_progress,2026-11-17,no
+CLM-10235,C1105,Physiotherapy,82115,delivered,2026-10-31,no
+CLM-10236,C1115,Lab tests,54604,in_progress,2026-11-16,no
+CLM-10237,C1099,Pharmacy bill,6879,delivered,2026-11-17,no
+CLM-10238,C1099,Dental treatment,102503,delivered,2026-10-24,no
+CLM-10239,C1017,Physiotherapy,12974,delivered,2026-11-14,no
+CLM-10240,C1010,Pharmacy bill,7065,delivered,2026-11-24,no
+CLM-10241,C1111,OPD consultation,4820,delivered,2026-11-05,no
+CLM-10242,C1043,Dental treatment,51700,delivered,2026-11-27,no
+CLM-10243,C1089,Dental treatment,48301,delivered,2026-11-25,no
+CLM-10244,C1034,OPD consultation,59076,in_progress,2026-11-18,no
+CLM-10245,C1047,Day-care procedure,34657,delivered,2026-10-28,no
+CLM-10246,C1108,Pharmacy bill,74447,delivered,2026-11-24,no
+CLM-10247,C1100,Day-care procedure,21300,delivered,2026-11-03,no
+CLM-10248,C1088,Lab tests,25963,delivered,2026-11-15,no
+CLM-10249,C1113,Physiotherapy,27007,delivered,2026-10-24,no
+CLM-10250,C1082,Dental treatment,87534,cancelled,2026-11-26,no
+CLM-10251,C1041,Physiotherapy,19436,delivered,2026-11-08,no
+CLM-10252,C1092,OPD consultation,30625,in_progress,2026-11-14,no
+CLM-10253,C1040,OPD consultation,56922,delivered,2026-11-26,no
+CLM-10254,C1029,Dental treatment,62026,delivered,2026-10-22,no
+CLM-10255,C1023,Pharmacy bill,40492,delivered,2026-11-07,no
+CLM-10256,C1118,Physiotherapy,67764,delivered,2026-11-22,no
+CLM-10257,C1105,Physiotherapy,88548,delivered,2026-11-22,no
+CLM-10258,C1050,Pharmacy bill,31471,delivered,2026-11-25,no
+CLM-10259,C1040,Lab tests,14695,delivered,2026-11-20,no
+CLM-10260,C1069,OPD consultation,57272,delivered,2026-11-16,no
+CLM-10261,C1058,Pharmacy bill,57610,delivered,2026-11-08,no
+CLM-10262,C1000,Dental treatment,99542,delivered,2026-10-20,no
+CLM-10263,C1009,Physiotherapy,72438,delivered,2026-11-01,yes
+CLM-10264,C1018,OPD consultation,31215,cancelled,2026-11-17,no
+CLM-10265,C1031,Physiotherapy,49867,in_progress,2026-11-14,no
+CLM-10266,C1030,Day-care procedure,34163,delivered,2026-11-23,no
+CLM-10267,C1100,Day-care procedure,86842,delivered,2026-11-01,no
+CLM-10268,C1053,Pharmacy bill,24289,delivered,2026-10-24,no
+CLM-10269,C1016,Lab tests,33364,in_progress,2026-11-05,no
+CLM-10270,C1090,Pharmacy bill,44022,delivered,2026-11-25,no
+CLM-10271,C1083,OPD consultation,31413,delivered,2026-10-28,no
+CLM-10272,C1077,Pharmacy bill,35935,delivered,2026-11-21,no
+CLM-10273,C1034,Lab tests,13913,in_progress,2026-10-11,no
+CLM-10274,C1048,Dental treatment,41589,delivered,2026-11-11,no
+CLM-10275,C1116,Dental treatment,68648,in_progress,2026-10-29,no
+CLM-10276,C1042,Dental treatment,8947,delivered,2026-11-07,no
+CLM-10277,C1108,Lab tests,16983,delivered,2026-11-06,no
+CLM-10278,C1035,Lab tests,58325,delivered,2026-11-19,no
+CLM-10279,C1023,Lab tests,49277,delivered,2026-11-16,no
+CLM-10280,C1038,Dental treatment,61048,delivered,2026-11-08,no
+CLM-10281,C1100,Physiotherapy,74116,delivered,2026-11-17,no
+CLM-10282,C1076,Lab tests,18476,delivered,2026-10-19,no
+CLM-10283,C1095,Physiotherapy,43934,cancelled,2026-11-17,no
+CLM-10284,C1072,Physiotherapy,26076,cancelled,2026-11-22,no
+CLM-10285,C1069,Dental treatment,14356,delivered,2026-11-13,no
+CLM-10286,C1086,Physiotherapy,92015,delivered,2026-11-24,no
+CLM-10287,C1118,OPD consultation,38416,delivered,2026-10-27,no
+CLM-10288,C1101,Lab tests,11025,delivered,2026-11-10,no
+CLM-10289,C1080,Dental treatment,59435,delivered,2026-11-07,no
+CLM-10290,C1091,Day-care procedure,12249,cancelled,2026-11-09,no
+CLM-10291,C1093,Day-care procedure,15282,delivered,2026-11-25,no
+CLM-10292,C1096,Physiotherapy,60215,delivered,2026-11-22,no
+CLM-10293,C1026,Pharmacy bill,42605,delivered,2026-10-16,no
+CLM-10294,C1090,OPD consultation,26337,in_progress,2026-10-13,no
+CLM-10295,C1055,Physiotherapy,63269,delivered,2026-11-09,no
+CLM-10296,C1088,Dental treatment,23053,in_progress,2026-10-28,no
+CLM-10297,C1027,Day-care procedure,30510,delivered,2026-11-18,no
+CLM-10298,C1086,Physiotherapy,91712,delivered,2026-11-17,no
+CLM-10299,C1080,Lab tests,92665,in_progress,2026-10-28,no
+CLM-10300,C1091,Day-care procedure,73601,delivered,2026-11-28,no

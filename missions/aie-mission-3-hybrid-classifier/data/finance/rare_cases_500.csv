@@ -1,0 +1,501 @@
+log_id,line,label
+L000001,urgent!! everything full for the next 3 days near indiranagar kidnly help,capacity_issue
+L000002,"caller: tried gpay twcie, both times cut, no transaction TXN-17533 created 3rd time calling",payment_failure
+L000003,soemone called pretending to be from your team asking for otp ...,security_alert
+L000004,"thanks, sorted now",info
+L000005,pls check: fingerprint login stopped working after update 3rd time calling,auth_failure
+L000006,"cust says bank sms says deducted rs 8560 ,your side shows nothing 3rd time calling",payment_failure
+L000007,fwd from store team: emi got deducte dtwice this month plz revert,payment_failure
+L000008,"urgent!! closing this, duplicate of yesterday's ticket",info
+L000009,"customer reports no action needed, just updating the ticket",info
+L000010,"closing this, duplicate of yesterday's itcket 3rd time calling",info
+L000011,urgent!! card charged but confirmation screen never came pls chk asap,payment_failure
+L000012,"customer reports clicked confirm and waited 5 mins, then error plz revert",timeout
+L000013,"pls check: thanks, sorted now pls chk asap",info
+L000014,pls check: emi got deducted twice this month plz revert,payment_failure
+L000015,"pls check :said demand too high, try later",capacity_issue
+L000016,"closing this, duplicate of yesterday's ticket plz revert",info
+L000017,"caller: thanks, sorted now kindly hlep",info
+L000018,"psl check: it just sits there thinking, never finishes ...",timeout
+L000019,"caller: no action needed, just updating the ticket",info
+L000020,per chat - customer only wanted the invoice copy,info
+L000021,"caller: no action needed, just updating the ticket plz revert",info
+L000022,"fwd fro mstore team: closing this, duplicate of yesterday's ticket 3rd time calling",info
+L000023,caller: customer only wanted the invoice copy pls chk asap,info
+L000024,"cust says new phone, cant get past the security question kindly help",auth_failure
+L000025,urgent!! customer only wanted the invoice copy pls chk asap,info
+L000026,"pls check: said demnad too high, try later ...",capacity_issue
+L000027,per chat - paid yesterday but still shows pending in history 3rd time calling,data_sync_error
+L000028,pls check: customer only wanted th einvoice copy 3rd time calling,info
+L000029,"fwd from store team: everything super slow since 6pm, half the clicks dont register 3rd time calling",timeout
+L000030,"fwd from store team: it just sits there thinking, never finishes 3rd time calling",timeout
+L000031,per chat - verification code arrives after it already expired ...,auth_failure
+L000032,"urgent!! closing this, duplicate of yesterday's ticket 3rd time calling",info
+L000033,pls hceck: two different totals on web and mobile 3rd time calling,data_sync_error
+L000034,"customer reports closing this, duplicate of yesterday's ticket",info
+L000035,"urgent!! thanks ,sorted now 3rd time calling",info
+L000036,customer reports card charged but confirmation screen never came plz revert,payment_failure
+L000037,fw dfrom store team: customer only wanted the invoice copy 3rd time calling,info
+L000038,"fwd from store team: no action needed, just updating the ticket",info
+L000039,"urgent!! it just sits there thinking, never finishes",timeout
+L000040,fwd from tsore team: keeps saying wrong pin though she typed the same one 3rd time calling,auth_failure
+L000041,"urgent!! new phone ,cant get past the security question ...",auth_failure
+L000042,"caller: clicked confirm and waited 5 mins, then error plz revert",timeout
+L000043,"caller: said demand too high, try later pls chk asap",capacity_issue
+L000044,pls check: submit button greyed out for ages plz revert,timeout
+L000045,"per chat - thanks, sorted now 3rd time calling",info
+L000046,"per chat - thanks, sorted now kindly help",info
+L000047,"per chat - told to try tomorrow, nothing free today",capacity_issue
+L000048,"per chat - said demand too high,t ry later",capacity_issue
+L000049,"cust says no action needed, just updating the tikcet pls chk asap",info
+L000050,"no action neeedd, just updating the ticket plz revert",info
+L000051,cust says customer only wanted the invoice copy 3rd time calling,info
+L000052,"no action needed, just updatingt he ticket pls chk asap",info
+L000053,caller: customer only wanted the nivoice copy,info
+L000054,"pls check: thanks, sorted now kindly help",info
+L000055,"caller: everything super slow since 6pm, half the clicks dont register 3rd time calling",timeout
+L000056,"cust says no action needed, just updating the ticket plz revert",info
+L000057,urgent!! everything full for the nex t3 days near indiranagar plz revert,capacity_issue
+L000058,"caller: bank sms says deducted r s5688, your side shows nothing ...",payment_failure
+L000059,"customer reports no action needed, just updating the ticket pls chk asap",info
+L000060,"per chat - login alert from delhi, he is in chnenai kindly help",security_alert
+L000061,per chat - customer onlyw anted the invoice copy,info
+L000062,cus tsays customer only wanted the invoice copy ...,info
+L000063,"caller: closing this, duplicate of yesterday's ticket ...",info
+L000064,"caller: thanks, sorted now ...",info
+L000065,fwd from store team: customer only wanted the invoice copy ...,info
+L000066,"tried gpay twice, both times cut, no transaction TXN-66157 created pls chk asap",payment_failure
+L000067,"per hcat - waitlisted again, 4th attempt kindly help",capacity_issue
+L000068,"calelr: no action needed, just updating the ticket kindly help",info
+L000069,caller: deleted item came back after refresh ...,data_sync_error
+L000070,"cust says no action needde, just updating the ticket kindly help",info
+L000071,urgent!! customer only wanted the invoice coyp kindly help,info
+L000072,"per chat - new phone, cant get past the security question plz reevrt",auth_failure
+L000073,"thanks, sorted now",info
+L000074,customer reports cadr charged but confirmation screen never came,payment_failure
+L000075,per chat - customer only wanted teh invoice copy,info
+L000076,urgent!! everything full for the next 3 days naer indiranagar,capacity_issue
+L000077,"cust says no action needed, just updating the ticket pls chk asap",info
+L000078,per chat - customer only watned the invoice copy kindly help,info
+L000079,"per chat - clicked confirm and waited 5 mins, then error pls chk asap",timeout
+L000080,"closing this, duplicate of yesterday's ticket lps chk asap",info
+L000081,customer reports two different totals on web and mobile plz revert,data_sync_error
+L000082,"caller: closing this, duplicate of yesterday'st icket 3rd time calling",info
+L000083,"cust says said demand too high, try later ...",capacity_issue
+L000084,"per chat - no aciton needed, just updating the ticket pls chk asap",info
+L000085,"pls check: no action nedeed, just updating the ticket 3rd time calling",info
+L000086,"per chat - no action needed, just updating the ticket",info
+L000087,customer onlyw anted the invoice copy,info
+L000088,"fwd from store team: clicked confirm adn waited 5 mins, then error",timeout
+L000089,per chat - paid yesetrday but still shows pending in history kindly help,data_sync_error
+L000090,"changed phone number, old one still getting sms pls chk asap",data_sync_error
+L000091,cust says tw odifferent totals on web and mobile plz revert,data_sync_error
+L000092,"it just sits there thinking, never finishes 3rdt ime calling",timeout
+L000093,per chat - verification coed arrives after it already expired ...,auth_failure
+L000094,pls check: card charged but confirmation screen never came 3rd tiem calling,payment_failure
+L000095,pls check: fingerprint login stopped working after update,auth_failure
+L000096,"caller: new phone, cant get past the security question pl schk asap",auth_failure
+L000097,"customer reports on action needed, just updating the ticket",info
+L000098,urgent!! everything full for the next 3 days near indiranagar 3rd time calling,capacity_issue
+L000099,"customer reports thanks, soretd now ...",info
+L000100,"pls check: thakns, sorted now ...",info
+L000101,"caller: clicked confirm and waited 5 mins, then error",timeout
+L000102,per chat - submit button greyed out for ages,timeout
+L000103,urgent!! cutsomer only wanted the invoice copy pls chk asap,info
+L000104,submit ubtton greyed out for ages,timeout
+L000105,customer reports submit button greyed out for ages 3rd time calling,timeout
+L000106,"customer reports thanks, sorted now",info
+L000107,caller: customer only wanted the invoice copy,info
+L000108,callre: two different totals on web and mobile,data_sync_error
+L000109,"bank sms says deducted rs 9410, your side shows nothing pls chk asap",payment_failure
+L000110,"urgent!! no action needed, jsut updating the ticket plz revert",info
+L000111,"customer reports everything super slow since 6pm, half the clikcs dont register",timeout
+L000112,"customer reports bank sms says deducted rs 4660, your side shows nothing ...",payment_failure
+L000113,"cust sasy it just sits there thinking, never finishes",timeout
+L000114,cust says two different totals on web and mobile plz revert,data_sync_error
+L000115,pls check: deleted item came back after refresh,data_sync_error
+L000116,"pre chat - thanks, sorted now kindly help",info
+L000117,cust says customer only wanted the invoice copy kindly help,info
+L000118,"pls check: thanks, sorted now 3rd time calling",info
+L000119,"cust saysc losing this, duplicate of yesterday's ticket",info
+L000120,"per chat - no action needed, just updating the ticket",info
+L000121,"customer reoprts no action needed, just updating the ticket pls chk asap",info
+L000122,"customer reports closing this, duplciate of yesterday's ticket plz revert",info
+L000123,"uregnt!! closing this, duplicate of yesterday's ticket",info
+L000124,"cust say sno action needed, just updating the ticket pls chk asap",info
+L000125,"caller: changed phone number, old one still getting sms plz revert",data_sync_error
+L000126,pls check: card charged but confirmation screen never came ...,payment_failure
+L000127,per chat - customer only wanted the invoice copy ...,info
+L000128,customer reports two different totals on web and mobile kindly help,data_sync_error
+L000129,"fwd from store team: changed phone number, old one still getting sms pls chk asap",data_sync_error
+L000130,"per chat - thanks, sorted now plz revert",info
+L000131,"cust says thanks, sorted now 3rd time calling",info
+L000132,pls check: keeps saying wrong pin though she typed the same oen ...,auth_failure
+L000133,"customer reports said demand too hig,h try later plz revert",capacity_issue
+L000134,"caller: it just sits there thinking ,never finishes pls chk asap",timeout
+L000135,uregnt!! customer only wanted the invoice copy kindly help,info
+L000136,"per chat - thanks, sorted now 3rd time calling",info
+L000137,"caller: no action needed, just updating the ticket ...",info
+L000138,"per chat - no action needed, just updtaing the ticket kindly help",info
+L000139,pls check: deleted item came back after refresh 3rd tmie calling,data_sync_error
+L000140,customer reports card charged but confirmation screen never came 3rd time calling,payment_failure
+L000141,"per chat-  thanks, sorted now ...",info
+L000142,"per caht - no action needed, just updating the ticket pls chk asap",info
+L000143,emi got deducted twice htis month kindly help,payment_failure
+L000144,"customer reports changed phone number, old one still getting sms kindly help",data_sync_error
+L000145,someone called pretendnig to be from your team asking for otp 3rd time calling,security_alert
+L000146,"caller: closing this, duplicate of yesterday's ticket ...",info
+L000147,urgent!! verificaiton code arrives after it already expired ...,auth_failure
+L000148,pls check: customer only wanted the invoice copy kindly help,info
+L000149,"fwd from store team: closing thsi, duplicate of yesterday's ticket ...",info
+L000150,"fwd from store team: no action needed, just updating the ticket ...",info
+L000151,"urgent!! clicked confirm and waited 5 mins ,then error plz revert",timeout
+L000152,"fwd from store team: closing tihs, duplicate of yesterday's ticket kindly help",info
+L000153,cust says submit button greyed out for ages kindly help,timeout
+L000154,"said demand too high, try later kidnly help",capacity_issue
+L000155,"pls check: bnak sms says deducted rs 9072, your side shows nothing plz revert",payment_failure
+L000156,"per chat - said demand too high, try later",capacity_issue
+L000157,cust says deleted item came back after refresh kinldy help,data_sync_error
+L000158,"pls check: thanks, sorted now plz revetr",info
+L000159,card charged but confirmation screen never came 3rd time calling,payment_failure
+L000160,"per chat - bank sms says deducted rs 4236, yours ide shows nothing pls chk asap",payment_failure
+L000161,customer reports keeps saying wrong pin though she typed the same one lps chk asap,auth_failure
+L000162,"per chat - closing this, duplicate of yesterday's ticket kindly help",info
+L000163,"fwd from store team: changed phone number, old one still getting sms",data_sync_error
+L000164,urgent!! card charged but confirmation screen never came pls chk asap,payment_failure
+L000165,"pls chekc: no action needed, just updating the ticket ...",info
+L000166,urgent!! submit button greyed out for ages plz revert,timeout
+L000167,"closing this ,duplicate of yesterday's ticket plz revert",info
+L000168,per chat - paid yesterday but still shows pending in history pls chk asap,data_sync_error
+L000169,"urgent! !told to try tomorrow, nothing free today pls chk asap",capacity_issue
+L000170,"customer reports closing this, duplicate of yesterday's ticket ...",info
+L000171,pls check: fingerprint login stopped working after update plz revert,auth_failure
+L000172,"per chat - bank sms says deductedr s 4312, your side shows nothing 3rd time calling",payment_failure
+L000173,per chat - fingerprint login stopped working after update 3rd time calling,auth_failure
+L000174,"cust says thanks, sorted now 3rd time calling",info
+L000175,"urgent!! closing this, duplicate of yestreday's ticket kindly help",info
+L000176,urgent!! fingerprint login stopped workin gafter update 3rd time calling,auth_failure
+L000177,customer reports deleted item came back after refresh ...,data_sync_error
+L000178,csut says customer only wanted the invoice copy kindly help,info
+L000179,"pls check: waitilsted again, 4th attempt plz revert",capacity_issue
+L000180,"caller: tried gpay twice, both times cut, no transactoin TXN-20909 created",payment_failure
+L000181,"per chat - thanks, sorted now ...",info
+L000182,"fwd from store team: closing this, duplicate of yesterday's ticket kindly help",info
+L000183,pls check: customer only wanted the invoice copy 3dr time calling,info
+L000184,"urgent!! on action needed, just updating the ticket",info
+L000185,cust says everything full for the nex t3 days near indiranagar kindly help,capacity_issue
+L000186,customer reports keeps saying wrong pin though she typed the same one plz revert,auth_failure
+L000187,"pls hceck: thanks, sorted now pls chk asap",info
+L000188,pls check: fingerprint login stopped working after update pls chk asap,auth_failure
+L000189,"caller: tried gpay twice, both times cut, no transaction TXN-83979 created plz revert",payment_failure
+L000190,"customer reports bank sms says deducted rs 7986, your side shows nothing pls chk asap",payment_failure
+L000191,"told to try tomorrow, nothing free today pls chk asap",capacity_issue
+L000192,pls check: card charged but confirmation screen never came 3rd time calling,payment_failure
+L000193,"urgent!! thanks, sorted now 3rd time calling",info
+L000194,"caller: tried gpay twice, both times cut, no transaction TXN-54128 created 3rd time calling",payment_failure
+L000195,"told to try tomorrow, nothing free today ...",capacity_issue
+L000196,per chat - customer only wanted the invoice copy 3rd time calling,info
+L000197,pls check: someone called pretending to be from your team asking for otp psl chk asap,security_alert
+L000198,"customer reports changed phone number, old one still getting sms plzr evert",data_sync_error
+L000199,"customer reports closing this, duplicate of yesterday's ticket 3rd time calling",info
+L000200,caller: customer only wanted the invoice copy pls chk asap,info
+L000201,"pls check: no action needed, just updating the ticket plz revert",info
+L000202,"caller: no action needed, just updating the ticket 3rd time calling",info
+L000203,pls check: emi got deducted twice this month 3rd time calling,payment_failure
+L000204,"cust says everything super slow since 6pm, half the clicks dont register",timeout
+L000205,"urgent!! thanks, sorted now ...",info
+L000206,"urgent!! no action needed, just upadting the ticket pls chk asap",info
+L000207,"customer reports thanks, sorted now kindly help",info
+L000208,"pls check: tried gpay twice, both times cut, no transaction TXN-63009 created 3rd time calling",payment_failure
+L000209,"told to try tomorrow, onthing free today plz revert",capacity_issue
+L000210,"caller: everything super slow since 6pm, half the clicks dont register plz revert",timeout
+L000211,"cust says thanks, sorted now 3rd time calling",info
+L000212,cust says customer only wanted the invoice copy pl zrevert,info
+L000213,"urgent!! thanks, sorted now pls chk asap",info
+L000214,per chat - customer only wanted the invoice copy kindly help,info
+L000215,"per chat - told to try tomorrow, nothing fere today pls chk asap",capacity_issue
+L000216,urgent!! deleted item came backa fter refresh 3rd time calling,data_sync_error
+L000217,"per chat - bank sms says deducted rs 2624, your side shows nothing 3rd time calling",payment_failure
+L000218,caller: customer only wanted the invoice copy plz revert,info
+L000219,pls check: fingerprint login stopped working after upadte kindly help,auth_failure
+L000220,customer only wanted the invoice copy kindly help,info
+L000221,caller: customer only wanted the invoice copy 3rd time calling,info
+L000222,"urgent! !thanks, sorted now 3rd time calling",info
+L000223,cust says card charged but confirmation screen never came plz revert,payment_failure
+L000224,"urgent!! thanks, sorted now",info
+L000225,customer reports submit button greyed out for ages ...,timeout
+L000226,"urgent!! clicked confirm and waited 5 mins, then error pls chk asap",timeout
+L000227,"caller: closing this, duplicate of yesterday's ticket ...",info
+L000228,"cust says no actionn eeded, just updating the ticket plz revert",info
+L000229,"pls check: no action needed, just updating the ticket",info
+L000230,"urgent!! everything super slows ince 6pm, half the clicks dont register ...",timeout
+L000231,caller: customer only wanted the invoice copy 3rd time calling,info
+L000232,"pls check: thanks, sorted now kindly help",info
+L000233,"caller: changed phone number, old one still getting sms pls chk asap",data_sync_error
+L000234,"fwd from store team: no action needed, just updating the ticket ...",info
+L000235,callre: card charged but confirmation screen never came plz revert,payment_failure
+L000236,"clicked confirm and waited 5 mins, tehn error kindly help",timeout
+L000237,"customer reports said demand too high, try later 3rd time calling",capacity_issue
+L000238,"per chta - changed phone number, old one still getting sms plz revert",data_sync_error
+L000239,"cust says closing this, duplicate of yesterday's ticket pls chk asap",info
+L000240,"caller: closing this, duplicate of yesterday's ticket 3rd time calling",info
+L000241,customer only wanted the invoice copy ...,info
+L000242,"cutsomer reports thanks, sorted now",info
+L000243,per chat - lots of small test charges of rs 1 on the card 3rd time calling,security_alert
+L000244,callre: verification code arrives after it already expired kindly help,auth_failure
+L000245,"fwd from store team: everything super slow since 6pm, half the clicks dont register 3rd time calling",timeout
+L000246,"pls chec:k closing this, duplicate of yesterday's ticket ...",info
+L000247,customer reports submit button greyed out for ages 3rd time calling,timeout
+L000248,"cust says no action needed, just updating the ticket",info
+L000249,"customer reports thanks, soretd now pls chk asap",info
+L000250,"pls check: waitlisted again, 4th attempt ...",capacity_issue
+L000251,"closing this, duplicate of yesterday's ticket ...",info
+L000252,urgent!! customer only wanted the invoice cpoy pls chk asap,info
+L000253,"pls check: it just sits there thinking, never finishes 3rd time calling",timeout
+L000254,"fwd from store team: no actio nneeded, just updating the ticket plz revert",info
+L000255,"per chta - thanks, sorted now ...",info
+L000256,"pls check: said demand too high, try later kindly help",capacity_issue
+L000257,"it just sits there thinking, never finishes ...",timeout
+L000258,"urgent!! told to try tomorrow, nothing free today",capacity_issue
+L000259,"cust says thanks, sorted now",info
+L000260,"caller: no action needed, ujst updating the ticket ...",info
+L000261,caller: keeps saying wrong pin though she typed the same one pls ckh asap,auth_failure
+L000262,fwd from store team: customer only wanted the invoice copy,info
+L000263,fwd fro mstore team: paid yesterday but still shows pending in history plz revert,data_sync_error
+L000264,urgent!! paid yesterday but still shows pending in history 3rd time calling,data_sync_error
+L000265,fwd from store team: everything full for the next 3 days near indiarnagar pls chk asap,capacity_issue
+L000266,per chat - verification cod earrives after it already expired ...,auth_failure
+L000267,per chat - card chargde but confirmation screen never came kindly help,payment_failure
+L000268,"fwd from store team: closing this, duplicate o fyesterday's ticket",info
+L000269,"calelr: thanks, sorted now kindly help",info
+L000270,"pls check: tried gpay twice, both times cut, no rtansaction TXN-57962 created ...",payment_failure
+L000271,per chat - customer only wanted the invoice copy,info
+L000272,"per chat - changed phone number, old one still getting sms kindly help",data_sync_error
+L000273,"customer reports told to try tomorrow, nothing free today",capacity_issue
+L000274,"pls check: tried gpay twice, both times cut, no transaction TXN-56473 created pls chk asap",payment_failure
+L000275,customer reports submit button greyed out for ages ...,timeout
+L000276,customer only wanted the invoice copy pls chk asap,info
+L000277,"caller: closin gthis, duplicate of yesterday's ticket pls chk asap",info
+L000278,"urgent!! closing this, duplicate of yesterday's ticket plz revert",info
+L000279,"customer reports no actio nneeded, just updating the ticket pls chk asap",info
+L000280,"caller: said demand too high, try later 3rd tmie calling",capacity_issue
+L000281,"pls check: closing this, duplicate of yesterday's ticket",info
+L000282,"pls check: bank sms says deducted rs 6750, your side shows nothing 3rd time calling",payment_failure
+L000283,"customer reports bank sm ssays deducted rs 1371, your side shows nothing 3rd time calling",payment_failure
+L000284,customer reports emi got deducted twice this month plz revert,payment_failure
+L000285,"urgent!! bank sms says deducted rs 8836, your side shows nothing plz revert",payment_failure
+L000286,"urgent!! bank sms says deducted rs 9075, your side shows nothing ...",payment_failure
+L000287,submit butotn greyed out for ages ...,timeout
+L000288,paid yesterday but still shows pending in history kindly help,data_sync_error
+L000289,"cust says tried gpa ytwice, both times cut, no transaction TXN-79084 created ...",payment_failure
+L000290,"cust says tried gpa ytwice, both times cut, no transaction TXN-81757 created pls chk asap",payment_failure
+L000291,"cust says thanks, sorted now plz revert",info
+L000292,"customer reports closing this, duplicate of yesterday's ticket ...",info
+L000293,"pls check: told to try tomorrow, nothing free today plz revert",capacity_issue
+L000294,per chat - verification code arrives after it already expirde,auth_failure
+L000295,cust says keeps saying wrong pin though she typed the same one pls chk asap,auth_failure
+L000296,"cust says thanks, sorted nowp lz revert",info
+L000297,"bank sms says deducted rs 4494, your side shows nohting kindly help",payment_failure
+L000298,"fwd frmo store team: no action needed, just updating the ticket 3rd time calling",info
+L000299,"customer reports login laert from delhi, he is in chennai",security_alert
+L000300,"fwd from store tea:m it just sits there thinking, never finishes",timeout
+L000301,urgent!! password changed but she didnt do it,security_alert
+L000302,urgent!! two different totals on web and mobile pls chk asap,data_sync_error
+L000303,urgent!! emi got deducted twice this month kindly help,payment_failure
+L000304,"urgent!! thanks, sorted now kidnly help",info
+L000305,urgent!! customer only wantedt he invoice copy plz revert,info
+L000306,cust says two different totalso n web and mobile kindly help,data_sync_error
+L000307,cust says card charged but confirmation screen never came kindly help,payment_failure
+L000308,cust says submit buttno greyed out for ages ...,timeout
+L000309,"caller: it just sits there thinking, never finishes 3rd time calling",timeout
+L000310,"caller: clicked confirm and waited 5 mins, then error",timeout
+L000311,fwd from store team: card chraged but confirmation screen never came ...,payment_failure
+L000312,customer only wanted th einvoice copy plz revert,info
+L000313,fwd from store team: submit button greyed out for ages ...,timeout
+L000314,"caller: told to try tomorrow, nothing free today plz revert",capacity_issue
+L000315,"urgent!! closing this, duplicate of yesterday's ticket kindly help",info
+L000316,customer reports customer only wanted the invoice copy ...,info
+L000317,"cust says said demand too high, try later 3rd time calling",capacity_issue
+L000318,"per chat - no action needed, just updatingt he ticket ...",info
+L000319,per chat - keeps saying wrong pin though she typed the same one plz ervert,auth_failure
+L000320,"urgent!! no action needed, just updating the ticket 3dr time calling",info
+L000321,"customer reports login alert from delhi, he is in chennai plz revert",security_alert
+L000322,"cust says tried gpay twice, both times cut, no transaction TXN-62410 created 3rd time calling",payment_failure
+L000323,per chat - submit button greyed out for ages pls chk asap,timeout
+L000324,"cusotmer reports it just sits there thinking, never finishes",timeout
+L000325,keeps saying wrong pin though she typed the same one plz revert,auth_failure
+L000326,per chat - customer only wanted the invoice copy plz revert,info
+L000327,"customer repotrs no action needed, just updating the ticket plz revert",info
+L000328,caller: customer only wanted the invoice copy plz revert,info
+L000329,pls check: emi got deducted twice this month plz revert,payment_failure
+L000330,"cust says clicked confirm and waitde 5 mins, then error kindly help",timeout
+L000331,cust says fingerprint login stopped working after updtae kindly help,auth_failure
+L000332,caller: everything full for the next 3 days near indirangaar 3rd time calling,capacity_issue
+L000333,"pls cehck: no action needed, just updating the ticket pls chk asap",info
+L000334,"bank sms says deducted r s3406, your side shows nothing plz revert",payment_failure
+L000335,"caller: no action needed, just updating the ticket pls chk asap",info
+L000336,"per chat - no action needed, just updatin gthe ticket ...",info
+L000337,pls check: keeps saying wrong pin though she typed the same one,auth_failure
+L000338,"caller: thanks, sorted now pls chk asap",info
+L000339,"tried gpay twice, both times cut, no transaction TXN-48926 created plz revert",payment_failure
+L000340,pls check: someone called pretending to be from oyur team asking for otp plz revert,security_alert
+L000341,caller: deleted item came back after refresh plz revert,data_sync_error
+L000342,"per chat - closing this, duplicate of yesterday's ticket kindly help",info
+L000343,"urgent!! closing this, duplicate ofy esterday's ticket plz revert",info
+L000344,customer reports someone called pretending to be from your team asking for otp ...,security_alert
+L000345,"fwd from store team: closing this, duplicate of yesterday's ticke tkindly help",info
+L000346,"pls check: tried gpay twice, both times cut, no transaction TXN-80701 created pls chk asap",payment_failure
+L000347,"customer reports clicked confirm and waited 5 mins, then error",timeout
+L000348,pls check: someone aclled pretending to be from your team asking for otp plz revert,security_alert
+L000349,pls check: submit button greyed out for ages plz revert,timeout
+L000350,per chat - submit button rgeyed out for ages pls chk asap,timeout
+L000351,"fwd froms tore team: thanks, sorted now pls chk asap",info
+L000352,"urgent!! no action needed, just updating the ticket kindly help",info
+L000353,cust says paid yesterday but still shosw pending in history ...,data_sync_error
+L000354,"bank sms says deducted rs 5862, your side shows nothing plz revert",payment_failure
+L000355,"per chat - told to try tomorrow, nothing free today plz revert",capacity_issue
+L000356,"pls check: no action needed, just updating the ticket pls chk asap",info
+L000357,"urgent!! no action needed, just updating the ticket plz revert",info
+L000358,"customer reports told to try tomorrow, nothing free today pls chk asap",capacity_issue
+L000359,customer reports keeps saying wrong pin though hse typed the same one,auth_failure
+L000360,"per chat - no action needed, just updating the ticket pls chk asap",info
+L000361,"caller: tried gpay twice, both times cut, no transaction TXN-22475 created 3rd time calling",payment_failure
+L000362,"fwd from store team: waitlisted again, 4t hattempt 3rd time calling",capacity_issue
+L000363,caller: customer only wanted the invoice copy kindly help,info
+L000364,urgent!! customer only wnated the invoice copy pls chk asap,info
+L000365,pls check: customer only wanted the invoice copy ...,info
+L000366,per chat  -fingerprint login stopped working after update,auth_failure
+L000367,fwd from store team: paid yesterday but still shows pending in history ...,data_sync_error
+L000368,caller: customer only wanted the invoice copy kindly help,info
+L000369,"clicked confirm and waited 5 mins, then error kindly help",timeout
+L000370,cust says submit button greyed out for ages ...,timeout
+L000371,cust says deleted item came back after refresh plz revret,data_sync_error
+L000372,"caller: no action needed, just updating the ticket pzl revert",info
+L000373,customer reports customer only wanted the invoice copy kindly help,info
+L000374,"everything super slow since 6p,m half the clicks dont register pls chk asap",timeout
+L000375,"customer reports told to try tomorrow, nothing free today 3rd time calling",capacity_issue
+L000376,"cust says everything super slow since 6pm, half the clciks dont register 3rd time calling",timeout
+L000377,"customer reports closing this, duplicate of yesterday's ticket pls chk saap",info
+L000378,"caller: closing this, duplicate of yesterday's ticket 3dr time calling",info
+L000379,"fwd from store team: closing this, duplicate of yesterday's ticket pls chk asap",info
+L000380,caller: card charged but confirmation screen never came kindly help,payment_failure
+L000381,"caller: changed phone number, old one still getting sms pls chk asap",data_sync_error
+L000382,"pls check: said demand too high, tyr later pls chk asap",capacity_issue
+L000383,"pls check: thank,s sorted now kindly help",info
+L000384,"fwd from store team: told to try tomorrow, ntohing free today",capacity_issue
+L000385,urgent!! customer only wanted the invoice copy ...,info
+L000386,"customer reports no action needed, just updating the ticket plz revert",info
+L000387,"said demand too ihgh, try later",capacity_issue
+L000388,two different totals on web and mobile 3rd time calling,data_sync_error
+L000389,"cust says no action needed, just updating the ticket",info
+L000390,"pls check: waitlisted again, 4th attempt plz revert",capacity_issue
+L000391,per chat - customer only wanted the invoice cpoy ...,info
+L000392,"pls check: no action needed, just updating the ticket kindly help",info
+L000393,"customer reports it just sitst here thinking, never finishes 3rd time calling",timeout
+L000394,"per chat - closing this, duplicate of yesterday's itcket kindly help",info
+L000395,"no action needed, just updating the ticket pls chk asap",info
+L000396,customer reports paid yesterday but still shows pending in history 3rd time calling,data_sync_error
+L000397,"pls check: bank sms says deducted rs 9884, your side shows nothing 3rd time calling",payment_failure
+L000398,"customer report sthanks, sorted now",info
+L000399,"cust syas clicked confirm and waited 5 mins, then error pls chk asap",timeout
+L000400,customer reports customer only wanted the invoice copy ...,info
+L000401,"caller: told to try tomorrow, nothin gfree today pls chk asap",capacity_issue
+L000402,"caller: no action needed, just updating the ticket kindly help",info
+L000403,"told to try tomorrow, notihng free today ...",capacity_issue
+L000404,fwd from store team: fingerprint login stopped working after update pls chk asap,auth_failure
+L000405,"it just sits there thinking, never finishes plz revert",timeout
+L000406,"per chat - new phone, cant get past the securtiy question",auth_failure
+L000407,"thanks, sorted now ...",info
+L000408,"per chat - change dphone number, old one still getting sms pls chk asap",data_sync_error
+L000409,urgent!! submti button greyed out for ages 3rd time calling,timeout
+L000410,per chat - verification code arrives after it already expired kindly help,auth_failure
+L000411,"cust says closing this, duplicate of yesterday's ticket pls chk asap",info
+L000412,pls check: card charged but confirmation screen never came 3rd time calling,payment_failure
+L000413,"fwd from store team: closing this, duplicate of yesterday's ticket 3rd time calling",info
+L000414,"caller: it just sits there thinking, never finishes 3rd time calling",timeout
+L000415,"thanks, sorted now ...",info
+L000416,"caller: clicked confirm and waited 5 mins, then error pls chk asap",timeout
+L000417,customer reports emi got ddeucted twice this month pls chk asap,payment_failure
+L000418,keeps saying wrong pin though she typed th esame one,auth_failure
+L000419,"customer reports thanks, sorted now pls chk asap",info
+L000420,"fwd from store team: changed phone number, old one still getting sms plz revert",data_sync_error
+L000421,"pls check: new phone, cant get past the security questio nplz revert",auth_failure
+L000422,caller: paid yesterday but still shwos pending in history ...,data_sync_error
+L000423,"fwd from store team: clicked confirm and waited 5 mins, then error",timeout
+L000424,"cust says no action needed, just updating the ticket ...",info
+L000425,everything full for the next 3 days near indiranagar 3rd time calling,capacity_issue
+L000426,"fwd from store team: no action needed, just updatingt he ticket",info
+L000427,"caller: closing this, duplicate of yesterday's ticket 3rd time claling",info
+L000428,fwd from store team: submit button greyed out for ages,timeout
+L000429,urgent!! two different totals on web and mobile,data_sync_error
+L000430,"customer reports said demand too high, try later",capacity_issue
+L000431,verification code rarives after it already expired,auth_failure
+L000432,"caller: said demand too high, try later pl zrevert",capacity_issue
+L000433,"cust says bank sms says deducted rs 248, your side shows nothing",payment_failure
+L000434,customer reports customer only wanted the invoice copy kindly help,info
+L000435,urgent!! two different totals on web and mobile ...,data_sync_error
+L000436,"cust says no action needed, just updaitng the ticket 3rd time calling",info
+L000437,"cust says waitlisted again, 4th attempt pls chk asap",capacity_issue
+L000438,fwd from store team: verifiaction code arrives after it already expired 3rd time calling,auth_failure
+L000439,"fwd from store team: clicked confirm and waited 5 mins, then error ...",timeout
+L000440,"cust says new phone, cant get past the security question ...",auth_failure
+L000441,customer reports deleted item came back after refresh,data_sync_error
+L000442,per chat - customer only wanted the invoice copy 3rd time calling,info
+L000443,"urgent!! it just sits there htinking, never finishes ...",timeout
+L000444,"urgent!! thanks, sorted now 3rd time calling",info
+L000445,pls check: everything full for the next 3 days near indiranagar,capacity_issue
+L000446,verification code arrives after it alreayd expired plz revert,auth_failure
+L000447,"cust says no action needed, just updating the ticket 3rd time calling",info
+L000448,"per chat - thanks, sorted now ...",info
+L000449,"pls check: no action needed, just updating the ticket plz revert",info
+L000450,per chat - keeps saying wrong pin though she typed the same one pls chka sap,auth_failure
+L000451,customer reports customer only wanted the invoice copy kindly help,info
+L000452,pls check: customer only wanted the invoice copy ...,info
+L000453,"pls check: told to try tomorrow, nothing free otday 3rd time calling",capacity_issue
+L000454,fwd from store team: fingerprint login stopped working after update 3rd time calling,auth_failure
+L000455,caller: customer only wanted the invoice copy ...,info
+L000456,customer reports customer only wanted the invoice copy 3rd time calling,info
+L000457,card charged but confirmation screen never came 3rd time calling,payment_failure
+L000458,"urgent!! thnaks, sorted now plz revert",info
+L000459,"cust says closing this, duplicate of yesterday's ticket kindly help",info
+L000460,per chat - customer only wanted the invoice copy,info
+L000461,"per chat - no action needed, just updating the ticket kindly help",info
+L000462,"caller: thanks, sorted now",info
+L000463,"cust says closing this, duplicate of yesterday's ticket pls chk asap",info
+L000464,"pls check: closing this, duplicate of yesterday'st icket 3rd time calling",info
+L000465,"caller: it just sits there thinking, never finishes pls chk asap",timeout
+L000466,"thanks, sorted now 3rd time calling",info
+L000467,"pls check: no action needed, just updating the ticket pls chk asap",info
+L000468,"per chat - new phone, cant get past the security question kindly help",auth_failure
+L000469,"customer reports told to try tomorrow, nothing free today kindly help",capacity_issue
+L000470,customer reports submit button greyed out for ages kindly help,timeout
+L000471,"fwd from store team: new phone, cant get past the security question kindl yhelp",auth_failure
+L000472,"changed phone number, old one still getting sms ...",data_sync_error
+L000473,"customer reports everything super slow since 6pm, half the clicks dont register 3rd time calling",timeout
+L000474,"customer reports banks ms says deducted rs 6980, your side shows nothing pls chk asap",payment_failure
+L000475,"pls check: closing this, duplicate of yesterady's ticket plz revert",info
+L000476,"customer reports closing this, dupilcate of yesterday's ticket plz revert",info
+L000477,"pls check: everything super slow since 6pm, half the clicks dont register kindly help",timeout
+L000478,cust saysc ustomer only wanted the invoice copy,info
+L000479,"per chat - clicked confirm and waited 5 mins, then error kindly help",timeout
+L000480,"fwd from store team: no action needed, just updating the ticket 3rd time calling",info
+L000481,per chat - verification code arrives after it already expierd plz revert,auth_failure
+L000482,"caller: said demand too high, try later ...",capacity_issue
+L000483,"pls check: closing this, duplicate of yesterday'st icket kindly help",info
+L000484,"per chat - no action needed, juts updating the ticket 3rd time calling",info
+L000485,pls check: card charged but confirmation srceen never came kindly help,payment_failure
+L000486,caller: customer only wanted the invoice copy ...,info
+L000487,"caller: bank sms says deducted rs 8838, your side shows nothing",payment_failure
+L000488,"customer reports said demand too high, try later 3rd time calling",capacity_issue
+L000489,"pls check: closing this, duplicate of yesterday's ticket kindly help",info
+L000490,"per chat - new phone, cant get past the security question",auth_failure
+L000491,customer reports deleted item came back after refresh ...,data_sync_error
+L000492,"no action needed, just updating the ticket plz revert",info
+L000493,"pls check: tried gpay twice, both times cut, on transaction TXN-82652 created 3rd time calling",payment_failure
+L000494,customer reports ucstomer only wanted the invoice copy pls chk asap,info
+L000495,"fwd from store team: closing this, duplicate of yesterday's ticket 3rd time calling",info
+L000496,cust says card charged but confirmation screen never came,payment_failure
+L000497,"no action needed, just updating hte ticket",info
+L000498,customer reports keeps saying wrong pin though she typed the same one 3rd time calling,auth_failure
+L000499,cust says emi got deducted twice this month kindlyh elp,payment_failure
+L000500,password changed btu she didnt do it kindly help,security_alert

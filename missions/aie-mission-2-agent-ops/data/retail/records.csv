@@ -1,0 +1,301 @@
+txn_id,customer_id,item,amount,status,date,refunded
+ORD-10001,C1074,Backpack,8590,delivered,2026-11-20,no
+ORD-10002,C1026,Mixer grinder,11768,delivered,2026-11-07,no
+ORD-10003,C1027,Backpack,4325,delivered,2026-11-04,no
+ORD-10004,C1103,Air fryer,6428,delivered,2026-11-05,no
+ORD-10005,C1073,Mixer grinder,8977,delivered,2026-11-23,no
+ORD-10006,C1112,Running shoes,2362,in_progress,2026-11-18,no
+ORD-10007,C1039,Backpack,10463,delivered,2026-10-06,no
+ORD-10008,C1055,Wireless earbuds,8149,cancelled,2026-11-13,no
+ORD-10009,C1044,Cotton kurta,3806,delivered,2026-11-14,no
+ORD-10010,C1021,Air fryer,4196,cancelled,2026-11-01,no
+ORD-10011,C1032,Wireless earbuds,9752,delivered,2026-11-14,no
+ORD-10012,C1099,Cotton kurta,9242,delivered,2026-10-31,no
+ORD-10013,C1045,Backpack,13888,delivered,2026-11-03,no
+ORD-10014,C1079,Wireless earbuds,7837,delivered,2026-10-25,no
+ORD-10015,C1054,Air fryer,4860,delivered,2026-10-20,no
+ORD-10016,C1048,Wireless earbuds,12946,delivered,2026-11-13,no
+ORD-10017,C1097,Mixer grinder,10424,delivered,2026-10-30,no
+ORD-10018,C1051,Air fryer,1443,in_progress,2026-11-17,no
+ORD-10019,C1033,Running shoes,5960,delivered,2026-11-01,no
+ORD-10020,C1073,Backpack,13340,delivered,2026-11-30,no
+ORD-10021,C1031,Wireless earbuds,4924,delivered,2026-11-23,no
+ORD-10022,C1044,Air fryer,7128,delivered,2026-11-26,no
+ORD-10023,C1030,Air fryer,3752,delivered,2026-11-05,no
+ORD-10024,C1046,Wireless earbuds,10916,in_progress,2026-11-16,no
+ORD-10025,C1022,Mixer grinder,9417,delivered,2026-11-29,no
+ORD-10026,C1030,Wireless earbuds,1882,delivered,2026-11-22,no
+ORD-10027,C1047,Wireless earbuds,10984,delivered,2026-10-29,no
+ORD-10028,C1052,Smart watch,3672,delivered,2026-11-11,no
+ORD-10029,C1059,Cotton kurta,4431,delivered,2026-11-07,no
+ORD-10030,C1072,Air fryer,3053,delivered,2026-11-06,no
+ORD-10031,C1116,Cotton kurta,9960,delivered,2026-11-27,no
+ORD-10032,C1057,Running shoes,1966,delivered,2026-11-03,no
+ORD-10033,C1087,Running shoes,6595,delivered,2026-11-23,no
+ORD-10034,C1047,Running shoes,1193,delivered,2026-11-26,no
+ORD-10035,C1099,Running shoes,3707,cancelled,2026-11-23,no
+ORD-10036,C1109,Backpack,7454,delivered,2026-11-14,no
+ORD-10037,C1030,Wireless earbuds,961,delivered,2026-10-30,no
+ORD-10038,C1034,Wireless earbuds,5041,in_progress,2026-11-26,no
+ORD-10039,C1030,Running shoes,15197,delivered,2026-11-29,no
+ORD-10040,C1048,Cotton kurta,10352,delivered,2026-10-29,no
+ORD-10041,C1001,Smart watch,13142,delivered,2026-11-18,no
+ORD-10042,C1100,Cotton kurta,9343,delivered,2026-10-18,no
+ORD-10043,C1045,Backpack,9335,cancelled,2026-11-05,no
+ORD-10044,C1035,Air fryer,5153,cancelled,2026-10-22,no
+ORD-10045,C1039,Mixer grinder,4631,delivered,2026-11-18,no
+ORD-10046,C1093,Mixer grinder,8906,delivered,2026-11-28,no
+ORD-10047,C1115,Wireless earbuds,14566,delivered,2026-11-25,no
+ORD-10048,C1053,Cotton kurta,4530,delivered,2026-10-25,no
+ORD-10049,C1094,Backpack,3617,delivered,2026-11-06,no
+ORD-10050,C1028,Mixer grinder,14048,in_progress,2026-11-26,no
+ORD-10051,C1030,Wireless earbuds,13708,delivered,2026-11-07,no
+ORD-10052,C1033,Cotton kurta,5292,delivered,2026-11-15,no
+ORD-10053,C1031,Backpack,12542,delivered,2026-10-24,no
+ORD-10054,C1038,Mixer grinder,2090,delivered,2026-11-15,no
+ORD-10055,C1077,Wireless earbuds,5021,delivered,2026-11-22,no
+ORD-10056,C1099,Smart watch,2438,delivered,2026-10-21,no
+ORD-10057,C1094,Air fryer,1742,delivered,2026-10-30,no
+ORD-10058,C1090,Smart watch,2023,delivered,2026-11-14,no
+ORD-10059,C1093,Smart watch,4470,delivered,2026-11-28,no
+ORD-10060,C1070,Backpack,4806,in_progress,2026-11-08,no
+ORD-10061,C1037,Air fryer,12110,delivered,2026-11-11,no
+ORD-10062,C1019,Cotton kurta,9627,delivered,2026-11-27,no
+ORD-10063,C1067,Backpack,4551,delivered,2026-11-06,no
+ORD-10064,C1007,Backpack,9024,delivered,2026-11-06,no
+ORD-10065,C1109,Wireless earbuds,1989,delivered,2026-11-06,no
+ORD-10066,C1019,Smart watch,3230,delivered,2026-10-27,no
+ORD-10067,C1097,Air fryer,1761,delivered,2026-11-20,no
+ORD-10068,C1084,Wireless earbuds,4826,delivered,2026-11-17,no
+ORD-10069,C1112,Wireless earbuds,1016,cancelled,2026-11-29,no
+ORD-10070,C1093,Air fryer,5019,delivered,2026-11-19,no
+ORD-10071,C1041,Mixer grinder,3189,delivered,2026-11-22,no
+ORD-10072,C1080,Air fryer,4039,delivered,2026-11-18,no
+ORD-10073,C1019,Backpack,4450,delivered,2026-11-07,no
+ORD-10074,C1014,Air fryer,6037,delivered,2026-11-29,no
+ORD-10075,C1070,Air fryer,10394,delivered,2026-11-18,no
+ORD-10076,C1102,Wireless earbuds,3628,delivered,2026-11-09,no
+ORD-10077,C1023,Wireless earbuds,777,delivered,2026-10-29,no
+ORD-10078,C1024,Mixer grinder,13610,delivered,2026-11-04,no
+ORD-10079,C1098,Mixer grinder,9092,delivered,2026-12-01,no
+ORD-10080,C1039,Wireless earbuds,8169,delivered,2026-11-03,no
+ORD-10081,C1111,Air fryer,9928,in_progress,2026-10-08,no
+ORD-10082,C1010,Running shoes,2703,delivered,2026-11-08,no
+ORD-10083,C1081,Backpack,9459,delivered,2026-11-23,no
+ORD-10084,C1094,Backpack,6861,delivered,2026-10-31,no
+ORD-10085,C1029,Air fryer,9560,delivered,2026-11-14,no
+ORD-10086,C1036,Mixer grinder,5592,in_progress,2026-11-02,no
+ORD-10087,C1042,Mixer grinder,5978,delivered,2026-11-20,no
+ORD-10088,C1064,Backpack,1759,in_progress,2026-11-01,no
+ORD-10089,C1019,Cotton kurta,2436,delivered,2026-10-16,no
+ORD-10090,C1087,Running shoes,5018,delivered,2026-11-27,no
+ORD-10091,C1104,Air fryer,6410,cancelled,2026-10-26,no
+ORD-10092,C1053,Running shoes,1923,delivered,2026-11-08,no
+ORD-10093,C1029,Running shoes,4766,delivered,2026-11-16,no
+ORD-10094,C1039,Smart watch,3219,in_progress,2026-11-22,no
+ORD-10095,C1062,Mixer grinder,3067,delivered,2026-10-29,no
+ORD-10096,C1104,Running shoes,6281,delivered,2026-10-23,no
+ORD-10097,C1061,Smart watch,7068,delivered,2026-11-18,no
+ORD-10098,C1079,Air fryer,10491,delivered,2026-11-09,no
+ORD-10099,C1093,Smart watch,3975,delivered,2026-11-03,no
+ORD-10100,C1053,Wireless earbuds,2331,delivered,2026-11-08,yes
+ORD-10101,C1036,Backpack,17466,delivered,2026-11-17,no
+ORD-10102,C1087,Wireless earbuds,12330,delivered,2026-10-30,no
+ORD-10103,C1083,Mixer grinder,8161,delivered,2026-10-18,no
+ORD-10104,C1090,Smart watch,2824,delivered,2026-11-24,no
+ORD-10105,C1103,Smart watch,3610,delivered,2026-11-09,yes
+ORD-10106,C1043,Wireless earbuds,9893,delivered,2026-11-09,no
+ORD-10107,C1088,Backpack,1317,delivered,2026-10-13,no
+ORD-10108,C1004,Running shoes,14374,delivered,2026-11-18,no
+ORD-10109,C1001,Wireless earbuds,5340,delivered,2026-11-01,no
+ORD-10110,C1119,Wireless earbuds,4092,delivered,2026-11-26,no
+ORD-10111,C1022,Smart watch,8475,delivered,2026-11-07,no
+ORD-10112,C1045,Running shoes,6241,in_progress,2026-10-31,no
+ORD-10113,C1078,Air fryer,3121,delivered,2026-11-23,no
+ORD-10114,C1112,Smart watch,3809,delivered,2026-11-18,no
+ORD-10115,C1113,Mixer grinder,6522,cancelled,2026-11-25,no
+ORD-10116,C1013,Smart watch,6573,delivered,2026-10-15,no
+ORD-10117,C1050,Air fryer,7075,delivered,2026-11-12,no
+ORD-10118,C1101,Backpack,6865,delivered,2026-11-01,no
+ORD-10119,C1064,Running shoes,6246,delivered,2026-11-17,no
+ORD-10120,C1063,Smart watch,4142,delivered,2026-11-10,no
+ORD-10121,C1091,Mixer grinder,4693,delivered,2026-11-04,no
+ORD-10122,C1093,Air fryer,1844,in_progress,2026-10-03,no
+ORD-10123,C1030,Running shoes,17605,delivered,2026-11-26,no
+ORD-10124,C1083,Air fryer,1821,delivered,2026-10-28,no
+ORD-10125,C1087,Cotton kurta,6601,delivered,2026-11-23,no
+ORD-10126,C1041,Wireless earbuds,7278,delivered,2026-11-18,no
+ORD-10127,C1032,Mixer grinder,4861,delivered,2026-11-18,no
+ORD-10128,C1112,Smart watch,6960,delivered,2026-11-17,no
+ORD-10129,C1075,Mixer grinder,11537,delivered,2026-11-09,no
+ORD-10130,C1008,Air fryer,1601,delivered,2026-11-11,no
+ORD-10131,C1087,Smart watch,6603,delivered,2026-10-26,no
+ORD-10132,C1094,Smart watch,10661,in_progress,2026-10-24,no
+ORD-10133,C1025,Air fryer,1095,delivered,2026-11-07,no
+ORD-10134,C1075,Mixer grinder,13592,delivered,2026-11-15,no
+ORD-10135,C1089,Cotton kurta,4558,delivered,2026-11-16,no
+ORD-10136,C1031,Wireless earbuds,5232,delivered,2026-11-25,no
+ORD-10137,C1091,Mixer grinder,5322,delivered,2026-11-09,no
+ORD-10138,C1065,Cotton kurta,2654,delivered,2026-11-14,no
+ORD-10139,C1006,Wireless earbuds,3204,delivered,2026-10-29,no
+ORD-10140,C1111,Backpack,15106,in_progress,2026-11-17,no
+ORD-10141,C1005,Backpack,8232,delivered,2026-11-23,yes
+ORD-10142,C1050,Mixer grinder,3686,delivered,2026-10-05,no
+ORD-10143,C1110,Cotton kurta,6235,delivered,2026-11-21,no
+ORD-10144,C1076,Mixer grinder,9002,delivered,2026-11-22,no
+ORD-10145,C1042,Air fryer,12947,delivered,2026-10-30,no
+ORD-10146,C1036,Mixer grinder,5736,in_progress,2026-11-14,no
+ORD-10147,C1076,Running shoes,5474,delivered,2026-11-17,no
+ORD-10148,C1000,Wireless earbuds,664,delivered,2026-11-16,no
+ORD-10149,C1074,Smart watch,6722,delivered,2026-11-04,no
+ORD-10150,C1009,Air fryer,13843,cancelled,2026-11-16,no
+ORD-10151,C1090,Air fryer,3603,in_progress,2026-10-11,no
+ORD-10152,C1067,Wireless earbuds,12445,delivered,2026-11-03,no
+ORD-10153,C1074,Running shoes,13972,delivered,2026-11-11,no
+ORD-10154,C1117,Mixer grinder,3262,delivered,2026-11-23,no
+ORD-10155,C1063,Smart watch,3172,cancelled,2026-10-26,no
+ORD-10156,C1080,Air fryer,18242,delivered,2026-10-31,no
+ORD-10157,C1118,Air fryer,3973,cancelled,2026-11-25,no
+ORD-10158,C1078,Wireless earbuds,2216,delivered,2026-11-20,no
+ORD-10159,C1105,Backpack,3661,delivered,2026-11-20,no
+ORD-10160,C1082,Mixer grinder,14507,delivered,2026-11-05,no
+ORD-10161,C1089,Mixer grinder,805,cancelled,2026-11-21,no
+ORD-10162,C1105,Running shoes,8844,delivered,2026-11-26,no
+ORD-10163,C1047,Cotton kurta,12801,delivered,2026-10-25,no
+ORD-10164,C1046,Wireless earbuds,15241,in_progress,2026-11-18,no
+ORD-10165,C1020,Mixer grinder,3572,delivered,2026-11-27,no
+ORD-10166,C1026,Air fryer,2578,delivered,2026-11-29,no
+ORD-10167,C1063,Wireless earbuds,9397,delivered,2026-11-17,no
+ORD-10168,C1077,Backpack,9044,delivered,2026-11-18,no
+ORD-10169,C1028,Smart watch,1165,delivered,2026-10-31,no
+ORD-10170,C1099,Smart watch,11127,delivered,2026-10-12,no
+ORD-10171,C1052,Smart watch,2787,delivered,2026-11-14,no
+ORD-10172,C1001,Cotton kurta,13298,delivered,2026-11-18,no
+ORD-10173,C1053,Air fryer,7136,delivered,2026-11-09,no
+ORD-10174,C1082,Wireless earbuds,10066,delivered,2026-11-07,no
+ORD-10175,C1069,Backpack,4564,delivered,2026-11-14,no
+ORD-10176,C1086,Mixer grinder,11889,delivered,2026-11-07,no
+ORD-10177,C1081,Smart watch,9761,delivered,2026-10-28,no
+ORD-10178,C1091,Running shoes,3277,in_progress,2026-11-19,no
+ORD-10179,C1093,Smart watch,1394,delivered,2026-11-06,no
+ORD-10180,C1033,Mixer grinder,5184,delivered,2026-11-23,no
+ORD-10181,C1028,Running shoes,12900,delivered,2026-11-04,no
+ORD-10182,C1038,Mixer grinder,5593,delivered,2026-11-23,no
+ORD-10183,C1049,Wireless earbuds,2124,delivered,2026-11-23,no
+ORD-10184,C1068,Smart watch,6771,delivered,2026-11-14,no
+ORD-10185,C1002,Smart watch,15667,delivered,2026-11-18,yes
+ORD-10186,C1067,Running shoes,8388,delivered,2026-11-16,no
+ORD-10187,C1002,Wireless earbuds,5782,delivered,2026-11-27,no
+ORD-10188,C1002,Backpack,665,delivered,2026-10-27,no
+ORD-10189,C1097,Running shoes,10173,delivered,2026-10-14,no
+ORD-10190,C1034,Smart watch,4786,delivered,2026-10-25,no
+ORD-10191,C1038,Cotton kurta,8149,delivered,2026-11-15,no
+ORD-10192,C1056,Wireless earbuds,8118,delivered,2026-11-07,no
+ORD-10193,C1101,Smart watch,12699,delivered,2026-11-27,no
+ORD-10194,C1037,Wireless earbuds,12729,in_progress,2026-11-23,no
+ORD-10195,C1013,Running shoes,12085,delivered,2026-11-28,no
+ORD-10196,C1062,Air fryer,4414,cancelled,2026-11-18,no
+ORD-10197,C1118,Mixer grinder,9765,delivered,2026-11-18,no
+ORD-10198,C1047,Running shoes,10380,delivered,2026-11-19,no
+ORD-10199,C1036,Running shoes,9144,delivered,2026-10-10,no
+ORD-10200,C1037,Air fryer,4944,delivered,2026-11-27,yes
+ORD-10201,C1012,Wireless earbuds,12411,delivered,2026-11-10,no
+ORD-10202,C1071,Cotton kurta,17236,cancelled,2026-10-20,no
+ORD-10203,C1083,Wireless earbuds,10410,delivered,2026-10-30,no
+ORD-10204,C1084,Smart watch,5369,delivered,2026-11-22,no
+ORD-10205,C1072,Wireless earbuds,8413,delivered,2026-11-15,no
+ORD-10206,C1018,Backpack,7893,cancelled,2026-11-17,yes
+ORD-10207,C1104,Air fryer,2166,delivered,2026-10-26,no
+ORD-10208,C1054,Air fryer,15511,delivered,2026-11-26,no
+ORD-10209,C1099,Air fryer,3138,delivered,2026-11-04,no
+ORD-10210,C1003,Mixer grinder,8219,delivered,2026-11-08,no
+ORD-10211,C1021,Air fryer,12287,delivered,2026-10-17,no
+ORD-10212,C1051,Running shoes,10448,delivered,2026-11-03,no
+ORD-10213,C1062,Running shoes,6551,delivered,2026-11-05,no
+ORD-10214,C1054,Wireless earbuds,14342,delivered,2026-11-21,no
+ORD-10215,C1106,Mixer grinder,11306,delivered,2026-11-26,no
+ORD-10216,C1006,Wireless earbuds,12283,delivered,2026-11-18,no
+ORD-10217,C1032,Air fryer,11416,delivered,2026-11-19,no
+ORD-10218,C1078,Backpack,12110,in_progress,2026-10-19,no
+ORD-10219,C1096,Backpack,10366,delivered,2026-11-10,no
+ORD-10220,C1118,Air fryer,762,delivered,2026-11-22,no
+ORD-10221,C1112,Air fryer,4443,delivered,2026-10-17,no
+ORD-10222,C1057,Backpack,1075,delivered,2026-11-22,no
+ORD-10223,C1116,Smart watch,4100,in_progress,2026-11-29,no
+ORD-10224,C1054,Running shoes,8371,delivered,2026-10-25,no
+ORD-10225,C1064,Backpack,5721,delivered,2026-11-26,no
+ORD-10226,C1038,Wireless earbuds,4888,delivered,2026-10-16,no
+ORD-10227,C1107,Backpack,2455,in_progress,2026-11-07,no
+ORD-10228,C1019,Running shoes,10691,delivered,2026-11-21,no
+ORD-10229,C1061,Cotton kurta,4154,delivered,2026-11-30,no
+ORD-10230,C1101,Air fryer,2559,delivered,2026-11-22,no
+ORD-10231,C1045,Running shoes,14255,delivered,2026-10-14,no
+ORD-10232,C1075,Smart watch,1313,delivered,2026-11-07,yes
+ORD-10233,C1019,Wireless earbuds,2862,delivered,2026-11-27,yes
+ORD-10234,C1114,Backpack,1582,delivered,2026-11-13,no
+ORD-10235,C1066,Air fryer,12488,delivered,2026-11-13,no
+ORD-10236,C1013,Wireless earbuds,6662,in_progress,2026-11-26,no
+ORD-10237,C1064,Running shoes,4626,delivered,2026-10-18,no
+ORD-10238,C1005,Mixer grinder,9341,delivered,2026-11-16,no
+ORD-10239,C1086,Mixer grinder,4907,delivered,2026-11-20,no
+ORD-10240,C1030,Cotton kurta,5619,cancelled,2026-11-05,no
+ORD-10241,C1099,Air fryer,7248,delivered,2026-10-29,no
+ORD-10242,C1117,Wireless earbuds,6231,in_progress,2026-11-05,no
+ORD-10243,C1098,Smart watch,3648,delivered,2026-11-09,no
+ORD-10244,C1050,Wireless earbuds,5349,delivered,2026-11-09,no
+ORD-10245,C1001,Backpack,8108,delivered,2026-10-18,no
+ORD-10246,C1004,Smart watch,5233,delivered,2026-11-19,no
+ORD-10247,C1008,Backpack,2542,delivered,2026-11-20,no
+ORD-10248,C1000,Air fryer,5473,delivered,2026-11-20,no
+ORD-10249,C1081,Wireless earbuds,16651,delivered,2026-11-04,no
+ORD-10250,C1071,Wireless earbuds,7208,delivered,2026-10-19,no
+ORD-10251,C1115,Mixer grinder,2466,in_progress,2026-11-16,no
+ORD-10252,C1063,Smart watch,2934,delivered,2026-10-27,no
+ORD-10253,C1062,Wireless earbuds,4898,delivered,2026-10-28,no
+ORD-10254,C1075,Smart watch,10561,delivered,2026-11-23,no
+ORD-10255,C1006,Air fryer,4181,delivered,2026-11-20,no
+ORD-10256,C1118,Mixer grinder,9063,delivered,2026-10-24,no
+ORD-10257,C1060,Running shoes,2399,in_progress,2026-11-25,no
+ORD-10258,C1036,Cotton kurta,9510,delivered,2026-11-27,no
+ORD-10259,C1082,Cotton kurta,5812,delivered,2026-11-22,no
+ORD-10260,C1098,Wireless earbuds,6375,delivered,2026-11-14,no
+ORD-10261,C1064,Backpack,5664,delivered,2026-10-26,no
+ORD-10262,C1063,Backpack,15907,delivered,2026-11-20,no
+ORD-10263,C1112,Wireless earbuds,4822,delivered,2026-11-13,no
+ORD-10264,C1032,Cotton kurta,6089,delivered,2026-11-25,no
+ORD-10265,C1067,Cotton kurta,9120,delivered,2026-11-04,no
+ORD-10266,C1046,Backpack,4505,delivered,2026-11-16,no
+ORD-10267,C1074,Running shoes,6002,in_progress,2026-11-10,no
+ORD-10268,C1110,Smart watch,2365,delivered,2026-11-03,no
+ORD-10269,C1066,Backpack,5551,in_progress,2026-11-25,no
+ORD-10270,C1104,Mixer grinder,4766,delivered,2026-10-20,no
+ORD-10271,C1001,Air fryer,7241,delivered,2026-10-22,no
+ORD-10272,C1013,Wireless earbuds,13929,delivered,2026-10-24,no
+ORD-10273,C1086,Backpack,12039,delivered,2026-11-24,no
+ORD-10274,C1092,Air fryer,2229,delivered,2026-11-08,no
+ORD-10275,C1103,Running shoes,2268,delivered,2026-11-04,no
+ORD-10276,C1040,Wireless earbuds,4567,in_progress,2026-11-19,no
+ORD-10277,C1083,Running shoes,6548,delivered,2026-11-17,no
+ORD-10278,C1111,Cotton kurta,13503,delivered,2026-11-16,no
+ORD-10279,C1063,Cotton kurta,4473,delivered,2026-11-24,no
+ORD-10280,C1047,Smart watch,7431,delivered,2026-11-27,no
+ORD-10281,C1020,Smart watch,5438,delivered,2026-10-24,no
+ORD-10282,C1062,Running shoes,7141,cancelled,2026-11-14,no
+ORD-10283,C1059,Smart watch,2063,in_progress,2026-11-18,no
+ORD-10284,C1013,Backpack,3174,delivered,2026-11-20,no
+ORD-10285,C1058,Running shoes,3341,delivered,2026-10-08,no
+ORD-10286,C1085,Wireless earbuds,10233,delivered,2026-10-15,no
+ORD-10287,C1026,Backpack,9229,delivered,2026-11-13,no
+ORD-10288,C1005,Cotton kurta,2356,delivered,2026-11-06,no
+ORD-10289,C1032,Air fryer,4883,delivered,2026-11-09,no
+ORD-10290,C1010,Wireless earbuds,4915,delivered,2026-10-24,no
+ORD-10291,C1033,Wireless earbuds,7656,delivered,2026-10-13,no
+ORD-10292,C1111,Mixer grinder,7237,delivered,2026-11-10,no
+ORD-10293,C1114,Cotton kurta,4527,delivered,2026-11-08,no
+ORD-10294,C1016,Mixer grinder,14674,delivered,2026-11-14,no
+ORD-10295,C1015,Running shoes,4899,cancelled,2026-10-30,no
+ORD-10296,C1086,Running shoes,4279,delivered,2026-10-20,no
+ORD-10297,C1104,Mixer grinder,12303,delivered,2026-11-18,no
+ORD-10298,C1066,Running shoes,2090,delivered,2026-10-29,no
+ORD-10299,C1041,Mixer grinder,11605,cancelled,2026-11-04,no
+ORD-10300,C1022,Wireless earbuds,3188,delivered,2026-10-23,no
