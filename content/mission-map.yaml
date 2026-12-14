@@ -43,37 +43,30 @@ cohort:
   url: https://codebasics.io/bootcamps/ai-engineering-bootcamp-software-engineers
 steps:
   learn:
-    line: Learn only what the job needs.
+    line: Only what the job needs.
     points:
-      - Skills are ordered by how often real job posts require them, so you learn the most-hired skills first.
-      - LLMs, RAG and agents come first. Machine learning is still in, but compressed. Cloud and deployment are core, not an add-on.
-      - 'Agent reliability is new: guardrails, evaluation and observability now show up in real job requirements.'
-      - What the job needs keeps changing, so we scan the latest 1,000 AI engineer job posts every week and update this mission map.
-      - Targeting big product companies? Customize adds a weekly DSA track, because DSA is still their first filter.
-      - Free resources only, with the exact video parts to watch or skip once you customize your map.
+      - Ordered by what 1,000 new job posts ask for, updated every week.
+      - LLMs, RAG and agents first. Machine learning, compressed. Cloud is core.
+      - Free resources, with the exact video parts to watch or skip.
   do:
-    line: Build real, industry-based projects.
+    line: Build what companies build.
     points:
-      - 'Each phase ends with a project that proves it: a RAG chatbot, an agent, a hybrid classifier and a live deployment.'
-      - Each comes with starter code and data on GitHub, in the industry you pick.
-      - Use an AI assistant as your tutor, but write the code yourself.
+      - '4 industry projects: a RAG chatbot, an agent, a hybrid classifier, a live deployment.'
+      - Starter code and data on GitHub, in the industry you pick.
+      - AI is your tutor. You write the code.
   show:
-    line: The real game is not just learning. It is showing.
+    line: The real game is showing.
     points:
-      - Push every project to GitHub with a clear README and screenshots.
-      - Post it on LinkedIn with a 2-minute demo video. Tag Codebasics.
-      - Publish a portfolio page on GitHub Pages that links all your projects.
-      - Comment on AI posts every week, so people already know you when you reach out.
+      - Every project on GitHub, with a clear README.
+      - A 2-minute demo on LinkedIn for each one.
+      - One portfolio page that links them all.
   approach:
-    line: Build your network early, then reach out with proof.
+    line: Network early. Reach out with proof.
     points:
-      - 'Start in week 1: tick the LinkedIn checklist and build a referral pool of 5 to 10 learners who refer each other later.'
-      - Connect with 5 people every week. Give before you ask.
-      - Cold email hiring managers with one project link that matches their job.
-      - Make short cold calls and ask for referrals. Follow up once, politely.
-      - Apply to 10 matched jobs a week, not 100 random ones.
-      - Practise AI system design and the story of each project, out loud.
-      - 'Mentor others: answer questions, run a study session, teach what you build.'
+      - 'Week 1: LinkedIn checklist and a referral pool of 5 to 10 learners.'
+      - 5 new connections a week. Give before you ask.
+      - Cold emails and calls to hiring managers, with one project link.
+      - 10 matched applications a week, not 100 random ones.
 phases:
   - id: 0
     name: Before you start
@@ -115,7 +108,7 @@ skill_map:
   MCP: agents
   LangChain or LlamaIndex: rag
   APIs and FastAPI: web
-  SQL: data
+  SQL: sqlbasics
   Cloud (AWS, Azure, GCP): cloud
   Docker and Kubernetes: cloud
   MLOps and CI/CD: mlops
@@ -247,7 +240,7 @@ blocks:
     phase: 0
     hours: 3
     skill: null
-    name: 'Before you start: fit and study slot'
+    name: Is AI engineering for you? Pick your weekly study slot
     why: 'Check that the role fits you before you invest months in it. The mindset: be an expert handyman. Strong fundamentals, wide knowledge of tools, and the judgement to pick the
       right tool for each job.'
     topics:

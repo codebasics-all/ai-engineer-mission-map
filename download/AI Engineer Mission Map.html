@@ -248,6 +248,76 @@ h2.four u{text-decoration-color:var(--lime);text-decoration-thickness:.3em;text-
   .brand{display:none}
 }
 @media print{header.top,.acts,#trk,.help,footer .noprint,.ck{display:none!important}details.more{display:none}.wk{break-inside:avoid;box-shadow:none}body{background:#fff}}
+
+/* ---- v8 polish: more air, less noise ---- */
+body{font-size:16px;line-height:1.6}
+.wrap{max-width:1040px;padding:0 24px}
+.card{border-color:#E9ECF3;border-radius:20px;box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.04)}
+.hero{padding:76px 0 8px}
+.hero h1{margin:18px 0 18px;line-height:1.02}
+.hero .lead{font-size:clamp(18px,2.2vw,22px);font-weight:500;margin:0 0 36px;color:var(--ink2)}
+.auto{padding:18px 22px;gap:20px;background:linear-gradient(90deg,#F4F8FF,#fff);border-color:#D6E3FC}
+.auto b{font-size:16px}
+.auto #cLine{font-size:13.5px;color:var(--muted);margin-top:3px}
+h2.four{margin:80px 0 22px;font-size:clamp(26px,3.6vw,36px);line-height:1.15}
+.big4{gap:14px}
+.b4{padding:22px 20px 18px;border-width:1.5px;border-radius:20px}
+.b4 .n{font-size:11.5px}
+.tap{margin:16px 0 0;font-size:13.5px}
+.sect{margin:112px 0}
+.sh{margin-bottom:26px;gap:18px}
+.sh h2{font-size:clamp(30px,4.4vw,46px);line-height:1.04}
+.sh p{font-size:16px;margin-top:10px;max-width:62ch;line-height:1.55}
+#pulse .card{padding:30px 34px}
+.pcols{gap:44px}
+.bars{gap:16px 32px}
+.bar{font-size:14.5px;gap:6px 10px}
+.bar i{height:6px}
+.src{margin-top:22px;font-size:12.5px;line-height:1.6}
+.card.sum{padding:20px 24px;margin-bottom:22px}
+.wk{grid-template-columns:150px 1fr;margin-bottom:20px}
+.wl{padding:24px 20px;background:#F8F9FC;border-right-color:#EEF0F5}
+.wl .wn{font-size:32px}
+.wl .tg{margin-top:14px}
+.wl .wp{margin-top:14px}
+.items{padding:10px 0}
+.it{padding:14px 26px 14px 18px;gap:12px}
+.it+.it{border-top:1px solid #F2F3F7}
+.it .t{font-weight:650;font-size:16px}
+.it .m{margin-top:5px;font-size:13px}
+.it .m .tag.c-learn,.it.sub .m .tag.c-do{display:none}
+details.more{margin-top:8px}
+details.more>summary{font-size:13px}
+.gh{padding:20px 26px 6px}
+.gh.ph2 .tag{display:none}
+.gh.ph2 h4{font:800 12px var(--b);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.dp{padding:26px 28px;margin-bottom:18px}
+.coh{padding:32px 34px}
+#trk .card{padding:24px 26px}
+footer{margin-top:96px}
+.it>div{display:flex;flex-wrap:wrap;align-items:center;column-gap:16px}
+.it>div>.t{flex-basis:100%}
+.it>div>details.more{margin-top:5px}
+.it>div>details.more[open]{flex-basis:100%}
+.spanel{margin-top:14px;padding:28px 30px;border-width:1.5px}
+.spanel h3{font-size:clamp(26px,3.4vw,34px)}
+.spanel ul{margin:14px 0 0;padding-left:20px;font-size:16px}.spanel li{margin:8px 0}
+.spanel .mini{gap:10px;margin-top:20px}
+.b4.c-learn{--c:var(--learn)}.b4.c-do{--c:var(--do)}.b4.c-show{--c:var(--show)}.b4.c-approach{--c:var(--approach)}
+@media (max-width:760px){
+  .wrap{padding:0 20px}
+  .hero{padding:44px 0 4px}
+  .hero .lead{margin-bottom:26px}
+  h2.four{margin-top:56px}
+  .sect{margin:76px 0}
+  #pulse .card{padding:22px 20px}
+  .wk{grid-template-columns:1fr}
+  .wl{padding:18px 18px 14px}
+  .it{padding:14px 18px 14px 12px}
+  .gh{padding:18px 18px 4px}
+  .dp,.coh{padding:22px 20px}
+  .spanel{padding:22px 20px}
+}
 </style>
 </head>
 <body>
@@ -267,10 +337,10 @@ h2.four u{text-decoration-color:var(--lime);text-decoration-thickness:.3em;text-
       <div class="at"><span class="ai"><span data-i="refresh-cw"></span></span><div><b>The first mission map that updates automatically every week.</b><span id="cLine"></span></div></div>
       <button class="btn primary" id="cStatus"><span data-i="github"></span><span class="t">Update from GitHub</span></button>
     </div>
-    <h2 class="four">The market is competitive. You need to do <u>4 things at once</u>:</h2>
+    <h2 class="four">The market is competitive.<br>Do <u>4 things at once</u>.</h2>
     <div class="big4" id="big4" role="tablist"></div>
     <div class="card spanel hide" id="stepPanel" role="tabpanel"></div>
-    <p class="tap" id="tapHint">Tap each one to see what it means.</p>
+    <p class="tap" id="tapHint">Tap one to see how.</p>
   </section>
 
   <section class="sect hide" id="pulse">
@@ -282,7 +352,7 @@ h2.four u{text-decoration-color:var(--lime);text-decoration-thickness:.3em;text-
   </section>
 
   <section class="sect" id="road">
-    <div class="sh"><div><h2 id="roadH">Your week-by-week map</h2><p id="roadP"></p></div><span class="sp"></span><button class="btn primary" id="custBtn"><span data-i="sliders-horizontal"></span>Customize my map</button></div>
+    <div class="sh"><div><h2 id="roadH">Your week-by-week map</h2><p id="roadP"></p></div><span class="sp"></span><button class="btn primary" id="custBtn"><span data-i="sliders-horizontal"></span>Customize</button></div>
     <div class="card sum" id="sum"></div>
     <div id="weeks"></div>
   </section>
@@ -294,7 +364,7 @@ h2.four u{text-decoration-color:var(--lime);text-decoration-thickness:.3em;text-
   <section class="sect" id="cohort"></section>
 
   <section class="sect" id="trk">
-    <div class="sh"><div><h2>Track it in Excel</h2><p>No login, no server. Your progress lives in an Excel file on your laptop.</p></div></div>
+    <div class="sh"><div><h2>Track it in Excel</h2><p>No login. Your progress lives in one Excel file on your laptop.</p></div></div>
     <div class="card"><div id="trkBox"></div></div>
     <input type="file" id="trkFile" accept=".xlsx" class="hide">
   </section>
@@ -469,43 +539,36 @@ const BUILTIN={
  },
  "steps": {
   "learn": {
-   "line": "Learn only what the job needs.",
+   "line": "Only what the job needs.",
    "points": [
-    "Skills are ordered by how often real job posts require them, so you learn the most-hired skills first.",
-    "LLMs, RAG and agents come first. Machine learning is still in, but compressed. Cloud and deployment are core, not an add-on.",
-    "Agent reliability is new: guardrails, evaluation and observability now show up in real job requirements.",
-    "What the job needs keeps changing, so we scan the latest 1,000 AI engineer job posts every week and update this mission map.",
-    "Targeting big product companies? Customize adds a weekly DSA track, because DSA is still their first filter.",
-    "Free resources only, with the exact video parts to watch or skip once you customize your map."
+    "Ordered by what 1,000 new job posts ask for, updated every week.",
+    "LLMs, RAG and agents first. Machine learning, compressed. Cloud is core.",
+    "Free resources, with the exact video parts to watch or skip."
    ]
   },
   "do": {
-   "line": "Build real, industry-based projects.",
+   "line": "Build what companies build.",
    "points": [
-    "Each phase ends with a project that proves it: a RAG chatbot, an agent, a hybrid classifier and a live deployment.",
-    "Each comes with starter code and data on GitHub, in the industry you pick.",
-    "Use an AI assistant as your tutor, but write the code yourself."
+    "4 industry projects: a RAG chatbot, an agent, a hybrid classifier, a live deployment.",
+    "Starter code and data on GitHub, in the industry you pick.",
+    "AI is your tutor. You write the code."
    ]
   },
   "show": {
-   "line": "The real game is not just learning. It is showing.",
+   "line": "The real game is showing.",
    "points": [
-    "Push every project to GitHub with a clear README and screenshots.",
-    "Post it on LinkedIn with a 2-minute demo video. Tag Codebasics.",
-    "Publish a portfolio page on GitHub Pages that links all your projects.",
-    "Comment on AI posts every week, so people already know you when you reach out."
+    "Every project on GitHub, with a clear README.",
+    "A 2-minute demo on LinkedIn for each one.",
+    "One portfolio page that links them all."
    ]
   },
   "approach": {
-   "line": "Build your network early, then reach out with proof.",
+   "line": "Network early. Reach out with proof.",
    "points": [
-    "Start in week 1: tick the LinkedIn checklist and build a referral pool of 5 to 10 learners who refer each other later.",
-    "Connect with 5 people every week. Give before you ask.",
-    "Cold email hiring managers with one project link that matches their job.",
-    "Make short cold calls and ask for referrals. Follow up once, politely.",
-    "Apply to 10 matched jobs a week, not 100 random ones.",
-    "Practise AI system design and the story of each project, out loud.",
-    "Mentor others: answer questions, run a study session, teach what you build."
+    "Week 1: LinkedIn checklist and a referral pool of 5 to 10 learners.",
+    "5 new connections a week. Give before you ask.",
+    "Cold emails and calls to hiring managers, with one project link.",
+    "10 matched applications a week, not 100 random ones."
    ]
   }
  },
@@ -567,7 +630,7 @@ const BUILTIN={
   "MCP": "agents",
   "LangChain or LlamaIndex": "rag",
   "APIs and FastAPI": "web",
-  "SQL": "data",
+  "SQL": "sqlbasics",
   "Cloud (AWS, Azure, GCP)": "cloud",
   "Docker and Kubernetes": "cloud",
   "MLOps and CI/CD": "mlops",
@@ -771,7 +834,7 @@ const BUILTIN={
    "phase": 0,
    "hours": 3,
    "skill": null,
-   "name": "Before you start: fit and study slot",
+   "name": "Is AI engineering for you? Pick your weekly study slot",
    "why": "Check that the role fits you before you invest months in it. The mindset: be an expert handyman. Strong fundamentals, wide knowledge of tools, and the judgement to pick the right tool for each job.",
    "topics": [
     "How ML, deep learning, Gen AI and agentic AI fit together",
@@ -3064,7 +3127,7 @@ const BUILTIN={
    "insight": "Azure topped our AI job analysis for cloud. A live link on your resume is an unfair advantage."
   }
  ],
- "version": "2026.12.14.0820",
+ "version": "2026.12.14.0830",
  "updated": "14 Dec 2026"
 };
 const BUILTIN_PULSE={
@@ -3976,7 +4039,7 @@ function weekPlan(){
 let STEPTXT={},COHORT=null,SKILLMAP={},OPENSTEP=null;
 function renderSteps(){
   const wp=weekPlan(),hs={learn:0,do:0,show:0,approach:0};wp.items.forEach(it=>hs[it.step]+=it.h);
-  $('#big4').innerHTML=Object.entries(STEPS).map(([k,s],i)=>`<button class="b4 c-${k} ${OPENSTEP===k?'on':''}" data-s="${k}" role="tab" aria-selected="${OPENSTEP===k}"><span class="n">${i+1} · ABOUT ${Math.round(hs[k])} H</span><span class="w">${s[0]}</span><span class="ar">${ic('chevron-down')}</span></button>`).join('');
+  $('#big4').innerHTML=Object.entries(STEPS).map(([k,s],i)=>`<button class="b4 c-${k} ${OPENSTEP===k?'on':''}" data-s="${k}" role="tab" aria-selected="${OPENSTEP===k}"><span class="n">${i+1} · ${Math.round(hs[k])} HOURS</span><span class="w">${s[0]}</span><span class="ar">${ic('chevron-down')}</span></button>`).join('');
   $$('#big4 .b4').forEach(b=>b.onclick=()=>{OPENSTEP=OPENSTEP===b.dataset.s?null:b.dataset.s;renderSteps()});
   const pn=$('#stepPanel');$('#tapHint').classList.toggle('hide',!!OPENSTEP);
   if(!OPENSTEP){pn.classList.add('hide');return}
@@ -3985,12 +4048,12 @@ function renderSteps(){
   if(k==='learn'&&MARKET){const T=(MARKET.tech||(MARKET.skills||[]).filter(x=>!CORE_NAMES.includes(x[0]))).slice(0,4);extra=`<div class="mini">${T.map(x=>`<div>${ic('trending-up')}<div><b>${esc(x[0])}</b><span>${Math.round(x[1])}% of the latest job posts</span></div></div>`).join('')}</div><p class="tap"><button class="lnk" data-go="pulse">See all skills from the latest ${MARKET.jobs||''} job posts ${ic('arrow-right')}</button></p>`}
   if(k==='do'){const pl=buildPlan();extra=`<div class="mini">${pl.ms.map(m=>`<a href="${esc(CONFIG.repoBase+m.repo)}" target="_blank" rel="noopener">${ic('github')}<div><b>Mission ${m.n}: ${esc(m.title)}</b><span>${esc(m.hook)}</span></div></a>`).join('')}</div>`}
   if(k==='approach'){extra=`<p class="tap">Your Approach weeks have message templates, a cold call script and AI prompts for each step.</p>`}
-  pn.innerHTML=`<h3>${ic(s[1])} ${s[0]}: ${esc(t.line||'')}</h3><ul>${(t.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${extra}`;
+  pn.innerHTML=`<h3>${ic(s[1])} ${esc(t.line||s[0])}</h3><ul>${(t.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${extra}`;
   pn.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$('#'+b.dataset.go).scrollIntoView({behavior:'smooth'}));
 }
 function cLine(){
   const live=CONTENT.source==='github',when=CONTENT.updated||CONTENT.version,M=MARKET;
-  $('#cLine').innerHTML=`${M&&M.jobs?`Based on the latest ${Number(M.jobs).toLocaleString('en-IN')} AI engineer job posts, scanned ${esc(M.updated)}. `:''}${live?`Content updated ${esc(when)}.`:`Built-in version from ${esc(when)}. Tap Update to get the newest.`}`;
+  $('#cLine').innerHTML=`${M&&M.jobs?`Built from ${Number(M.jobs).toLocaleString('en-IN')} new AI engineer job posts. `:''}${live?`Updated ${esc(when)}.`:`Last updated ${esc(when)}.`}`;
 }
 function renderCStatus(state){const b=$('#cStatus');if(!b)return;b.classList.toggle('busy',state==='busy');
   b.querySelector('.t').textContent=state==='busy'?'Checking GitHub…':'Update from GitHub';
@@ -4002,7 +4065,7 @@ function renderDeeper(){const el=$('#deeper');let h='';
   adv.forEach(p=>{const bs=FUND.filter(f=>f.gate===p.id);h+=`<div class="card dp"><h3>${esc(p.name)} <span class="chip grey">Optional for you</span></h3><p>${esc(p.note||'')} It is already in your plan if you pick Developer or Data professional in Customize.</p>${bs.map(f=>`<details class="more"><summary>${esc(f.name)} ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p><p><b>Topics:</b> ${esc((f.topics||[]).join(' · '))}</p>${plist(f.links,f)}${f.task?`<h5>Build</h5><p>${esc(f.task)}</p>`:''}</div></details>`).join('')}</div>`});
   if(SPECS.length)h+=`<div class="card dp"><h3>Optional specializations</h3><p>Each of these appears in relatively few job posts. Pick one only when your target roles ask for it.</p><div class="tbl">${SPECS.map(x=>`<div class="tr"><b>${esc(x.name)}</b><span>${esc(x.when)}</span><span>${(x.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join('<br>')}</span></div>`).join('')}</div></div>`;
   if(AUDIENCE)h+=`<div class="card dp"><h3>Freshers vs experienced professionals</h3><p>${esc(AUDIENCE.intro)}</p><div class="tbl"><div class="tr th"><b>You are</b><span>Go deep on</span><span>Can go lighter on</span></div>${AUDIENCE.rows.map(r=>`<div class="tr"><b>${esc(r.who)}</b><span>${esc(r.deep)}</span><span>${esc(r.light)}</span></div>`).join('')}</div><p class="tap">${esc(AUDIENCE.tip||'')}</p></div>`;
-  el.innerHTML=h?`<div class="sh"><div><h2>Go deeper</h2><p>Optional extras, from the same mission map.</p></div></div>${h}`:'';paintIcons(el)}
+  el.innerHTML=h?`<div class="sh"><div><h2>Go deeper</h2><p>Optional extras, when you want more.</p></div></div>${h}`:'';paintIcons(el)}
 function renderShorts(){const el=$('#shorts'),S2=SHORTS,it=(S2&&S2.items||[]).filter(x=>/^[\w-]{11}$/.test(x.id));
   if(!it.length){el.classList.add('hide');return}el.classList.remove('hide');
   el.innerHTML=`<div class="sh"><div><h2>${esc(S2.title||'Career guidance in 60 seconds')}</h2><p>${esc(S2.text||'')}</p></div><span class="sp"></span>${S2.channel?`<a class="btn sm" href="${esc(S2.channel)}" target="_blank" rel="noopener">${ic('circle-play')}All Shorts</a>`:''}</div>
@@ -4013,7 +4076,7 @@ function renderCohort(){const c=COHORT,el=$('#cohort');if(!c||!c.url){el.classLi
 const itemDetail=it=>{
   if(it.f){const f=it.f,sk=(f.skim||[]).join(', '),fo=(f.focus||[]).join(', ');
     const fs=f.lvl===1&&fo?`<div class="fs"><b>You know the basics.</b> ${sk?'Skip: '+esc(sk)+'. ':''}Focus on: ${esc(fo)}.</div>`:f.lvl===2&&fo?`<div class="fs"><b>Quick refresh.</b> Only check: ${esc(fo)}.</div>`:(sk&&fo?`<div class="fs"><b>Know some of this?</b> Skip: ${esc(sk)}. Focus on: ${esc(fo)}.</div>`:'');
-    return `<details class="more"><summary>Free resources ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p>${fs}${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}${f.prompt?`<div class="aip"><div class="h">${ic('wand-sparkles')}Learn it with AI<button class="btn sm" data-copy="f:${esc(f.id)}">${ic('copy')}Copy prompt</button></div>${esc(f.prompt)}</div>`:''}</div></details>`}
+    return `<details class="more"><summary>Resources ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p>${fs}${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}${f.prompt?`<div class="aip"><div class="h">${ic('wand-sparkles')}Learn it with AI<button class="btn sm" data-copy="f:${esc(f.id)}">${ic('copy')}Copy prompt</button></div>${esc(f.prompt)}</div>`:''}</div></details>`}
   const m=it.m,x=it.k.split(':')[1];
   if(x==='w0')return `<details class="more"><summary>LinkedIn post template ${ic('chevron-down')}</summary><div class="dbox"><div class="pre">${esc(post(m))}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-copy="post:${m.code}">${ic('copy')}Copy post</button></div></div></details>`;
   if(x==='p0')return `<details class="more"><summary>Interview questions ${ic('chevron-down')}</summary><div class="dbox"><ul>${m.interview.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div></details>`;
@@ -4030,13 +4093,13 @@ function renderPlan(scroll){
   const all=wp.items,dn=all.filter(it=>done(it.k)).length,pct=all.length?Math.round(dn/all.length*100):0;
   const end=addDays(st,wp.W*7-1),P=S.prefs;
   $('#roadH').textContent=`Your ${wp.W}-week map`;
-  $('#roadP').innerHTML=S.generated?`Customized for you: ${esc((STAGES.find(x=>x[0]===P.stage)||STAGES[1])[1])}, ${P.hours} hours a week, ${esc(dom().label)} projects.`:`The default map: ${P.hours} hours a week, starting from zero. <button class="lnk" data-cust>Customize it</button> to skip what you know.`;
+  $('#roadP').innerHTML=S.generated?`Built for you: ${esc((STAGES.find(x=>x[0]===P.stage)||STAGES[1])[1])} · ${P.hours} hours a week · ${esc(dom().label)} projects.`:`${P.hours} hours a week, starting from zero. <button class="lnk" data-cust>Customize</button> to skip what you know.`;
   $('#sum').innerHTML=`<div class="prog"><div class="t"><span>${dn} of ${all.length} tasks done</span><span>${pct}%</span></div><i><em style="width:${pct}%"></em></i></div><span class="chip grey">${ic('calendar-days')}${fmtShort(addDays(st,0))} to ${fmtDate(end)}</span><span class="chip grey">${ic('clock')}${Math.round(wp.hours)} hours</span>`;
   const used=new Set();
   $('#weeks').innerHTML=wp.weeks.map(w=>{
     const ws=addDays(st,(w.n-1)*7),we=addDays(st,w.n*7-1);let html='',lastM=null;
     w.cont.forEach(it=>{html+=`<li class="it"><span></span><div><div class="t" style="color:var(--muted)">Keep going: ${esc(it.f.name.replace(/^AI Literacy: /,''))}</div><div class="m"><span class="tag c-${it.step}">${STEPS[it.step][0]}</span><span>continued from week ${it.wk}</span></div></div></li>`});
-    w.items.forEach(it=>{if(it.m){if(lastM!==it.m.code){html+=missionHead(it.m,!used.has(it.m.code));used.add(it.m.code);lastM=it.m.code}}else{const ph=it.f.gate==='dsa'?{short:'DSA',name:'Weekly DSA practice, for product-company interviews'}:PH(it.f.gate);if(lastM!=='p'+it.f.gate){html+=`<li class="gh ph2"><span class="tag c-${it.step}">${ic(it.step==='approach'?'send':it.f.gate==='dsa'?'brain':'book-open')}${esc(ph.short||'')}</span><h4>${esc(ph.name||'')}</h4></li>`}lastM='p'+it.f.gate}html+=itemRow(it)});
+    w.items.forEach(it=>{if(it.m){if(lastM!==it.m.code){html+=missionHead(it.m,!used.has(it.m.code));used.add(it.m.code);lastM=it.m.code}}else{const ph=it.f.gate==='dsa'?{short:'DSA',name:'Weekly DSA practice'}:PH(it.f.gate);if(lastM!=='p'+it.f.gate){html+=`<li class="gh ph2"><span class="tag c-${it.step}">${ic(it.step==='approach'?'send':it.f.gate==='dsa'?'brain':'book-open')}${esc(ph.short||'')}</span><h4>${esc(ph.name||'')}</h4></li>`}lastM='p'+it.f.gate}html+=itemRow(it)});
     const its=w.items,wd=its.filter(it=>done(it.k)).length,steps=[...new Set(its.map(it=>it.step).concat(w.cont.map(it=>it.step)))];
     const isNow=w.n===cur,isDone=its.length&&wd===its.length;
     return `<article class="card wk ${isNow?'now':''} ${isDone?'done':''}" id="w${w.n}"><div class="wl"><div class="wn">Week ${w.n}</div><div class="wd">${fmtShort(ws)} to ${fmtShort(we)}</div><div class="tg">${steps.map(s=>`<span class="tag c-${s}">${STEPS[s][0]}</span>`).join('')}</div>${its.length?`<div class="wp">${wd}/${its.length} done</div>`:''}${isNow?`<span class="chip">${ic('map-pin')}This week</span>`:''}</div><ul class="items">${html}</ul></article>`}).join('');
@@ -4081,9 +4144,9 @@ function renderPulse(){
   $$('#pulseTabs button').forEach(b=>b.onclick=()=>{REGION=b.dataset.r;renderPulse()});
   const src=REGION==='all'?M:R[REGION],n=REGION==='all'?M.jobs:src.jobs;
   let tech=src.tech||(src.skills||[]).filter(x=>!CORE_NAMES.includes(x[0])),core=src.core||(src.skills||[]).filter(x=>CORE_NAMES.includes(x[0]));
-  $('#pulseH').textContent=`What the latest ${n?Number(n).toLocaleString('en-IN')+' ':''}AI engineer jobs ask for`;
+  $('#pulseH').textContent=`What ${n?Number(n).toLocaleString('en-IN')+' ':''}AI engineer jobs ask for`;
   const cs=M.countries?Object.keys(M.countries).length:0;
-  $('#pulseLede').innerHTML=`This map updates every week from the latest AI engineer job posts${cs>2?` across ${cs} countries`:''}. Last scan: <b>${esc(M.updated||'')}</b>. Tap a week to jump to where you learn it.`;
+  $('#pulseLede').innerHTML=`The latest job posts${cs>2?` from ${cs} countries`:''}, scanned every week. Tap a week to see where you learn it.`;
   const row=s=>{const w=whereLearned(s[0]);return `<div class="bar"><b>${esc(s[0])}${s[2]==='rising'?`<span class="up">${ic('trending-up')}rising</span>`:''}${w?(w.wk?`<button class="wkb" data-w="${w.wk}">${esc(w.label)}</button>`:w.go?`<button class="wkb" data-go="${w.go}">${esc(w.label)}</button>`:`<span class="wkb no">${esc(w.label)}</span>`):''}</b><span>${Math.round(+s[1])}%</span><i><em style="width:${Math.max(2,+s[1])}%"></em></i></div>`};
   const nt=PULSEALL?tech.length:8,nc=PULSEALL?core.length:5;
   $('#pulseTech').innerHTML=tech.slice(0,nt).map(row).join('');
@@ -4093,7 +4156,8 @@ function renderPulse(){
   $('#pulseMore').innerHTML=PULSEALL?`${ic('chevron-down')}Show top skills only`:`${ic('chevron-down')}Show all ${tech.length+core.length} skills`;
   $('#pulseMore').onclick=()=>{PULSEALL=!PULSEALL;renderPulse()};
   const cl=M.countries?Object.entries(M.countries).map(([c,v])=>`${esc(c)} ${v}`).join(', '):'';
-  $('#pulseSrc').innerHTML=`Share of job posts that mention each skill. Sources: ${esc(String(M.source||'LinkedIn, Naukri, Indeed, Glassdoor').replace(/\.$/,''))}${M.postedFrom?`, posted ${esc(M.postedFrom)} to ${esc(M.postedTo)}`:''}.${cl?' Countries: '+cl+'.':''}${CONFIG.jobsUrl?` <a href="${esc(CONFIG.jobsUrl)}" target="_blank" rel="noopener">See the job list</a>`:''}`;
+  const dd=x=>{const d=new Date(x);return isNaN(d)?esc(x):fmtShort(d)};
+  $('#pulseSrc').innerHTML=`Share of posts that mention each skill · ${esc(String(M.source||'LinkedIn, Naukri, Indeed, Glassdoor').replace(/\.$/,''))}${M.postedFrom?` · posted ${dd(M.postedFrom)} to ${dd(M.postedTo)}`:''} · scanned ${esc(M.updated||'')}${CONFIG.jobsUrl?` · <a href="${esc(CONFIG.jobsUrl)}" target="_blank" rel="noopener" title="${esc(cl)}">See the jobs</a>`:''}`;
   $$('#pulse .wkb[data-w]').forEach(b=>b.onclick=()=>{const t=$('#w'+b.dataset.w);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})});$$('#pulse .wkb[data-go]').forEach(b=>b.onclick=()=>$('#'+b.dataset.go).scrollIntoView({behavior:'smooth',block:'start'}));
   paintIcons(sec);
 }

@@ -1,10 +1,10 @@
 # AI Engineer Mission Map: content pack
 
-Version 2026.12.14.0820 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.14.0830 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
-### Before you start: fit and study slot  (3 h, skill: none, id: `start`)
+### Is AI engineering for you? Pick your weekly study slot  (3 h, skill: none, id: `start`)
 
 Check that the role fits you before you invest months in it. The mindset: be an expert handyman. Strong fundamentals, wide knowledge of tools, and the judgement to pick the right tool for each job.
 
@@ -551,7 +551,7 @@ Done when: Answer 10 questions on Discord, run one study session for your group,
 - MCP → agents
 - LangChain or LlamaIndex → rag
 - APIs and FastAPI → web
-- SQL → data
+- SQL → sqlbasics
 - Cloud (AWS, Azure, GCP) → cloud
 - Docker and Kubernetes → cloud
 - MLOps and CI/CD → mlops
