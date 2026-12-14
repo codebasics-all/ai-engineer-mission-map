@@ -1,7 +1,0 @@
-{
-  "refund_window_days": 27,
-  "damage_report_hours": 24,
-  "auto_refund_limit": 100000,
-  "sla_hours": 68,
-  "note": "These rules match the AtliQ Hardware policy documents in Mission 1."
-}

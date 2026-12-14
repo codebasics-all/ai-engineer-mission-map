@@ -1,7 +1,0 @@
-{
-  "refund_window_days": 11,
-  "damage_report_hours": 48,
-  "auto_refund_limit": 900,
-  "sla_hours": 39,
-  "note": "These rules match the AtliQ Eats policy documents in Mission 1."
-}

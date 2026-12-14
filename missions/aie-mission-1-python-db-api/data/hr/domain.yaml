@@ -1,0 +1,37 @@
+company: AtliQ Technologies
+industry: HR & People
+people:
+  table: employees
+  key: employee_id
+  csv: employees.csv
+things:
+  table: departments
+  key: department_id
+  csv: departments.csv
+records:
+  table: leave_requests
+  key: request_id
+  csv: leave_requests.csv
+  id_prefix: LV-
+  person: employee_id
+  thing: department_id
+  date: start_date
+  amount: days
+  status: status
+  statuses:
+  - pending
+  - approved
+  - rejected
+  status_weights:
+  - 0.18
+  - 0.72
+  - 0.1
+reports:
+  daily: Leave requests by start date
+  top:
+    title: Departments with the most leave days
+    rank_by: total
+  attention:
+    title: Pending approvals
+    statuses:
+    - pending

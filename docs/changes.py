@@ -10,6 +10,12 @@ import html, sys, os, datetime
 DOC = "AI Engineer Roadmap 2027.docx"
 
 CHANGES = [
+  {"date": "14 Dec 2026", "title": "Six missions: new Mission 1 kit, kits renumbered", "items": [
+    dict(area="Missions", what="New kit missions/aie-mission-1-python-db-api: a Python, SQL and FastAPI app for all 6 industries (customers, products and orders for AtliQ Mart; patients, doctors and appointments for AtliQ Health; and so on). 1,000 records per industry, three SQL reports, starter code and 18 tests (5 pass out of the box, the rest pass as the learner builds).",
+         why="Dhaval's mission map starts with a Python app with a database and an API before RAG.", source="Dhaval", where="missions/", status="Done"),
+    dict(area="Missions", what="Kit folders renumbered to match: aie-mission-2-build-a-rag, aie-mission-3-agent-ops, aie-mission-4-hybrid-classifier, aie-mission-5-ship-it. Mission numbers inside READMEs, code comments and ticket data updated. Phase references replaced with mission references. Gen AI project playlist removed from the RAG kit (outdated).",
+         why="So a learner on Mission 2 lands on a kit called Mission 2.", source="Dhaval", where="missions/, README.md, content/mission-map.yaml repo fields", status="Done"),
+  ]},
   {"date": "14 Dec 2026", "title": "Customize: see the time change as you pick", "items": [
     dict(area="Customize", what="The plan summary (weeks, hours, finish date) now stays pinned at the bottom of Customize with the Show my map button, flashes when it changes, and shows the split: learning, missions and DSA hours, plus how many hours you skip because you already know them. Each skill you rate shows how many hours it saves.",
          why="Hem: the number did not seem to update while choosing. It was updating, but it sat below the fold and single choices often moved it by only a few hours.", source="Hem", where="Customize", status="Done"),

@@ -22,7 +22,7 @@ GitHub repo: https://github.com/codebasics-all/ai-engineer-mission-map (private 
   - A skill counts only outside the nice-to-have parts (preferred, good to have, bonus, "is a plus").
   - Each country has a fixed share of the 1,000.
   - Output: `data/job-pulse.json` and `data/ai-engineer-jobs.csv`. `data/seed/` holds my 13 Dec Naukri export, reduced to title, company, link, date and skills (made with `scripts/seed_jobs.py`).
-- `missions/aie-mission-1..4/`: the mission kits.
+- `missions/aie-mission-1..5/`: the mission kits (Mission 1 is Python, SQL and FastAPI; 2 RAG; 3 agent; 4 hybrid classifier; 5 ship it).
 - `docs/changes.py`: the log of every change from my Word doc, why it was made and whether it needs my OK. Run `python docs/changes.py` to rebuild `docs/Mission Map changes.html`.
 
 OneDrive copies (Hem's): SharePoint_Migration > 1. Social Media > 1. YouTube > 1. English YT Channel > 1. Gen AI & Data Science > 18. Roadmaps > 15 AI Eng Roadmap 2027 > Mission Maps. My job data and analysis are in the job_data folder next to it.

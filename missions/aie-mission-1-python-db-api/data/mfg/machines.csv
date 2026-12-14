@@ -1,0 +1,16 @@
+machine_id,name,line,type
+MC100,CNC lathe 1,Line A,CNC
+MC101,CNC lathe 2,Line A,CNC
+MC102,Hydraulic press 1,Line B,Press
+MC103,Hydraulic press 2,Line B,Press
+MC104,Conveyor belt A,Line A,Conveyor
+MC105,Conveyor belt B,Line B,Conveyor
+MC106,Air compressor 1,Utilities,Compressor
+MC107,Welding robot 1,Line C,Robot
+MC108,Welding robot 2,Line C,Robot
+MC109,Paint booth,Line C,Booth
+MC110,PLC cabinet A,Line A,Controls
+MC111,Injection moulder 1,Line D,Moulding
+MC112,Injection moulder 2,Line D,Moulding
+MC113,Packaging machine,Line E,Packaging
+MC114,Forklift 3,Warehouse,Vehicle

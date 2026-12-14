@@ -1,0 +1,16 @@
+restaurant_id,name,cuisine,city
+R100,Biryani House,Hyderabadi,Delhi
+R101,Dosa Corner,South Indian,Pune
+R102,Pizza Planet,Italian,Chennai
+R103,Burger Barn,American,Delhi
+R104,Thali Junction,North Indian,Chennai
+R105,Wok and Roll,Chinese,Chennai
+R106,Kebab Street,Mughlai,Kolkata
+R107,Green Bowl,Healthy,Jaipur
+R108,Chaat Bazaar,Street food,Hyderabad
+R109,Sweet Tooth,Desserts,Bengaluru
+R110,Coastal Curry,Seafood,Pune
+R111,Paratha Point,Punjabi,Pune
+R112,Sushi Station,Japanese,Hyderabad
+R113,Taco Town,Mexican,Kolkata
+R114,Chai Point Cafe,Cafe,Ahmedabad

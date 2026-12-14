@@ -1,0 +1,16 @@
+merchant_id,name,category,city
+M100,FreshBasket Grocers,Groceries,Delhi
+M101,QuickFuel Station,Fuel,Ahmedabad
+M102,CityMed Pharmacy,Healthcare,Delhi
+M103,StreamFlix,Subscriptions,Mumbai
+M104,Urban Threads,Fashion,Pune
+M105,TechKart Online,Electronics,Kolkata
+M106,Spice Route Restaurant,Dining,Bengaluru
+M107,MetroCab,Travel,Kolkata
+M108,SkyHigh Airlines,Travel,Bengaluru
+M109,PowerGrid Electricity,Utilities,Pune
+M110,BrightLearn Academy,Education,Lucknow
+M111,HomeNest Furnishings,Home,Bengaluru
+M112,FitZone Gym,Fitness,Chennai
+M113,BookWorm Store,Books,Chennai
+M114,GoldLeaf Jewellers,Jewellery,Lucknow

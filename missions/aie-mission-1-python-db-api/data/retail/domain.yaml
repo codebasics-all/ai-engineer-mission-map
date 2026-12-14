@@ -1,0 +1,41 @@
+company: AtliQ Mart
+industry: Retail & E-commerce
+people:
+  table: customers
+  key: customer_id
+  csv: customers.csv
+things:
+  table: products
+  key: product_id
+  csv: products.csv
+records:
+  table: orders
+  key: order_id
+  csv: orders.csv
+  id_prefix: ORD-
+  person: customer_id
+  thing: product_id
+  date: order_date
+  amount: amount
+  status: status
+  statuses:
+  - pending
+  - shipped
+  - delivered
+  - cancelled
+  - returned
+  status_weights:
+  - 0.08
+  - 0.14
+  - 0.64
+  - 0.08
+  - 0.06
+reports:
+  daily: Sales by day
+  top:
+    title: Top products by sales
+    rank_by: total
+  attention:
+    title: Pending orders
+    statuses:
+    - pending

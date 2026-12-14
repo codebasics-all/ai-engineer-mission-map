@@ -1,0 +1,38 @@
+company: AtliQ Hardware
+industry: Manufacturing
+people:
+  table: technicians
+  key: technician_id
+  csv: technicians.csv
+things:
+  table: machines
+  key: machine_id
+  csv: machines.csv
+records:
+  table: work_orders
+  key: work_order_id
+  csv: work_orders.csv
+  id_prefix: WO-
+  person: technician_id
+  thing: machine_id
+  date: opened_date
+  amount: cost
+  status: status
+  statuses:
+  - open
+  - in_progress
+  - closed
+  status_weights:
+  - 0.12
+  - 0.16
+  - 0.72
+reports:
+  daily: Work orders by day
+  top:
+    title: Machines with the most work orders
+    rank_by: count
+  attention:
+    title: Open work orders
+    statuses:
+    - open
+    - in_progress

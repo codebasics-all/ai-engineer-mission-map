@@ -1,0 +1,20 @@
+-- TODO: design your tables here.
+--
+-- Open data/<your industry>/domain.yaml and the three CSV files next to it.
+-- Write one CREATE TABLE per CSV with:
+--   * the right column types (TEXT, INTEGER, REAL)
+--   * a PRIMARY KEY on each id column
+--   * FOREIGN KEYs from the records table to the people and things tables
+--   * an INDEX on the columns your reports filter or group by (date, status, ...)
+--
+-- Retail example for one table (adapt the rest yourself):
+--
+-- CREATE TABLE customers (
+--     customer_id TEXT PRIMARY KEY,
+--     name        TEXT NOT NULL,
+--     tier        TEXT,
+--     city        TEXT
+-- );
+--
+-- Until you write CREATE TABLE statements here, load_data.py lets pandas create
+-- plain tables with no keys, so you can start on the API straight away.
