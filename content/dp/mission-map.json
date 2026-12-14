@@ -5,11 +5,16 @@
   "source": "Dhaval Patel's AI Engineer Roadmap 2027, 25+ AI projects at AtliQ Technologies, and 1,026 AI engineer job posts on Naukri.com (13 Dec 2026).",
   "level_multipliers": {
    "none": 1.0,
-   "basic": 0.75,
-   "intermediate": 0.5,
+   "basic": 0.6,
+   "intermediate": 0.25,
    "expert": 0.0
   },
-  "experienced_build_multiplier": 0.75,
+  "build_multipliers": {
+   "none": 1.0,
+   "basic": 0.8,
+   "intermediate": 0.5,
+   "expert": 0.35
+  },
   "discord": "https://discord.gg/r42Kbuk",
   "company": "Every mission is set at {company}, {desc}, so your projects tell one story.",
   "dataset_per_industry": [
@@ -18,7 +23,7 @@
    "M3",
    "M4"
   ],
-  "built": "2026-12-14T20:24:47Z"
+  "built": "2026-12-14T20:32:29Z"
  },
  "four_things": {
   "title": "The market is competitive.",
@@ -237,12 +242,12 @@
    "name": "Software engineer (Java, .NET, JS and others)",
    "levels": {
     "csfund": "expert",
-    "python": "basic",
+    "python": "intermediate",
     "git": "expert",
-    "sql": "intermediate",
-    "web": "intermediate",
-    "aicoding": "basic",
-    "cloud": "basic",
+    "sql": "expert",
+    "web": "expert",
+    "aicoding": "intermediate",
+    "cloud": "intermediate",
     "dsa": "intermediate"
    }
   },
@@ -252,7 +257,7 @@
    "levels": {
     "python": "intermediate",
     "git": "basic",
-    "sql": "intermediate",
+    "sql": "expert",
     "data": "expert",
     "ml": "intermediate"
    }
@@ -452,7 +457,12 @@
     }
    ],
    "build": {
-    "build_hours": 15,
+    "build_hours": 20,
+    "build_skills": [
+     "python",
+     "sql",
+     "web"
+    ],
     "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-1-python-db-api",
     "steps": [
      "Design the tables ({m1_tables})",
@@ -561,7 +571,12 @@
     }
    ],
    "build": {
-    "build_hours": 25,
+    "build_hours": 30,
+    "build_skills": [
+     "llm",
+     "rag",
+     "python"
+    ],
     "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-2-build-a-rag",
     "challenge": {
      "title": "Codebasics RAG + RBAC challenge",
@@ -598,7 +613,7 @@
      "id": "agents",
      "name": "AI agents, LangGraph and MCP",
      "skill": "agents",
-     "learn_hours": 8,
+     "learn_hours": 14,
      "subtopics": [
       "The agent loop: think, act, observe",
       "Tool calling with clear schemas",
@@ -634,7 +649,7 @@
      "id": "reliable",
      "name": "Making agents reliable",
      "skill": "agents",
-     "learn_hours": 4,
+     "learn_hours": 6,
      "subtopics": [
       "Guardrails, especially for irreversible actions",
       "LLM evaluation",
@@ -657,7 +672,11 @@
     }
    ],
    "build": {
-    "build_hours": 25,
+    "build_hours": 40,
+    "build_skills": [
+     "agents",
+     "python"
+    ],
     "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-3-agent-ops",
     "steps": [
      "Agent that reads a ticket, looks up the record through a tool and checks policy using your Mission 2 RAG",
@@ -720,7 +739,7 @@
      "id": "ml",
      "name": "Machine learning that still matters",
      "skill": "ml",
-     "learn_hours": 12,
+     "learn_hours": 15,
      "subtopics": [
       "Train/test split, cross validation, overfitting",
       "Feature engineering",
@@ -751,7 +770,12 @@
     }
    ],
    "build": {
-    "build_hours": 25,
+    "build_hours": 30,
+    "build_skills": [
+     "ml",
+     "data",
+     "python"
+    ],
     "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-4-hybrid-classifier",
     "reference": {
      "title": "Log classification project (Codebasics)",
@@ -885,7 +909,11 @@
     }
    ],
    "build": {
-    "build_hours": 20,
+    "build_hours": 30,
+    "build_skills": [
+     "cloud",
+     "mlops"
+    ],
     "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-5-ship-it",
     "steps": [
      "Containerize your Mission 3 agent and deploy it on Azure or AWS with a public link",
@@ -1003,6 +1031,10 @@
    ],
    "build": {
     "build_hours": 10,
+    "build_skills": [
+     "comms",
+     "dsa"
+    ],
     "steps": [
      "Resume, LinkedIn and portfolio final",
      "3 mock interviews (one AI system design, one DSA, one project deep dive)",
