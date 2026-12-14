@@ -304,6 +304,24 @@ footer{margin-top:96px}
 .spanel ul{margin:14px 0 0;padding-left:20px;font-size:16px}.spanel li{margin:8px 0}
 .spanel .mini{gap:10px;margin-top:20px}
 .b4.c-learn{--c:var(--learn)}.b4.c-do{--c:var(--do)}.b4.c-show{--c:var(--show)}.b4.c-approach{--c:var(--approach)}
+.rates2{display:grid;grid-template-columns:1fr;gap:0;margin-top:4px}
+.skr{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px solid #F0F2F7}
+.skr:last-child{border-bottom:0}
+.skn{font:700 14px var(--b);color:var(--ink)}
+.seg{display:inline-flex;background:#F3F5F9;border-radius:10px;padding:3px;gap:2px;flex:none}
+.seg button{border:0;background:transparent;font:700 12px var(--b);color:var(--muted);padding:6px 9px;border-radius:8px;cursor:pointer}
+.seg button:hover{color:var(--ink)}
+.seg button.on{background:#fff;color:var(--blue);box-shadow:0 1px 3px rgba(16,24,40,.12)}
+.seg button.on.l0{color:var(--ink2)}
+.tut{display:grid;grid-template-columns:260px 1fr;gap:26px;padding:24px;margin-bottom:16px;align-items:center}
+.tut .tv{aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,#EAF1FF,#F6F0FF);display:grid;place-items:center;color:var(--blue);text-decoration:none;position:relative;overflow:hidden}
+.tut .tv img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.tut .tv .pl{position:relative;width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(37,99,235,.25)}
+.tut h3{margin:0 0 4px;font-size:22px}.tut p{margin:0;color:var(--muted)}
+.tut .soon{display:inline-block;margin-top:10px;font:800 11px var(--b);letter-spacing:.08em;text-transform:uppercase;color:#B45309;background:#FFF4E5;border-radius:6px;padding:3px 8px}
+.tut ol{margin:12px 0 0;padding:0;list-style:none;columns:2;column-gap:24px}
+.tut ol li{margin:0 0 6px;break-inside:avoid;font-size:14px}
+.tut ol a{font:700 12px var(--b);color:var(--blue);margin-right:8px;text-decoration:none;background:#EEF4FF;border-radius:6px;padding:2px 6px}
 @media (max-width:760px){
   .wrap{padding:0 20px}
   .hero{padding:44px 0 4px}
@@ -317,6 +335,11 @@ footer{margin-top:96px}
   .gh{padding:18px 18px 4px}
   .dp,.coh{padding:22px 20px}
   .spanel{padding:22px 20px}
+  .skr{flex-direction:column;align-items:stretch;gap:6px;padding:10px 0}
+  .seg{display:grid;grid-template-columns:repeat(4,1fr)}
+  .seg button{padding:7px 2px;font-size:11.5px}
+  .tut{grid-template-columns:1fr;padding:18px}
+  .tut ol{columns:1}
 }
 </style>
 </head>
@@ -335,7 +358,7 @@ footer{margin-top:96px}
     <p class="lead">Week by week, with free resources.</p>
     <div class="auto card">
       <div class="at"><span class="ai"><span data-i="refresh-cw"></span></span><div><b>The first mission map that updates automatically every week.</b><span id="cLine"></span></div></div>
-      <button class="btn primary" id="cStatus"><span data-i="github"></span><span class="t">Update from GitHub</span></button>
+      <button class="btn primary" id="cStatus"><span data-i="github"></span><span class="t">Sync with GitHub</span></button>
     </div>
     <h2 class="four">The market is competitive.<br>Do <u>4 things at once</u>.</h2>
     <div class="big4" id="big4" role="tablist"></div>
@@ -370,7 +393,8 @@ footer{margin-top:96px}
   </section>
 
   <section class="sect">
-    <div class="sh"><div><h2>Stuck? Get help</h2></div></div>
+    <div class="sh"><div><h2>Stuck? Get help</h2><p>Use these AI skills, or watch the tutorial.</p></div></div>
+    <div class="card tut" id="tut"></div>
     <div class="help">
       <a class="card" data-skills="mission-map-tutor" href="#"><span class="ti"><span data-i="wand-sparkles"></span></span><div><b>AI tutor for this map</b><span>A free Claude skill that teaches each block and checks your work.</span></div></a>
       <a class="card" data-skills="interview-practice" href="#"><span class="ti"><span data-i="mic"></span></span><div><b>Interview practice</b><span>Mock interviews on your own missions, with honest grading.</span></div></a>
@@ -391,7 +415,7 @@ footer{margin-top:96px}
     <p style="margin:0;color:var(--ink2);font-size:14px">Answer a few questions. We skip what you know and fit the weeks to your time.</p>
     <div class="q"><span class="ql">1. Where are you starting from? <small>Software engineers and data professionals skim Phases 1 and 4 and get Advanced AI engineering.</small></span><div class="opts" id="qStage"></div></div>
     <div class="q" id="qTargetW"><span class="ql">2. Which companies are you targeting? <small id="qTargetWhy"></small></span><div class="opts" id="qTarget"></div></div>
-    <div class="q"><span class="ql">3. What do you already know? <small>Tap a skill to set your level: none, basic, intermediate, expert.</small></span><div class="opts" id="rates"></div></div>
+    <div class="q"><span class="ql">3. What do you already know? <small>Pick your level for each skill.</small></span><div class="rates2" id="rates"></div></div>
     <div class="q"><label for="pHours">4. Hours you can give each week: <span id="pHoursV"></span></label><input type="range" id="pHours" min="5" max="40" step="1"></div>
     <div class="two">
       <div class="q"><label for="pDomain">5. Industry for your projects</label><select id="pDomain"></select></div>
@@ -786,6 +810,12 @@ const BUILTIN={
    }
   ],
   "prompt": "Give me one {pattern} problem at a time, easy to medium. Let me explain my approach out loud first, then hint, never the full solution. Grade my approach like an interviewer."
+ },
+ "tutorial": {
+  "title": "How to use this mission map",
+  "text": "A short video walkthrough: customize your map, use the free resources, run the missions and track your progress in Excel.",
+  "video_id": null,
+  "chapters": []
  },
  "shorts": {
   "title": "Career guidance in 60 seconds",
@@ -3133,7 +3163,7 @@ const BUILTIN={
    "insight": "Azure topped our AI job analysis for cloud. A live link on your resume is an unfair advantage."
   }
  ],
- "version": "2026.12.14.0850",
+ "version": "2026.12.14.1110",
  "updated": "14 Dec 2026"
 };
 const BUILTIN_PULSE={
@@ -3993,7 +4023,7 @@ const dom=()=>DOMAINS[S.prefs.domain]||DOMAINS.retail;
 const done=k=>!!S.progress[k];
 
 /* ---------------- PLAN ENGINE ---------------- */
-let PHASES=[],AUDIENCE=null,SPECS=[],SHORTS=null,DSA=null;
+let PHASES=[],AUDIENCE=null,SPECS=[],SHORTS=null,DSA=null,TUT=null;
 const PH=g=>PHASES.find(p=>p.id===g)||{};
 const isExp=()=>['tech','data'].includes(S.prefs.stage);
 const inPlan=g=>!PH(g).optional||isExp();
@@ -4063,7 +4093,7 @@ function cLine(){
   $('#cLine').innerHTML=`${M&&M.jobs?`Built from ${Number(M.jobs).toLocaleString('en-IN')} new AI engineer job posts. `:''}${live?`Updated ${esc(when)}.`:`Last updated ${esc(when)}.`}`;
 }
 function renderCStatus(state){const b=$('#cStatus');if(!b)return;b.classList.toggle('busy',state==='busy');
-  b.querySelector('.t').textContent=state==='busy'?'Checking GitHub…':'Update from GitHub';
+  b.querySelector('.t').textContent=state==='busy'?'Syncing…':'Sync with GitHub';
   b.querySelector('svg').outerHTML=ic(state==='busy'?'refresh-cw':'github');cLine()}
 function renderDeeper(){const el=$('#deeper');let h='';
   const notMine=FUND.filter(f=>inPlan(f.gate)&&!forMe(f));
@@ -4073,6 +4103,12 @@ function renderDeeper(){const el=$('#deeper');let h='';
   if(SPECS.length)h+=`<div class="card dp"><h3>Optional specializations</h3><p>Each of these appears in relatively few job posts. Pick one only when your target roles ask for it.</p><div class="tbl">${SPECS.map(x=>`<div class="tr"><b>${esc(x.name)}</b><span>${esc(x.when)}</span><span>${(x.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join('<br>')}</span></div>`).join('')}</div></div>`;
   if(AUDIENCE)h+=`<div class="card dp"><h3>Freshers vs experienced professionals</h3><p>${esc(AUDIENCE.intro)}</p><div class="tbl"><div class="tr th"><b>You are</b><span>Go deep on</span><span>Can go lighter on</span></div>${AUDIENCE.rows.map(r=>`<div class="tr"><b>${esc(r.who)}</b><span>${esc(r.deep)}</span><span>${esc(r.light)}</span></div>`).join('')}</div><p class="tap">${esc(AUDIENCE.tip||'')}</p></div>`;
   el.innerHTML=h?`<div class="sh"><div><h2>Go deeper</h2><p>Optional extras, when you want more.</p></div></div>${h}`:'';paintIcons(el)}
+function renderTut(){const T=TUT||{},el=$('#tut');if(!el)return;
+  const id=T.video_id,u=id?`https://www.youtube.com/watch?v=${id}`:'',chs=T.chapters||[];
+  const toS=x=>String(x).split(':').reduce((a,b)=>a*60+(+b),0);
+  el.innerHTML=`${id?`<a class="tv" href="${u}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" onerror="this.remove()"><span class="pl">${ic('play')}</span></a>`:`<div class="tv"><span class="pl">${ic('play')}</span></div>`}
+  <div><h3>${esc(T.title||'How to use this mission map')}</h3><p>${esc(T.text||'A short video walkthrough: customize your map, use the free resources, run the missions and track your progress.')}</p>
+  ${id?(chs.length?`<ol>${chs.map(c=>`<li><a href="${u}&t=${toS(c.at)}s" target="_blank" rel="noopener">${esc(c.at)}</a>${esc(c.title)}</li>`).join('')}</ol>`:''):`<span class="soon">Video coming soon</span>`}</div>`}
 function renderShorts(){const el=$('#shorts'),S2=SHORTS,it=(S2&&S2.items||[]).filter(x=>/^[\w-]{11}$/.test(x.id));
   if(!it.length){el.classList.add('hide');return}el.classList.remove('hide');
   el.innerHTML=`<div class="sh"><div><h2>${esc(S2.title||'Career guidance in 60 seconds')}</h2><p>${esc(S2.text||'')}</p></div><span class="sp"></span>${S2.channel?`<a class="btn sm" href="${esc(S2.channel)}" target="_blank" rel="noopener">${ic('circle-play')}All Shorts</a>`:''}</div>
@@ -4188,8 +4224,8 @@ function initPrefs(){
   [['#pName','name'],['#pDomain','domain'],['#pHours','hours',1],['#pStart','start']].forEach(([id,k,num])=>$(id).addEventListener('input',e=>{const v=num?+e.target.value:e.target.value;if(k==='start'&&!v)return;S.prefs[k]=v;if(k==='hours'){$('#pHoursV').textContent=v+' hours'}save();hoursPreview();if(k==='hours')renderTarget()}));
 }
 function renderRates(){
-  $('#rates').innerHTML=Object.entries(SKILLS).map(([k,s])=>{const v=S.skills[k]||0;return `<button class="sk l${v}" data-k="${k}"><span class="d"><i></i><i></i><i></i></span>${esc(s.name)}<span class="lv">${LEVELS[v]}</span></button>`}).join('');
-  $$('#rates .sk').forEach(b=>b.onclick=()=>{const k=b.dataset.k;S.skills[k]=((S.skills[k]||0)+1)%4;save();renderRates();hoursPreview();if(k==='dsa')renderTarget()});
+  $('#rates').innerHTML=Object.entries(SKILLS).map(([k,s])=>{const v=S.skills[k]||0;return `<div class="skr" role="radiogroup" aria-label="${esc(s.name)}"><span class="skn">${esc(s.name)}</span><span class="seg">${LEVELS.map((L,i)=>`<button type="button" role="radio" aria-checked="${i===v}" class="${i===v?'on l'+i:''}" data-k="${k}" data-v="${i}">${L}</button>`).join('')}</span></div>`}).join('');
+  $$('#rates .seg button').forEach(b=>b.onclick=()=>{const k=b.dataset.k;S.skills[k]=+b.dataset.v;save();renderRates();hoursPreview();if(k==='dsa')renderTarget()});
 }
 const openCust=()=>{initPrefs();renderRates();$('#cust').classList.remove('hide');document.body.style.overflow='hidden'};
 const closeCust=()=>{$('#cust').classList.add('hide');document.body.style.overflow=''};
@@ -4199,7 +4235,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#cust').classList.contai
 $('#road').addEventListener('click',e=>{if(e.target.closest('[data-cust]'))openCust()});
 $('#go').onclick=()=>{S.generated=true;save();closeCust();renderAll(true);const W=weekPlan().W;toast(`Your map is ready: ${W} weeks`)};
 $('#defBtn').onclick=()=>{S.skills={};S.prefs=Object.assign(S.prefs,{stage:'fresher',hours:20,target:null});S.generated=false;save();closeCust();renderAll(true);toast('Back to the default map')};
-function renderAll(scroll){renderSteps();renderPlan(scroll);renderPulse();renderDeeper();renderShorts()}
+function renderAll(scroll){renderSteps();renderPlan(scroll);renderPulse();renderDeeper();renderShorts();renderTut()}
 
 /* ---------------- EXCEL TRACKER (mini database) ---------------- */
 const FS=typeof window.showOpenFilePicker==='function'&&typeof window.showSaveFilePicker==='function';
@@ -4322,7 +4358,7 @@ function applyContent(c,source){
     FUND.splice(0,FUND.length,...F.sort((a,b)=>ids.indexOf(a.gate)-ids.indexOf(b.gate)));MISSIONS.splice(0,MISSIONS.length,...Ms);
     PHASES=c.phases.map(p=>Object.assign({},p,{skim:/^Phase [14]:/.test(p.name)}));Object.keys(CAMPS).forEach(k=>delete CAMPS[k]);PHASES.forEach(p=>CAMPS[p.id]=p.name);
   }catch(e){return false}
-  AUDIENCE=c.audience||null;SPECS=c.specializations||[];SHORTS=c.shorts||null;DSA=c.dsa_track||null;
+  AUDIENCE=c.audience||null;SPECS=c.specializations||[];SHORTS=c.shorts||null;DSA=c.dsa_track||null;TUT=c.tutorial||null;
   if(c.steps)STEPTXT=c.steps;if(c.cohort)COHORT=c.cohort;if(c.skill_map)SKILLMAP=c.skill_map;
   if(c.links){if(c.links.bootcamp)CONFIG.bootcamp=c.links.bootcamp;if(c.links.discord)CONFIG.discord=c.links.discord}
   CONTENT={version:c.version,updated:c.updated||'',source};return true;

@@ -20,6 +20,8 @@
 #   - for_stages on a block: only these learners get it in their plan (student, fresher, tech, data, nontech, break).
 #       Everyone else sees it under Go deeper.
 #   - dsa_track: the weekly DSA practice added by Customize, by target company. hours is hours per week.
+#   - tutorial: the "How to use this mission map" video. Set video_id (the 11 characters after watch?v=)
+#       and add chapters like {at: "2:15", title: "Customize your map"}. Empty video_id shows "Video coming soon".
 #   - shorts: career guidance Shorts. Add or remove items by their YouTube id (the part after /shorts/).
 #       Newest first. The thumbnail comes from YouTube automatically.
 #   - If something is wrong, the check fails, you get an email, and learners keep the last good version.
@@ -213,6 +215,11 @@ dsa_track:
       url: https://leetcode.com/studyplan/top-interview-150/
       type: tool
   prompt: Give me one {pattern} problem at a time, easy to medium. Let me explain my approach out loud first, then hint, never the full solution. Grade my approach like an interviewer.
+tutorial:
+  title: How to use this mission map
+  text: 'A short video walkthrough: customize your map, use the free resources, run the missions and track your progress in Excel.'
+  video_id: null
+  chapters: []
 shorts:
   title: Career guidance in 60 seconds
   text: Short answers to the questions learners ask us most. New ones are added as we publish them.

@@ -267,6 +267,12 @@
   ],
   "prompt": "Give me one {pattern} problem at a time, easy to medium. Let me explain my approach out loud first, then hint, never the full solution. Grade my approach like an interviewer."
  },
+ "tutorial": {
+  "title": "How to use this mission map",
+  "text": "A short video walkthrough: customize your map, use the free resources, run the missions and track your progress in Excel.",
+  "video_id": null,
+  "chapters": []
+ },
  "shorts": {
   "title": "Career guidance in 60 seconds",
   "text": "Short answers to the questions learners ask us most. New ones are added as we publish them.",
@@ -2613,6 +2619,6 @@
    "insight": "Azure topped our AI job analysis for cloud. A live link on your resume is an unfair advantage."
   }
  ],
- "version": "2026.12.14.0851",
+ "version": "2026.12.14.1110",
  "updated": "14 Dec 2026"
 }
