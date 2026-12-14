@@ -20,8 +20,9 @@ No job guarantee. This map builds real skills and proof of work.
 |---|---|
 | `download/` | The offline page and the starter Excel tracker |
 | `missions/` | The 4 mission kits: brief, starter code, data for 6 industries, tests |
-| `content/mission-map.json` | Everything on the page the team updates monthly: learning blocks, links, hours, missions |
-| `data/job-pulse.json` | What the latest ~1,000 AI engineer jobs ask for, refreshed every Monday |
+| `content/mission-map.yaml` | Everything on the page, in one file the team edits: learning blocks, video chapters, missions, cohort box |
+| `content/mission-map.json` | Built automatically from the YAML. The page reads this |
+| `data/job-pulse.json` | Tech and core skills the latest 1,000 AI engineer jobs ask for, refreshed every Monday |
 | `data/ai-engineer-jobs.csv` | The job list behind the pulse: title, company, location, source, date, link, skills |
 | `skills/` | Free Claude skills: an AI tutor for this map, and interview practice on your missions |
 | `scripts/jobs_pulse.py` | The weekly job scan |
@@ -37,14 +38,14 @@ No job guarantee. This map builds real skills and proof of work.
 
 ## For the Codebasics team
 
-### Monthly content update
-Edit `content/mission-map.json`, raise `version` (format `YYYY.MM.DD`) and set `updated` (for example `5 Jan 2027`). Every page that taps Update gets it. You can change links, hours, focus and skim topics, add a learning block (`id`, `name`, `gate` 1 to 5, `hours`, `links`), hide one (`"hidden": true`), or swap a mission's content by its `code`.
+### Content updates (Dhaval and the team)
+Edit `content/mission-map.yaml` on GitHub and commit. A GitHub job checks it and publishes `content/mission-map.json` within a minute. Step-by-step guide: [`content/HOW-TO-EDIT.md`](content/HOW-TO-EDIT.md). Readable review copy: [`content/CONTENT-PACK.md`](content/CONTENT-PACK.md).
 
 ### Weekly job pulse
-`.github/workflows/jobs-pulse.yml` runs every Monday. It runs 6 Apify scrapers (LinkedIn India and US, Naukri, Indeed India and US, Glassdoor US), about 1,000 posts, counts how many mention each skill, and commits `data/job-pulse.json` and `data/ai-engineer-jobs.csv`.
+`.github/workflows/jobs-pulse.yml` runs every Monday. It runs Apify scrapers for LinkedIn (India, US, UK, Germany, Canada, Singapore, UAE, Australia), Naukri, Indeed (India, US, UK) and Glassdoor (US), about 1,300 posts across 8 countries, keeps the latest 1,000, counts how many mention each tech and core skill, and commits `data/job-pulse.json` and `data/ai-engineer-jobs.csv`.
 
 - One-time setup: add a repo secret `APIFY_TOKEN` (Settings → Secrets and variables → Actions).
-- Cost: about $0.40 per 1,000 jobs on Apify, so under $2 a month.
+- Cost: about $0.60 a week on Apify (13 small runs), under $3 a month. Each run is capped at $1.
 - Run it now: Actions → Weekly AI engineer job pulse → Run workflow.
 - Job descriptions are only read to count skills. They are never stored here. Each row links back to the original post.
 

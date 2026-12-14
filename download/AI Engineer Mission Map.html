@@ -119,8 +119,8 @@ details.more>summary svg{transition:.2s}details.more[open]>summary svg{transform
 .dbox h5{margin:10px 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .dbox ul{margin:0;padding-left:18px}
 .pl{list-style:none;margin:0;padding:0;display:grid;gap:5px}
-.pl a{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600;font-size:13.5px}
-.pl a:hover{border-color:var(--blue)}
+.pl>li>a{display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600;font-size:13.5px}
+.pl>li>a:hover{border-color:var(--blue)}
 .pl .tt{flex:1}.pl .kd{font-size:11px;color:var(--muted);font-weight:700}
 .fs{margin:8px 0;padding:8px 10px;border-radius:10px;background:#FFF8E6;font-size:12.5px;color:#7A5A00}
 .aip{margin-top:10px;padding:10px 12px;border-radius:10px;background:#F3EFFD;color:#3B2D73;font-size:13px}
@@ -165,11 +165,66 @@ select,input[type=date],input[type=text]{width:100%;padding:10px 12px;border:1.5
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .prev{margin-top:16px;padding:12px 14px;border-radius:12px;background:var(--sky);color:var(--ink2);font-weight:700;font-size:13.5px;display:flex;gap:8px;align-items:center}
 .mf{display:flex;gap:10px;align-items:center;margin-top:16px;flex-wrap:wrap}
+/* hero: auto update, 4 things */
+.hero .lead{margin-bottom:18px}
+.auto{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 16px;border-color:#BFD3FB;background:linear-gradient(90deg,#F2F7FF,#fff)}
+.auto .at{display:flex;gap:12px;align-items:center;flex:1;min-width:240px}
+.auto .ai{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:var(--blue);color:#fff;font-size:18px;flex:none}
+.auto b{display:block;font-size:15.5px}
+.auto #cLine{display:block;font-size:12.5px;color:var(--ink2);margin-top:2px}
+h2.four{font-size:clamp(24px,3.4vw,32px);margin:30px 0 12px;color:var(--ink)}
+h2.four u{text-decoration-color:var(--lime);text-decoration-thickness:.3em;text-underline-offset:-.12em;text-decoration-skip-ink:none}
+.big4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.b4{--c:var(--blue);position:relative;border:2px solid color-mix(in srgb,var(--c) 22%,#fff);background:#fff;border-radius:18px;padding:16px 14px 14px;cursor:pointer;text-align:left;font-family:var(--b);transition:.15s;color:var(--c)}
+.b4:hover{transform:translateY(-2px);border-color:var(--c)}
+.b4 .n{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.1em}
+.b4 .w{display:block;font:800 clamp(34px,5.4vw,54px)/1 var(--h);margin-top:4px;letter-spacing:.5px}
+.b4 .ar{position:absolute;right:12px;top:12px;font-size:18px;opacity:.6;transition:.2s}
+.b4.on{background:var(--c);color:#fff;border-color:var(--c)}.b4.on .n{color:rgba(255,255,255,.8)}.b4.on .ar{transform:rotate(180deg);opacity:1}
+.spanel{margin-top:10px;padding:18px 20px;border-width:2px}
+.spanel h3{font-size:26px;color:var(--c)}
+.spanel ul{margin:10px 0 0;padding-left:20px;color:var(--ink2)}.spanel li{margin:5px 0}
+.spanel .mini{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+.spanel .mini>a,.spanel .mini>div{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);font-size:13.5px}
+.spanel .mini b{display:block}.spanel .mini span{color:var(--muted);font-size:12px}
+.tap{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+/* pulse */
+.pcard{padding:18px 20px}
+.pcols{display:grid;grid-template-columns:1.2fr 1fr;gap:28px}
+.ph{font-size:20px;margin-bottom:10px;color:var(--ink2)}
+.pcols .bars{grid-template-columns:1fr;margin-top:0}
+.bar .wkb{font-size:11px;font-weight:800;color:var(--blue);margin-left:6px;cursor:pointer;background:var(--sky);border:0;border-radius:6px;padding:1px 6px;font-family:var(--b)}
+.bar .wkb.no{color:var(--muted);background:#F0F1F6;cursor:default}
+.bar .up{font-size:10.5px;font-weight:800;color:var(--orange);margin-left:5px}
+.core .bar i em{background:linear-gradient(90deg,#0E9F75,#20C997)}
+/* chapters */
+.chs{margin:4px 0 2px 2px}
+.chs>summary{list-style:none;cursor:pointer;font-size:12px;font-weight:800;color:var(--do);display:inline-flex;gap:5px;align-items:center;padding:4px 0}
+.chs>summary::-webkit-details-marker{display:none}
+.chs ol{list-style:none;margin:4px 0 6px;padding:0;display:grid;gap:3px}
+.chs li{display:grid;grid-template-columns:58px 1fr auto;gap:8px;align-items:center;font-size:12.5px;padding:4px 8px;border-radius:8px;background:#fff;border:1px solid var(--line)}
+.chs li a{font-weight:800;color:var(--blue);text-decoration:none;font-variant-numeric:tabular-nums}
+.chs li.s{opacity:.55}.chs li.s .tt2{text-decoration:line-through}
+.chs .wt{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:6px;background:#E3F8F1;color:#0E8F69}
+.chs li.s .wt{background:#F0F1F6;color:var(--muted)}
+.chs .sum2{font-size:12px;color:var(--ink2);margin:2px 0 4px}
+.lnote{font-size:12px;color:var(--muted);margin:3px 0 0 4px}
+/* cohort */
+.coh{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px 24px;border:2px solid #D8CCF5;background:linear-gradient(120deg,#F6F2FF,#fff 60%)}
+.coh h3{font-size:clamp(24px,3vw,30px)}
+.coh p{margin:6px 0 0;color:var(--ink2)}
+.coh ul{margin:10px 0 0;padding-left:18px;color:var(--ink2);font-size:14px}
+.coh .nt{font-size:12.5px;color:var(--muted);margin-top:10px}
+.coh .btn{background:var(--purple);border-color:var(--purple);color:#fff}
 #toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 16px;border-radius:12px;font-weight:700;font-size:13.5px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:90vw;text-align:center}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 @media (max-width:760px){
   .steps{grid-template-columns:1fr 1fr}.st:not(:last-child)::after{display:none}
   .bars{grid-template-columns:1fr}
+  .big4{grid-template-columns:1fr 1fr}.pcols{grid-template-columns:1fr}.spanel .mini{grid-template-columns:1fr}
+  .coh{grid-template-columns:1fr}
+  .chs li{grid-template-columns:52px 1fr auto}
+  #road .sh{align-items:flex-start}
   .wk{grid-template-columns:1fr}
   .wl{border-right:0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px}
   .wl .wn{font-size:24px}.wl .wd,.wl .tg,.wl .wp,.wl .chip{margin-top:0}
@@ -193,26 +248,32 @@ select,input[type=date],input[type=text]{width:100%;padding:10px 12px;border:1.5
   <section class="hero">
     <span class="eyebrow"><span data-i="route"></span>Mission Map 2027 · AI Engineer</span>
     <h1>Your mission map to become a job-ready <mark>AI engineer</mark></h1>
-    <p class="lead" id="lead">Week by week, with free resources. Learn just enough, build 4 real projects, show your work, then approach jobs with proof.</p>
-    <div class="steps" id="steps"></div>
-    <div class="acts">
-      <button class="btn primary big" id="cStatus"><span data-i="github"></span><span class="t">Update from GitHub</span></button>
-      <button class="btn big" id="custBtn"><span data-i="sliders-horizontal"></span>Customize my map</button>
+    <p class="lead">Week by week, with free resources.</p>
+    <div class="auto card">
+      <div class="at"><span class="ai"><span data-i="refresh-cw"></span></span><div><b>The first mission map that updates automatically every week.</b><span id="cLine"></span></div></div>
+      <button class="btn primary" id="cStatus"><span data-i="github"></span><span class="t">Update from GitHub</span></button>
     </div>
-    <p class="stat" id="cLine"></p>
+    <h2 class="four">The market is competitive. You need to do <u>4 things at once</u>:</h2>
+    <div class="big4" id="big4" role="tablist"></div>
+    <div class="card spanel hide" id="stepPanel" role="tabpanel"></div>
+    <p class="tap" id="tapHint">Tap each one to see what it means.</p>
   </section>
 
   <section class="sect hide" id="pulse">
-    <div class="sh"><div><h2 id="pulseH">What AI engineer jobs ask for</h2><p id="pulseLede"></p></div><span class="sp"></span>
-      <div class="tabs" id="pulseTabs"><button data-r="all" class="on">All</button><button data-r="india">India</button><button data-r="us">US</button></div></div>
-    <div class="card"><div class="bars" id="pulseBox"></div><p class="src" id="pulseSrc"></p></div>
+    <div class="sh"><div><h2 id="pulseH">What the latest 1,000 AI engineer jobs ask for</h2><p id="pulseLede"></p></div><span class="sp"></span>
+      <div class="tabs" id="pulseTabs"></div></div>
+    <div class="card pcard"><div class="pcols"><div><h3 class="ph">Tech skills</h3><div class="bars" id="pulseTech"></div></div><div><h3 class="ph">Core skills</h3><div class="bars" id="pulseCore"></div></div></div>
+      <div class="row" style="margin-top:12px"><button class="btn sm" id="pulseMore"></button><span class="sp"></span></div>
+      <p class="src" id="pulseSrc"></p></div>
   </section>
 
   <section class="sect" id="road">
-    <div class="sh"><div><h2 id="roadH">Your week-by-week map</h2><p id="roadP"></p></div></div>
+    <div class="sh"><div><h2 id="roadH">Your week-by-week map</h2><p id="roadP"></p></div><span class="sp"></span><button class="btn primary" id="custBtn"><span data-i="sliders-horizontal"></span>Customize my map</button></div>
     <div class="card sum" id="sum"></div>
     <div id="weeks"></div>
   </section>
+
+  <section class="sect" id="cohort"></section>
 
   <section class="sect" id="trk">
     <div class="sh"><div><h2>Track it in Excel</h2><p>No login, no server. Your progress lives in an Excel file on your laptop.</p></div></div>
@@ -361,160 +422,2307 @@ const COPY = {
    Shape: {updated:'13 Dec 2026', jobs:1000, source:'LinkedIn, India + US', skills:[['Python',82],['RAG',61,'rising'], ...]} */
 let MARKET = null;
 const SUMMIT = {cmd:'hem', story:'You have the skills and the proof. Now the hunt, at your own pace: a sharp one-page resume, a LinkedIn that shows your four missions, and interviews where you tell the story of what you built and why.'};
-const FUND = [
-  {id:'zero', skim:[], focus:[], name:'Mission Zero: Research, Mind & Body', skill:null, hours:3, gate:1, tag:'Week 1',
-   why:'Check that AI engineering fits you, see what the market wants, and set your weekly study slot.',
-   topics:['Suitability test','AI engineer jobs analysis','Scam awareness','Fixed weekly study slot'],
-   links:[['Take the suitability test','https://codebasics.io/survey/find-your-match-ds','tool'],['AI engineer jobs analysis','https://github.com/codebasics/job-scrapper','docs'],['Scam awareness course','https://codebasics.io/courses/scam-awareness-course','course']],
-   prompt:'I want to become an AI engineer. Ask me 10 questions about my background, interests and constraints, then tell me honestly whether this role fits me and why.',
-   task:'Write 5 lines on why you want this role and what success in 3 months looks like.'},
-  {id:'ai30', skim:["What AI really is"], focus:["Prompting that works", "Hallucinations and how to catch them"], name:'AI Literacy: AI in 30 Days', skill:'genai', hours:12, gate:1, tag:'30 min a day', ai30:true,
-   why:'Our free course, one short lesson a day, done alongside everything else.',
-   topics:['What AI really is','How ChatGPT-style models work','Prompting that works','Hallucinations'],
-   links:[['AI in 30 Days','https://codebasics.io/ai-in-30-days','course'],['AI basics in one video','https://www.youtube.com/watch?v=VGFpV3Qj4as','video']],
-   prompt:'Act as my AI tutor. After each AI in 30 Days lesson I will summarise it in 3 lines. Correct me, then ask me one tricky question.',
-   task:'Do today’s lesson, then explain it back to an AI in 3 lines.'},
-  {id:'python', skim:["Variables, lists, dicts, loops", "Functions"], focus:["Files, exceptions, classes", "pip, virtual environments, .env", "Decorators and async, only when needed"], name:'Python Essentials', skill:'python', hours:18, gate:1, tag:'Camp 1',
-   why:'Enough Python to read, run and fix AI code. Advanced topics come only when a mission needs them.',
-   topics:['Variables, lists, dicts, loops, functions','Files, exceptions, classes','pip, virtual environments, .env','On demand: decorators, async'],
-   links:[['Codebasics Python tutorials (videos 1 to 16)','https://bit.ly/3X6CCC7','video'],['Practice exercises','https://bit.ly/3k1mof5','tool'],['Python in Hindi','https://bit.ly/3vmXrgw','video'],['Corey Schafer Python tutorials','https://bit.ly/3uqUgaZ','video']],
-   prompt:'Teach me Python by giving me one small exercise at a time. Do not write the solution. Give hints only when I ask, and review my code like a senior engineer.',
-   task:'Write the exercises yourself, with AI giving hints only.'},
-  {id:'git', skim:["add, commit, push"], focus:["Branches and pull requests", "A good README"], name:'Git & GitHub', skill:'git', hours:3, gate:1, tag:'Camp 1',
-   why:'Your portfolio lives on GitHub. An afternoon to start; you get fluent by shipping missions.',
-   topics:['add, commit, push','Branches and pull requests','A good README'],
-   links:[['Codebasics Git & GitHub playlist','https://bit.ly/3SECQQ7','video'],['Corey Schafer Git tutorial','https://bit.ly/3T0Yrmb','video']],
-   prompt:'Give me a 30-minute hands-on Git drill: create a repo, branch, make a conflict and resolve it. One step at a time.',
-   task:'Create your GitHub profile README and push your Python exercises.'},
-  {id:'llm', skim:["Tokens", "Transformers, the intuition"], focus:["Embeddings", "Temperature and reasoning models", "LLM API calls with JSON output"], name:'LLM Building Blocks', skill:'llm', hours:8, gate:1, tag:'AI in 30 Days', ai30:true,
-   why:'Reused from the AI in 30 Days Software Engineer track. The exact concepts Mission 1 stands on.',
-   topics:['Tokens and embeddings','Transformers, the intuition','Temperature and reasoning models','First LLM API call, JSON output'],
-   links:[['AI in 30 Days: Software Engineer track','https://codebasics.io/ai-in-30-days#software-engineer','course'],['Gen AI crash course','https://bit.ly/3Fn7Zoh','video'],['Gen AI project playlist','https://bit.ly/4ilzEnX','video']],
-   prompt:'Explain embeddings using cricket players as the example, then give me a Python exercise that calls an embedding API and finds the most similar player.',
-   task:'Make your first LLM API call from Python and get clean JSON back every time.'},
-  {id:'comms', skim:["Profile basics"], focus:["Comment on AI posts weekly", "Post every mission"], name:'LinkedIn & Brand', skill:'comms', hours:3, gate:1, tag:'1 hour a week',
-   why:'Online presence is the new resume. Set it up once, then post every mission you ship.',
-   topics:['Professional LinkedIn profile','Comment on AI posts weekly','Post every mission'],
-   links:[['Death by PowerPoint (present simply)','https://youtu.be/Iwpi1Lm6dFo','video'],['Toastmasters','https://www.toastmasters.org/','tool'],['Codebasics Discord','https://discord.gg/r42Kbuk','tool']],
-   prompt:'Review my LinkedIn headline and About section for an aspiring AI engineer. Make it specific and honest, no buzzwords.',
-   task:'Fix your profile today. Comment meaningfully on 3 AI posts this week.'},
-  {id:'web', skim:["What an API is"], focus:["FastAPI routes and Pydantic", "Calling your API as a tool"], name:'APIs & FastAPI', skill:'web', hours:5, gate:2, tag:'Camp 2',
-   why:'Agents call tools through APIs. Learn it by building a tiny service.',
-   topics:['What an API is','FastAPI routes and Pydantic','Calling your API as a tool'],
-   links:[['FastAPI tutorial','https://bit.ly/497p6Ex','video'],['Pydantic docs','https://docs.pydantic.dev/','docs']],
-   prompt:'Pair with me to build a FastAPI service with 3 endpoints. I write the code, you review it and explain anything I get wrong.',
-   task:'Build a 3-endpoint FastAPI service and test it in Swagger.'},
-  {id:'agents', skim:["The agent loop"], focus:["Tool calling with clear schemas", "MCP", "When a fixed workflow beats an agent"], name:'Agents & MCP Basics', skill:'llm', hours:5, gate:2, tag:'Camp 2',
-   why:'What an agent really is, how tool calling works, and why MCP matters, before you build one.',
-   topics:['The agent loop: think, act, observe','Tool calling with clear schemas','What MCP is','When a fixed workflow beats an agent'],
-   links:[['What is MCP?','https://youtu.be/tzrwxLNHtRY','video'],['Build your first MCP server','https://youtu.be/jLM6n4mdRuA','video'],['LangChain Academy (free)','https://academy.langchain.com/','course']],
-   prompt:'Explain the agent loop using a food delivery support agent as the example. Then quiz me: when should I use a fixed workflow instead of an agent?',
-   task:'Draw your Mission 2 agent on paper: its tools, its states and where a human steps in.'},
-  {id:'data', skim:["Pandas load and clean", "SQL SELECT and WHERE"], focus:["GROUP BY and JOIN", "Merges and quick charts"], name:'Pandas & SQL Essentials', skill:'sql', hours:8, gate:3, tag:'Camp 3',
-   why:'Enough to clean and query data for Mission 3. Learn on the mission dataset.',
-   topics:['Pandas: load, clean, group, merge','SQL: SELECT, WHERE, GROUP BY, JOIN','Quick charts'],
-   links:[['Codebasics Pandas playlist (videos 1 to 9)','https://www.youtube.com/playlist?list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy','video'],['SQL tutorial with exercises','https://www.youtube.com/watch?v=Rm0xH2Vpfi0','video'],['SQLBolt (interactive)','https://sqlbolt.com/','tool']],
-   prompt:'Here is a dataset. Give me 8 questions to answer with Pandas and SQL, from easy to hard. Check my answers but do not write them for me.',
-   task:'Answer 8 questions on the Mission 3 dataset in Pandas and SQL.'},
-  {id:'math', skim:["Mean, median, variance"], focus:["Distributions", "Correlation vs causation"], name:'Math & Stats Intuition', skill:'stats', hours:4, gate:3, tag:'Camp 3',
-   why:'No derivations. Just enough to know when a model’s numbers are lying to you.',
-   topics:['Mean, median, variance','Distributions, the intuition','Correlation vs causation'],
-   links:[['Codebasics stats playlist','https://bit.ly/3QrSXis','video'],['StatQuest','https://www.youtube.com/@statquest','video'],['Khan Academy statistics','https://www.khanacademy.org/math/statistics-probability','course'],['3Blue1Brown','https://www.youtube.com/@3blue1brown','video']],
-   prompt:'Explain variance, distributions and p-values using IPL batting data. After each one, ask me a question to check I really understood.',
-   task:'Explain p-value to a friend without jargon. Record yourself once.'},
-  {id:'ml', skim:["How machines learn"], focus:["Overfitting", "Precision, recall, F1", "One tree model: random forest or XGBoost"], name:'ML Foundations', skill:'ml', hours:8, gate:3, tag:'AI in 30 Days', ai30:true,
-   why:'Most AI engineer roles need ML literacy, not deep ML. Learn enough to know when a simple model beats an LLM, and to measure it.',
-   topics:['How machines learn','Overfitting','Precision, recall, F1','One tree model: random forest or XGBoost'],
-   links:[['Codebasics ML playlist (videos 1 to 21)','https://bit.ly/3io5qqX','video'],['Feature engineering playlist','https://bit.ly/3IFa3Yf','video'],['Is statistical ML dead? (Dhaval)','https://www.linkedin.com/posts/dhavalsays_is-statistical-ml-dead-in-gen-ai-age-we-activity-7355439576363991040-JGxo','docs']],
-   prompt:'I have a Kaggle dataset. Walk me through training 3 models on it. Explain each choice, make me predict the result before we run it, and quiz me at the end.',
-   task:'Train 3 models on one dataset, compare them, and post what surprised you.'},
-  {id:'cloud', skim:["Images vs containers"], focus:["docker compose", "GitHub Actions", "One cloud: Azure or AWS"], name:'Docker & Cloud Essentials', skill:'cloud', hours:5, gate:4, tag:'Camp 4',
-   why:'Containers, a cloud account and CI basics, so Mission 4 is about shipping, not setup pain.',
-   topics:['Images vs containers, a Dockerfile','docker compose','GitHub Actions in one picture','One cloud: Azure or AWS basics'],
-   links:[['Docker tutorial','https://bit.ly/3uCNpeE','video'],['What is MLOps?','https://bit.ly/3R4uGA0','video'],['GitHub Actions docs','https://docs.github.com/actions','docs'],['Microsoft Learn: Azure fundamentals','https://learn.microsoft.com/training/azure/','course']],
-   prompt:'Help me containerise a small FastAPI app. Give me one step at a time, explain why each Dockerfile line exists, and check my file before I build it.',
-   task:'Containerise your Camp 2 FastAPI service and run it with docker compose.'},
-  {id:'security', skim:["Why AI apps get attacked"], focus:["Prompt injection","PII and secrets","OWASP Top 10 for LLM apps"], name:'AI Security & Compliance', skill:'', hours:4, gate:4, tag:'Camp 4',
-   why:'Companies now expect AI engineers to ship safely: no leaked data, no prompt injection, nothing that breaks privacy rules. Learn the top risks before you go live.',
-   topics:['Prompt injection and jailbreaks','PII, secrets and access control','Logging and audit trails','OWASP Top 10 for LLM apps'],
-   links:[['OWASP Top 10 for LLM Applications','https://genai.owasp.org/llm-top-10/','docs'],['Prompt injection explained (Simon Willison)','https://simonwillison.net/series/prompt-injection/','article']],
-   prompt:'Act as my AI security tutor. Explain the OWASP Top 10 for LLM apps with one example each from a RAG chatbot. Then quiz me with 5 questions and grade my answers.',
-   task:'Try 5 prompt injection attacks on your Mission 1 bot. Fix every one that works and note what you changed.'},
-  {id:'resume', skim:["Fancy templates"], focus:["One page, your 4 missions on top", "Numbers in every bullet", "LinkedIn Featured section"], name:'Resume & LinkedIn with Your Missions', skill:null, hours:3, gate:5, tag:'Approach',
-   why:'Your missions are your experience. Put them on top of a one-page resume and in your LinkedIn Featured section.',
-   topics:['One-page resume','Mission bullets with numbers','LinkedIn headline and Featured'],
-   links:[['Free resume templates (Overleaf)','https://www.overleaf.com/latex/templates/tagged/cv','tool']],
-   prompt:'Here is my resume and my 4 mission READMEs. Rewrite my resume as one page for an AI engineer role. Put the missions on top with one number in each bullet. No buzzwords.',
-   task:'Ship a one-page resume and add all 4 missions to your LinkedIn Featured section.'},
-  {id:'dsa', skim:["Big O"], focus:["Hash maps and binary search", "Trees and graphs basics", "Explaining your approach out loud"], name:'DSA for Interviews', skill:'dsa', hours:6, gate:5, tag:'After Mission 4',
-   why:'Interviews still test the basics. You do this once your portfolio is built.',
-   topics:['Big O in plain words','Hash maps, sets, binary search','Trees and graphs, the basics','Explain your approach out loud'],
-   links:[['Codebasics DSA playlist','https://bit.ly/3uiW2Lf','video'],['LeetCode Top Interview 150','https://leetcode.com/studyplan/top-interview-150/','tool']],
-   prompt:'Run a mock coding interview with me: one easy and one medium problem. Do not give answers. Make me talk through my approach and grade it.',
-   task:'Solve 15 problems from the interview list, explaining each one out loud.'},
-  {id:'apply', skim:["Mass applying"], focus:["10 good applications a week", "Referrals through people who saw your posts", "Follow up once, politely"], name:'Apply, Referrals & Interviews', skill:null, hours:4, gate:5, tag:'Approach',
-   why:'Fewer, better applications. Each one points to a mission that matches the job.',
-   topics:['Pick jobs that match your missions','Ask for referrals','Mock interviews with AI','Track every application'],
-   links:[['AI engineer jobs on LinkedIn','https://www.linkedin.com/jobs/search/?keywords=AI%20Engineer','tool'],['AI engineer jobs on Naukri','https://www.naukri.com/ai-engineer-jobs','tool'],['Codebasics Discord (ask for referrals)','https://discord.gg/r42Kbuk','tool']],
-   prompt:'Act as the hiring manager for this job description. Interview me for 20 minutes about my missions, one question at a time. Then grade me and tell me the 3 things to fix.',
-   task:'Send 10 matched applications this week and ask 3 people for a referral.'}
-];
+// Learning blocks and missions now come from content/mission-map.yaml (built into the page at build time).
+const FUND = [];
+const MISSIONS = [];
 
-const MISSIONS = [
-  {n:1, code:'M1', cmd:'dhaval', story:'{co} is drowning in its own documents. Staff ask the same questions all day, and one wrong answer could leak salary data. Your orders: build an assistant that answers in seconds, shows its source, and never shows a file to the wrong person.', title:'Build a RAG', hook:'Chat with company documents, safely', theme:'#3B82F6', thumb:'rag',
-   roadmap:'Weeks 4 to 5', hours:30, skills:['llm','python'],
-   repo:'aie-mission-1-build-a-rag', challenge:['Codebasics RAG + RBAC challenge','https://bit.ly/47SttUq'],
-   scenario:'{co} has thousands of pages of {docs}. Staff ask the same questions all day, and finance data must never reach the marketing team. Build a RAG chatbot that answers with citations and respects who is allowed to see what.',
-   youBuild:'A citation-grounded RAG chatbot with role-based access control',
-   stack:['Python','LangChain','Chroma / Qdrant / pgvector','Streamlit','OpenAI or Groq'],
-   learn:[['AI in 30 Days: RAG, chunking, vector DBs','https://codebasics.io/ai-in-30-days#software-engineer','course'],['Gen AI crash course: RAG section','https://bit.ly/3Fn7Zoh','video'],['Chroma: getting started','https://docs.trychroma.com/','docs'],['Codebasics RAG + RBAC challenge','https://bit.ly/47SttUq','tool']],
-   datasets:[['docs/{slug}/','40+ PDFs and Word files of {docs}'],['roles.yaml','5 roles and what each one may see'],['eval_questions.csv','50 questions with expected answers and sources']],
-   build:['Ingestion: chunk, embed and store in a vector DB','Retrieval with citations and an honest "I don\'t know"','Role-based access filter on retrieval','Simple chat UI in Streamlit','Score yourself on the 50 eval questions'],
-   stretch:'Add hybrid search (BM25 + vectors) and a re-ranker. Show the before and after scores.',
-   interview:['How did you choose chunk size and overlap?','Where can access control leak data in a RAG system?','A wrong answer: was it retrieval or generation? How do you tell?'],
-   bullet:'Built a citation-grounded RAG chatbot over {co} {docs} with role-based access control, evaluated on 50 questions.',
-   insight:'At AtliQ, 30 to 40% of AI projects need some form of RAG. This is the most hireable project you can build.'},
-  {n:2, code:'M2', cmd:'siddhant', story:'{co} support is buried under {ticket}. Answers are not enough any more. Your orders: build an agent that reads each ticket, checks the record, follows policy, and either fixes it or calls a human. No guessing.', title:'Agent Ops', hook:'From answers to actions', theme:'#6F53C1', thumb:'agent',
-   roadmap:'Weeks 6 to 7', hours:30, skills:['llm','web'],
-   repo:'aie-mission-2-agent-ops', challenge:null,
-   scenario:'{co} support is drowning in {ticket}. Build an agent that reads each one, looks up the record through a tool, checks policy using your Mission 1 RAG, and either resolves it or hands it to a human.',
-   youBuild:'A LangGraph agent with tools, your own MCP server and human-in-the-loop',
-   stack:['LangGraph','MCP','FastAPI','CrewAI (optional)'],
-   learn:[['Agentic AI with LangGraph (Codebasics)','https://www.youtube.com/watch?v=CnXdddeZ4tQ','video'],['Build your MCP server','https://youtu.be/jLM6n4mdRuA','video'],['CrewAI tutorial','https://www.youtube.com/watch?v=G42J2MSKyc8','video'],['LangChain Academy: LangGraph','https://academy.langchain.com/','course']],
-   datasets:[['tickets_500.jsonl','500 {ticket} labelled with the right action'],['mock_api/','A FastAPI mock of the {txn} system to call as a tool']],
-   build:['Agent graph: state, nodes, conditional edges, memory','Expose {co} data as tools through your own MCP server','Human-in-the-loop when confidence is low or the action is irreversible','Measure: % auto-resolved and % correctly escalated'],
-   stretch:'Split it into a multi-agent system and compare results with the single agent.',
-   interview:['Why an agent here and not a fixed workflow?','How do you stop an irreversible wrong action?','What does MCP give you over plain function calls?'],
-   bullet:'Built a LangGraph agent with a custom MCP server to triage 500 {ticket} for {co}, with human-in-the-loop for risky actions.',
-   insight:'Everyone is talking about agents. Very few freshers can show one with guardrails.'},
-  {n:3, code:'M3', cmd:'dhaval', story:'{co} writes millions of {logs} a day. Sending every line to an LLM would burn the budget by lunch. Your orders: regex for the obvious, ML for the common, the LLM only for the hard few. Accuracy up, cost down.', title:'Hybrid Classifier', hook:'Regex + ML + LLM, used wisely', theme:'#20C997', thumb:'hybrid',
-   roadmap:'Weeks 10 to 11', hours:30, skills:['ml','python','stats'],
-   repo:'aie-mission-3-hybrid-classifier', challenge:['Codebasics log classification project','https://bit.ly/4hu5EoL'],
-   scenario:'{co} produces millions of {logs} a day. Calling an LLM for each line costs a fortune. Build a hybrid classifier: regex for the obvious, a trained ML or BERT model for the common, and an LLM only for the rare and messy.',
-   youBuild:'A 3-layer classifier that cuts LLM calls by 80%+ without losing accuracy',
-   stack:['scikit-learn','BERT / sentence-transformers','DBSCAN','FastAPI','MLflow'],
-   learn:[['Log classification project (Codebasics)','https://bit.ly/4hu5EoL','video'],['NLP playlist','https://bit.ly/3XnjfEZ','video'],['MLflow tutorial','https://www.youtube.com/watch?v=6ngxBkx05Fs','video']],
-   datasets:[['logs_100k.csv','100k labelled {logs}'],['rare_cases.csv','2k rare, messy cases the models struggle with']],
-   build:['Feature engineering, train/test split, cross-validation','Regex layer, ML or BERT layer, LLM fallback layer','Compare accuracy, cost per 1,000 lines and latency per layer','Serve it with FastAPI','Track experiments in MLflow'],
-   stretch:'Use DBSCAN to discover new log types the labels missed.',
-   interview:['Is statistical ML dead in the Gen AI era? Defend it with this project.','Precision or recall: which mattered more here?','How did you decide what goes to the LLM?'],
-   bullet:'Designed a hybrid regex + ML + LLM classifier for {co} {logs}, cutting LLM calls by over 80% at the same accuracy; served via FastAPI and tracked in MLflow.',
-   insight:'This is the project that shows judgement, the "expert handyman" picking the right tool.'},
-  {n:4, code:'M4', cmd:'siddhant', story:'Demos do not get offers. Production does. Your orders: take your missions live on the cloud with Docker, CI/CD and monitoring, then land your first open-source pull request. Send {co} leadership a link they can click.', title:'Ship It', hook:'Live, monitored, on the cloud', theme:'#FD7E15', thumb:'ship',
-   roadmap:'Week 12', hours:24, skills:['cloud','git','web'],
-   repo:'aie-mission-4-ship-it', challenge:null,
-   scenario:'Demos do not get offers. Production does. Take your Mission 1 to 3 systems live on Azure or AWS with Docker, CI/CD, monitoring and a public link that {co} leadership can click. Then contribute to an open-source AI repo.',
-   youBuild:'A live, monitored AI service plus your first open-source pull request',
-   stack:['Docker','GitHub Actions','Azure (App Service / OpenAI) or AWS (App Runner / Bedrock)','MLflow'],
-   learn:[['Docker tutorial','https://bit.ly/3uCNpeE','video'],['What is MLOps','https://bit.ly/3R4uGA0','video'],['GitHub Actions docs','https://docs.github.com/actions','docs'],['Good first issues on GitHub','https://github.com/topics/good-first-issue','tool']],
-   datasets:[['load_test_scenarios.py','Traffic scenarios to load test your API'],['budget.md','A monthly cloud budget you must stay under']],
-   build:['Containerise with Docker and push to a registry','CI/CD with GitHub Actions: lint, test, build, deploy','Deploy on Azure or AWS with a public URL','Security pass: prompt injection tests, no secrets in code, PII masked in logs','Logging, latency and cost dashboard','Raise a pull request on a "good first issue" in an AI repo','Portfolio site on GitHub Pages linking all 4 missions'],
-   stretch:'Fine-tune a small open-source model for one task and compare its cost with the API model.',
-   interview:['Walk me through git push to live.','How do you monitor an LLM app in production?','Your cloud bill doubled overnight. Where do you look first?'],
-   bullet:'Deployed {co} AI services on Azure/AWS with Docker, GitHub Actions CI/CD and cost and latency monitoring; contributed to an open-source AI repo.',
-   insight:'Azure topped our AI job analysis for cloud. A live link on your resume is an unfair advantage.'}
-];
-
+</script>
+<script>
+const BUILTIN={
+ "map": "ai-engineer",
+ "title": "Your mission map to become a job-ready AI engineer",
+ "links": {
+  "bootcamp": "https://codebasics.io/bootcamps/gen-ai-data-science-bootcamp-with-virtual-internship",
+  "discord": "https://discord.gg/r42Kbuk"
+ },
+ "cohort": {
+  "title": "Want all this in a structured way, with a guided tutor?",
+  "text": "Join the Codebasics live AI Engineering cohort. Same path as this map, taught live by Dhaval and Siddhant.",
+  "points": [
+   "22 live weekend sessions over 75 days",
+   "6 graded projects, reviewed by mentors",
+   "Mock interviews with Dhaval and Sid"
+  ],
+  "note": "Built for software engineers with 2+ years of experience. Cohort 5 starts 23 Jan 2027.",
+  "button": "Join the waitlist",
+  "url": "https://codebasics.io/bootcamps/ai-engineering-bootcamp-software-engineers"
+ },
+ "steps": {
+  "learn": {
+   "line": "Learn only what the job needs.",
+   "points": [
+    "Nothing extra. Every week of learning maps to skills that AI engineer job posts ask for.",
+    "What the job needs keeps changing, so we scan the latest 1,000 AI engineer job posts every week and update this map.",
+    "Free videos, with the exact parts to watch or skip once you customize your map."
+   ]
+  },
+  "do": {
+   "line": "Build real, industry-based projects.",
+   "points": [
+    "4 missions from real business problems: RAG, agents, a hybrid classifier, and shipping to the cloud.",
+    "Each comes with starter code and data on GitHub, in the industry you pick.",
+    "We update the missions regularly, as the tools change."
+   ]
+  },
+  "show": {
+   "line": "The real game is not just learning. It is showing.",
+   "points": [
+    "Push every mission to GitHub with a clear README and screenshots.",
+    "Post it on LinkedIn with the template in your map. Tag Codebasics.",
+    "Record a 2 to 5 minute walkthrough and pin it in your README.",
+    "Comment on AI posts every week, so people already know you when you reach out."
+   ]
+  },
+  "approach": {
+   "line": "After you show, reach out.",
+   "points": [
+    "Cold message hiring managers with one mission link that matches their job.",
+    "Make short cold calls and ask for referrals. Follow up once, politely.",
+    "Apply to 10 matched jobs a week, not 100 random ones.",
+    "Practise interviews on your own missions, out loud."
+   ]
+  }
+ },
+ "phases": {
+  "1": "Learn: foundations",
+  "2": "Learn: APIs and agents",
+  "3": "Learn: data and ML",
+  "4": "Learn: deploy, security and local AI",
+  "5": "Approach: get the job"
+ },
+ "skill_map": {
+  "Python": "python",
+  "LLMs and prompting": "llm",
+  "Generative AI": "ai30",
+  "RAG and vector databases": "rag",
+  "AI agents and tool calling": "agents",
+  "MCP": "mcp",
+  "LangChain or LlamaIndex": "rag",
+  "APIs and FastAPI": "web",
+  "SQL": "data",
+  "Cloud (AWS, Azure, GCP)": "cloud",
+  "Docker and Kubernetes": "cloud",
+  "MLOps and CI/CD": "M4",
+  "Evaluation and guardrails": "evals",
+  "Security, privacy, compliance": "security",
+  "Machine learning (classical)": "ml",
+  "Fine-tuning": "finetune",
+  "Deep learning (PyTorch, TensorFlow)": "Bootcamp 4.0",
+  "NLP": "M3",
+  "Computer vision": "Bootcamp 4.0",
+  "Data engineering (Spark, Airflow)": "Not in this map",
+  "Communication": "comms",
+  "Stakeholder management": "interview",
+  "Problem solving": "interview",
+  "Collaboration": "git",
+  "Ownership": "M4",
+  "Product thinking": "M2",
+  "Documentation and presenting": "comms",
+  "Mentoring and leadership": "Not in this map",
+  "Learning agility": "ai30"
+ },
+ "blocks": [
+  {
+   "id": "zero",
+   "phase": 1,
+   "hours": 2,
+   "skill": null,
+   "name": "Start here: is AI engineering for you?",
+   "why": "Check that this career fits you, then fix a weekly study slot you will actually keep.",
+   "topics": [
+    "Suitability test",
+    "Scam awareness",
+    "A fixed weekly study slot"
+   ],
+   "skim": [],
+   "focus": [],
+   "links": [
+    {
+     "title": "Take the suitability test",
+     "url": "https://codebasics.io/survey/find-your-match-ds",
+     "type": "tool"
+    },
+    {
+     "title": "Scam awareness course",
+     "url": "https://codebasics.io/courses/scam-awareness-course",
+     "type": "course"
+    }
+   ],
+   "prompt": "I want to become an AI engineer. Ask me 10 questions about my background, interests and constraints, then tell me honestly whether this role fits me and why.",
+   "task": "Write 5 lines on why you want this role and what success in 3 months looks like."
+  },
+  {
+   "id": "ai30",
+   "phase": 1,
+   "hours": 6,
+   "skill": "genai",
+   "name": "AI basics and AI in 30 Days",
+   "why": "The big picture first: ML, deep learning, Gen AI, LLMs and agents, and how they fit together. Cohort session 1 starts here too.",
+   "topics": [
+    "AI family tree",
+    "Gen AI vs traditional AI",
+    "LLMs and agents in plain words"
+   ],
+   "skim": [
+    "What AI really is"
+   ],
+   "focus": [
+    "Prompting that works",
+    "Hallucinations and how to catch them"
+   ],
+   "links": [
+    {
+     "title": "AI in 30 Days (free, 30 minutes a day)",
+     "url": "https://codebasics.io/ai-in-30days#tracks",
+     "type": "course",
+     "note": "Pick the Software Engineer track, or Fresher if you are new to coding"
+    },
+    {
+     "title": "AI basics for beginners",
+     "url": "https://www.youtube.com/watch?v=VGFpV3Qj4as",
+     "type": "video",
+     "length": "1:00:44",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:00:16",
+       "title": "AI family tree",
+       "skip_if": 2,
+       "t": 16
+      },
+      {
+       "at": "0:03:02",
+       "title": "Machine learning",
+       "skip_if": 2,
+       "skill": "ml",
+       "t": 182
+      },
+      {
+       "at": "0:15:55",
+       "title": "Deep learning",
+       "skip_if": 2,
+       "skill": "ml",
+       "t": 955
+      },
+      {
+       "at": "0:34:18",
+       "title": "Generative AI",
+       "skip_if": 3,
+       "t": 2058
+      },
+      {
+       "at": "0:36:50",
+       "title": "Traditional AI vs Gen AI",
+       "skip_if": 2,
+       "t": 2210
+      },
+      {
+       "at": "0:39:21",
+       "title": "Large language models",
+       "skip_if": 3,
+       "skill": "llm",
+       "t": 2361
+      },
+      {
+       "at": "0:44:06",
+       "title": "AI agents and agentic AI",
+       "skip_if": 3,
+       "skill": "llm",
+       "t": 2646
+      },
+      {
+       "at": "0:56:02",
+       "title": "Agent vs agentic AI vs Gen AI",
+       "skip_if": 3,
+       "skill": "llm",
+       "t": 3362
+      }
+     ],
+     "len_s": 3644
+    }
+   ],
+   "prompt": "Act as my AI tutor. After each AI in 30 Days lesson I will summarise it in 3 lines. Correct me, then ask me one tricky question.",
+   "task": "Finish the AI basics video and the first 5 days of AI in 30 Days. Explain each lesson back to an AI in 3 lines."
+  },
+  {
+   "id": "python",
+   "phase": 1,
+   "hours": 12,
+   "skill": "python",
+   "name": "Python for AI",
+   "why": "Exactly the Python an AI engineer uses: data types, functions, classes, files, calling an LLM, APIs. Same as cohort session 1.",
+   "topics": [
+    "Data types, functions, classes",
+    "Files and error handling",
+    "Call an LLM, structured output",
+    "API calls and FastAPI"
+   ],
+   "skim": [
+    "Installation",
+    "Basic data types"
+   ],
+   "focus": [
+    "Classes",
+    "Structured output from an LLM",
+    "API calls"
+   ],
+   "links": [
+    {
+     "title": "Python tutorial for AI (2 hours)",
+     "url": "https://www.youtube.com/watch?v=6GuyMZ-cSzE",
+     "type": "video",
+     "length": "2:02:53",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:01:27",
+       "title": "Why Python is popular in AI",
+       "skip_if": 1,
+       "t": 87
+      },
+      {
+       "at": "0:02:47",
+       "title": "Python in the vibe coding era",
+       "skip_if": 1,
+       "t": 167
+      },
+      {
+       "at": "0:04:14",
+       "title": "Installation",
+       "skip_if": 1,
+       "t": 254
+      },
+      {
+       "at": "0:07:01",
+       "title": "Data types, lists, for loop",
+       "skip_if": 2,
+       "t": 421
+      },
+      {
+       "at": "0:21:29",
+       "title": "Dicts and tuples",
+       "skip_if": 2,
+       "t": 1289
+      },
+      {
+       "at": "0:31:24",
+       "title": "Functions",
+       "skip_if": 2,
+       "t": 1884
+      },
+      {
+       "at": "0:39:02",
+       "title": "Classes",
+       "skip_if": 3,
+       "t": 2342
+      },
+      {
+       "at": "0:47:23",
+       "title": "Call an LLM",
+       "skip_if": 3,
+       "skill": "llm",
+       "t": 2843
+      },
+      {
+       "at": "0:59:09",
+       "title": "Error handling",
+       "skip_if": 3,
+       "t": 3549
+      },
+      {
+       "at": "1:05:39",
+       "title": "Chatbot with memory",
+       "skip_if": 3,
+       "skill": "llm",
+       "t": 3939
+      },
+      {
+       "at": "1:10:15",
+       "title": "Structured output",
+       "skip_if": 3,
+       "skill": "llm",
+       "t": 4215
+      },
+      {
+       "at": "1:14:34",
+       "title": "File handling",
+       "skip_if": 2,
+       "t": 4474
+      },
+      {
+       "at": "1:19:42",
+       "title": "API calls with requests",
+       "skip_if": 3,
+       "skill": "web",
+       "t": 4782
+      },
+      {
+       "at": "1:26:26",
+       "title": "FastAPI",
+       "skip_if": 3,
+       "skill": "web",
+       "t": 5186
+      },
+      {
+       "at": "1:33:03",
+       "title": "Database interactions",
+       "skip_if": 3,
+       "skill": "sql",
+       "t": 5583
+      },
+      {
+       "at": "1:39:36",
+       "title": "Project",
+       "t": 5976
+      }
+     ],
+     "len_s": 7373
+    },
+    {
+     "title": "Practice exercises",
+     "url": "https://bit.ly/3k1mof5",
+     "type": "tool"
+    },
+    {
+     "title": "Codebasics Python playlist, for deeper basics",
+     "url": "https://bit.ly/3X6CCC7",
+     "type": "video",
+     "note": "Only if a topic in the 2-hour video felt fast"
+    },
+    {
+     "title": "Python in Hindi",
+     "url": "https://bit.ly/3vmXrgw",
+     "type": "video"
+    }
+   ],
+   "prompt": "Teach me Python by giving me one small exercise at a time. Do not write the solution. Give hints only when I ask, and review my code like a senior engineer.",
+   "task": "Build a simple LLM app: a Streamlit chat page that calls a free Groq model and returns structured JSON."
+  },
+  {
+   "id": "git",
+   "phase": 1,
+   "hours": 3,
+   "skill": "git",
+   "name": "Git and GitHub",
+   "why": "Your portfolio lives on GitHub. An afternoon to start; you get fluent by shipping missions.",
+   "topics": [
+    "add, commit, push",
+    "Branches and pull requests",
+    "A good README"
+   ],
+   "skim": [
+    "add, commit, push"
+   ],
+   "focus": [
+    "Branches and pull requests",
+    "A good README"
+   ],
+   "links": [
+    {
+     "title": "Codebasics Git and GitHub playlist",
+     "url": "https://bit.ly/3SECQQ7",
+     "type": "video"
+    },
+    {
+     "title": "Corey Schafer Git tutorial",
+     "url": "https://bit.ly/3T0Yrmb",
+     "type": "video"
+    }
+   ],
+   "prompt": "Give me a 30-minute hands-on Git drill: create a repo, branch, make a conflict and resolve it. One step at a time.",
+   "task": "Create your GitHub profile README and push your LLM app."
+  },
+  {
+   "id": "llm",
+   "phase": 1,
+   "hours": 5,
+   "skill": "llm",
+   "name": "LLMs, embeddings and transformers",
+   "why": "How an LLM works, what embeddings are, and the settings you will tune every day. Cohort session 2.",
+   "topics": [
+    "How an LLM works",
+    "Transformer intuition",
+    "Embeddings and semantic similarity",
+    "Temperature and other key settings"
+   ],
+   "skim": [
+    "Gen AI history"
+   ],
+   "focus": [
+    "Embeddings",
+    "Key LLM settings",
+    "LLM calls with JSON output"
+   ],
+   "links": [
+    {
+     "title": "Agentic AI crash course: LLM part",
+     "url": "https://www.youtube.com/watch?v=D74el9mvNak",
+     "type": "video",
+     "length": "2:23:53",
+     "note": "Watch up to 0:41:50 now. The rest comes in the RAG and agents weeks.",
+     "until": "0:41:50",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:01:53",
+       "title": "What is Gen AI",
+       "skip_if": 2,
+       "skill": "genai",
+       "t": 113
+      },
+      {
+       "at": "0:03:10",
+       "title": "Traditional AI",
+       "skip_if": 2,
+       "skill": "genai",
+       "t": 190
+      },
+      {
+       "at": "0:05:41",
+       "title": "Transformer architecture",
+       "skip_if": 3,
+       "t": 341
+      },
+      {
+       "at": "0:11:13",
+       "title": "LLM parameters",
+       "skip_if": 3,
+       "t": 673
+      },
+      {
+       "at": "0:13:28",
+       "title": "LLMs explained with an analogy",
+       "skip_if": 2,
+       "t": 808
+      },
+      {
+       "at": "0:18:41",
+       "title": "API key setup",
+       "skip_if": 2,
+       "t": 1121
+      },
+      {
+       "at": "0:21:01",
+       "title": "Simple LLM call using LangChain",
+       "skip_if": 3,
+       "t": 1261
+      }
+     ],
+     "len_s": 8633,
+     "until_s": 2510
+    },
+    {
+     "title": "Gen AI course: LLMs and embeddings",
+     "url": "https://www.youtube.com/watch?v=d4yCWBGFCEs",
+     "type": "video",
+     "length": "3:19:26",
+     "until": "0:21:24",
+     "chapters": [
+      {
+       "at": "0:00:29",
+       "title": "What is Gen AI",
+       "skip_if": 2,
+       "skill": "genai",
+       "t": 29
+      },
+      {
+       "at": "0:01:23",
+       "title": "Gen AI evolution",
+       "skip_if": 2,
+       "skill": "genai",
+       "t": 83
+      },
+      {
+       "at": "0:10:00",
+       "title": "What is an LLM",
+       "skip_if": 3,
+       "t": 600
+      },
+      {
+       "at": "0:13:55",
+       "title": "Embeddings and vector databases",
+       "skip_if": 3,
+       "t": 835
+      }
+     ],
+     "len_s": 11966,
+     "until_s": 1284
+    }
+   ],
+   "prompt": "Explain embeddings using cricket players as the example, then give me a Python exercise that calls an embedding API and finds the most similar player.",
+   "task": "Compare 3 temperature settings on the same prompt, and find the 3 most similar sentences in a list using embeddings."
+  },
+  {
+   "id": "rag",
+   "phase": 1,
+   "hours": 8,
+   "skill": "llm",
+   "name": "Vector databases and RAG",
+   "why": "The most hired-for AI skill. Vector DBs, chunking, hybrid search and re-ranking, the same ground as cohort sessions 3 to 5.",
+   "topics": [
+    "Vector databases (Qdrant)",
+    "RAG in plain Python, then LangChain",
+    "Document parsing and chunking",
+    "Hybrid search and re-ranking"
+   ],
+   "skim": [
+    "Embedding theory you already know"
+   ],
+   "focus": [
+    "Chunking strategies",
+    "Hybrid search",
+    "Re-ranking",
+    "Access control on retrieval"
+   ],
+   "links": [
+    {
+     "title": "Agentic AI crash course: RAG part",
+     "url": "https://www.youtube.com/watch?v=D74el9mvNak",
+     "type": "video",
+     "length": "2:23:53",
+     "until": "1:02:54",
+     "chapters": [
+      {
+       "at": "0:41:50",
+       "title": "RAG theory",
+       "skip_if": 3,
+       "t": 2510
+      },
+      {
+       "at": "0:47:52",
+       "title": "Vector DB hands-on",
+       "skip_if": 3,
+       "t": 2872
+      },
+      {
+       "at": "0:53:50",
+       "title": "RAG hands-on",
+       "t": 3230
+      }
+     ],
+     "len_s": 8633,
+     "until_s": 3774
+    },
+    {
+     "title": "Gen AI course: RAG, LangChain and 2 projects",
+     "url": "https://www.youtube.com/watch?v=d4yCWBGFCEs",
+     "type": "video",
+     "length": "3:19:26",
+     "chapters": [
+      {
+       "at": "0:21:24",
+       "title": "Retrieval augmented generation",
+       "skip_if": 3,
+       "t": 1284
+      },
+      {
+       "at": "0:28:16",
+       "title": "Tooling for Gen AI",
+       "skip_if": 2,
+       "t": 1696
+      },
+      {
+       "at": "0:29:14",
+       "title": "LangChain fundamentals",
+       "skip_if": 3,
+       "t": 1754
+      },
+      {
+       "at": "1:14:49",
+       "title": "Project 1: equity research tool",
+       "skip_if": 2,
+       "t": 4489
+      },
+      {
+       "at": "2:28:25",
+       "title": "Project 2: retail Q&A tool",
+       "skip_if": 2,
+       "t": 8905
+      }
+     ],
+     "len_s": 11966
+    },
+    {
+     "title": "We built a RAG system for a real client",
+     "url": "https://www.youtube.com/watch?v=-TlA_89Djkg",
+     "type": "video",
+     "length": "0:29:34",
+     "len_s": 1774
+    },
+    {
+     "title": "Qdrant quickstart",
+     "url": "https://qdrant.tech/documentation/quickstart/",
+     "type": "docs"
+    },
+    {
+     "title": "Docling: parse PDFs and Word files",
+     "url": "https://github.com/docling-project/docling",
+     "type": "tool"
+    }
+   ],
+   "prompt": "I am building a RAG chatbot over company policies. Quiz me on chunk size, overlap, hybrid search and re-ranking with one scenario each, then review my answers.",
+   "task": "Build RAG in plain Python over 10 PDFs: Qdrant, citations, and an honest 'I don't know'."
+  },
+  {
+   "id": "comms",
+   "phase": 1,
+   "hours": 3,
+   "skill": "comms",
+   "name": "LinkedIn and online presence (core skill)",
+   "why": "Online presence is the new resume. Set it up in week 1, then post every mission you ship.",
+   "topics": [
+    "Professional LinkedIn profile",
+    "Comment on AI posts weekly",
+    "Post every mission"
+   ],
+   "skim": [
+    "Profile basics"
+   ],
+   "focus": [
+    "Comment on AI posts weekly",
+    "Post every mission"
+   ],
+   "links": [
+    {
+     "title": "Death by PowerPoint (present simply)",
+     "url": "https://youtu.be/Iwpi1Lm6dFo",
+     "type": "video"
+    },
+    {
+     "title": "Toastmasters",
+     "url": "https://www.toastmasters.org/",
+     "type": "tool"
+    },
+    {
+     "title": "Codebasics Discord",
+     "url": "https://discord.gg/r42Kbuk",
+     "type": "tool"
+    }
+   ],
+   "prompt": "Review my LinkedIn headline and About section for an aspiring AI engineer. Make it specific and honest, no buzzwords.",
+   "task": "Fix your profile today. Comment meaningfully on 3 AI posts this week."
+  },
+  {
+   "id": "web",
+   "phase": 2,
+   "hours": 4,
+   "skill": "web",
+   "name": "APIs and FastAPI",
+   "why": "Agents call tools through APIs. Learn it by building a tiny service.",
+   "topics": [
+    "What an API is",
+    "FastAPI routes and Pydantic",
+    "Calling your API as a tool"
+   ],
+   "skim": [
+    "What an API is"
+   ],
+   "focus": [
+    "FastAPI routes and Pydantic",
+    "Calling your API as a tool"
+   ],
+   "links": [
+    {
+     "title": "Python for AI: APIs and FastAPI part",
+     "url": "https://www.youtube.com/watch?v=6GuyMZ-cSzE",
+     "type": "video",
+     "length": "2:02:53",
+     "until": "1:33:03",
+     "chapters": [
+      {
+       "at": "1:19:42",
+       "title": "API calls with requests",
+       "skip_if": 2,
+       "t": 4782
+      },
+      {
+       "at": "1:26:26",
+       "title": "FastAPI",
+       "t": 5186
+      }
+     ],
+     "len_s": 7373,
+     "until_s": 5583
+    },
+    {
+     "title": "FastAPI tutorial",
+     "url": "https://bit.ly/497p6Ex",
+     "type": "video"
+    },
+    {
+     "title": "Pydantic docs",
+     "url": "https://docs.pydantic.dev/",
+     "type": "docs"
+    }
+   ],
+   "prompt": "Pair with me to build a FastAPI service with 3 endpoints. I write the code, you review it and explain anything I get wrong.",
+   "task": "Build a 3-endpoint FastAPI service and test it in Swagger."
+  },
+  {
+   "id": "agents",
+   "phase": 2,
+   "hours": 8,
+   "skill": "llm",
+   "name": "AI agents, LangGraph and multi-agent systems",
+   "why": "Tool calling, the ReAct loop, memory, LangGraph workflows and multi-agent design. Cohort sessions 6 to 8.",
+   "topics": [
+    "What an agent is, the ReAct loop",
+    "Tool calling and memory",
+    "LangGraph: graphs, conditions, loops",
+    "Multi-agent: subagents and handoffs"
+   ],
+   "skim": [
+    "Agent theory you already know"
+   ],
+   "focus": [
+    "LangGraph state and conditional edges",
+    "Human in the loop",
+    "When a fixed workflow beats an agent"
+   ],
+   "links": [
+    {
+     "title": "Agentic AI crash course: agents part",
+     "url": "https://www.youtube.com/watch?v=D74el9mvNak",
+     "type": "video",
+     "length": "2:23:53",
+     "until": "1:29:28",
+     "chapters": [
+      {
+       "at": "1:02:54",
+       "title": "AI agent intro",
+       "skip_if": 2,
+       "t": 3774
+      },
+      {
+       "at": "1:03:31",
+       "title": "What is an AI agent",
+       "skip_if": 2,
+       "t": 3811
+      },
+      {
+       "at": "1:10:18",
+       "title": "ReAct loop",
+       "skip_if": 3,
+       "t": 4218
+      },
+      {
+       "at": "1:10:49",
+       "title": "AI agent hands-on",
+       "t": 4249
+      },
+      {
+       "at": "1:21:28",
+       "title": "Multi-agent systems",
+       "skip_if": 3,
+       "t": 4888
+      },
+      {
+       "at": "1:21:48",
+       "title": "Multimodal agent theory",
+       "skip_if": 3,
+       "t": 4908
+      },
+      {
+       "at": "1:23:31",
+       "title": "Multimodal agent hands-on",
+       "skip_if": 3,
+       "t": 5011
+      }
+     ],
+     "len_s": 8633,
+     "until_s": 5368
+    },
+    {
+     "title": "LangGraph tutorial",
+     "url": "https://www.youtube.com/watch?v=CnXdddeZ4tQ",
+     "type": "video",
+     "length": "1:18:39",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:00:40",
+       "title": "Agentic AI basics",
+       "skip_if": 2,
+       "t": 40
+      },
+      {
+       "at": "0:07:41",
+       "title": "LangChain vs LangGraph",
+       "skip_if": 2,
+       "t": 461
+      },
+      {
+       "at": "0:13:08",
+       "title": "Installation and setup",
+       "skip_if": 2,
+       "t": 788
+      },
+      {
+       "at": "0:19:00",
+       "title": "Simple graph",
+       "skip_if": 3,
+       "t": 1140
+      },
+      {
+       "at": "0:31:36",
+       "title": "Graph with conditions",
+       "skip_if": 3,
+       "t": 1896
+      },
+      {
+       "at": "0:36:55",
+       "title": "Chatbot in LangGraph",
+       "skip_if": 3,
+       "t": 2215
+      },
+      {
+       "at": "0:45:38",
+       "title": "Chatbot with a tool",
+       "t": 2738
+      },
+      {
+       "at": "0:56:03",
+       "title": "Memory",
+       "t": 3363
+      },
+      {
+       "at": "1:05:05",
+       "title": "Tracing with LangSmith",
+       "t": 3905
+      },
+      {
+       "at": "1:10:11",
+       "title": "Human in the loop",
+       "t": 4211
+      }
+     ],
+     "len_s": 4719
+    },
+    {
+     "title": "LangChain Academy (free)",
+     "url": "https://academy.langchain.com/",
+     "type": "course"
+    }
+   ],
+   "prompt": "Explain the agent loop using a food delivery support agent as the example. Then quiz me: when should I use a fixed workflow instead of an agent?",
+   "task": "Build a LangGraph agent with 2 tools, memory and one human approval step."
+  },
+  {
+   "id": "mcp",
+   "phase": 2,
+   "hours": 4,
+   "skill": "llm",
+   "name": "MCP and context engineering",
+   "why": "MCP is how agents connect to real tools. Context engineering keeps long agent runs reliable. Cohort sessions 12 and 13.",
+   "topics": [
+    "MCP servers and clients",
+    "Tools, resources and prompts",
+    "Context engineering: what goes into the window",
+    "Agent harness: tools, memory, recovery"
+   ],
+   "skim": [
+    "MCP hype"
+   ],
+   "focus": [
+    "Build your own MCP server",
+    "Context compaction and isolation"
+   ],
+   "links": [
+    {
+     "title": "MCP clearly explained",
+     "url": "https://www.youtube.com/watch?v=tzrwxLNHtRY",
+     "type": "video",
+     "length": "0:15:04",
+     "len_s": 904
+    },
+    {
+     "title": "Build your first MCP server",
+     "url": "https://www.youtube.com/watch?v=jLM6n4mdRuA",
+     "type": "video",
+     "length": "0:13:53",
+     "len_s": 833
+    },
+    {
+     "title": "Build a production-ready MCP server (workshop)",
+     "url": "https://www.youtube.com/watch?v=oG9yVmggMnE",
+     "type": "video",
+     "length": "1:42:06",
+     "len_s": 6126
+    }
+   ],
+   "prompt": "I am building an agent that runs for 50 steps. Teach me context engineering: what to keep, summarise or drop at each step. Use my Mission 2 agent as the example.",
+   "task": "Expose one of your Mission 2 tools through your own MCP server and call it from Claude or Cursor."
+  },
+  {
+   "id": "evals",
+   "phase": 2,
+   "hours": 4,
+   "skill": "llm",
+   "name": "Evals, guardrails and tracing",
+   "why": "Companies ship AI only when they can measure it. Offline evals, LLM-as-judge, guardrails and tracing. Cohort session 9.",
+   "topics": [
+    "Offline vs online evals",
+    "Evaluating RAG and agents",
+    "LLM as a judge",
+    "Guardrails and tracing"
+   ],
+   "skim": [
+    "Eval theory"
+   ],
+   "focus": [
+    "A 20-question eval set",
+    "LLM-as-judge",
+    "One guardrail"
+   ],
+   "links": [
+    {
+     "title": "Agentic AI crash course: evals and guardrails",
+     "url": "https://www.youtube.com/watch?v=D74el9mvNak",
+     "type": "video",
+     "length": "2:23:53",
+     "until": "1:36:41",
+     "chapters": [
+      {
+       "at": "1:29:28",
+       "title": "Evaluation",
+       "t": 5368
+      },
+      {
+       "at": "1:34:07",
+       "title": "Guardrails",
+       "t": 5647
+      }
+     ],
+     "len_s": 8633,
+     "until_s": 5801
+    },
+    {
+     "title": "LangGraph tutorial: tracing with LangSmith",
+     "url": "https://www.youtube.com/watch?v=CnXdddeZ4tQ",
+     "type": "video",
+     "length": "1:18:39",
+     "until": "1:10:11",
+     "chapters": [
+      {
+       "at": "1:05:05",
+       "title": "Tracing with LangSmith",
+       "t": 3905
+      }
+     ],
+     "len_s": 4719,
+     "until_s": 4211
+    },
+    {
+     "title": "LangSmith",
+     "url": "https://www.langchain.com/langsmith",
+     "type": "tool"
+    }
+   ],
+   "prompt": "Help me design an eval set for my RAG chatbot: 20 questions, expected answers and how to score them. Then show me how an LLM judge would grade 3 of them.",
+   "task": "Add an eval harness to Mission 1: 20 test questions, an LLM judge and one guardrail."
+  },
+  {
+   "id": "data",
+   "phase": 3,
+   "hours": 6,
+   "skill": "sql",
+   "name": "SQL and Pandas",
+   "why": "Enough to clean and query data for Mission 3. Learn it on the mission dataset.",
+   "topics": [
+    "SQL: SELECT, WHERE, GROUP BY, JOIN",
+    "Pandas: load, clean, group, merge"
+   ],
+   "skim": [
+    "SQL SELECT and WHERE"
+   ],
+   "focus": [
+    "GROUP BY and JOIN",
+    "Pandas merges"
+   ],
+   "links": [
+    {
+     "title": "SQL tutorial for beginners",
+     "url": "https://www.youtube.com/watch?v=Rm0xH2Vpfi0",
+     "type": "video",
+     "length": "1:26:10",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "MySQL installation",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:13:06",
+       "title": "SELECT, WHERE, DISTINCT, LIKE, ORDER BY",
+       "skip_if": 2,
+       "t": 786
+      },
+      {
+       "at": "0:34:04",
+       "title": "MIN, MAX, AVG, GROUP BY",
+       "skip_if": 2,
+       "t": 2044
+      },
+      {
+       "at": "0:46:24",
+       "title": "HAVING, calculated columns",
+       "skip_if": 3,
+       "t": 2784
+      },
+      {
+       "at": "1:05:09",
+       "title": "SQL joins",
+       "skip_if": 3,
+       "t": 3909
+      }
+     ],
+     "len_s": 5170
+    },
+    {
+     "title": "Codebasics Pandas playlist (videos 1 to 9)",
+     "url": "https://www.youtube.com/playlist?list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy",
+     "type": "video"
+    },
+    {
+     "title": "SQLBolt (interactive)",
+     "url": "https://sqlbolt.com/",
+     "type": "tool"
+    }
+   ],
+   "prompt": "Here is a dataset. Give me 8 questions to answer with Pandas and SQL, from easy to hard. Check my answers but do not write them for me.",
+   "task": "Answer 8 questions on the Mission 3 dataset in Pandas and SQL."
+  },
+  {
+   "id": "math",
+   "phase": 3,
+   "hours": 3,
+   "skill": "stats",
+   "name": "Math and stats intuition",
+   "why": "No derivations. Just enough to know when a model's numbers are lying to you.",
+   "topics": [
+    "Mean, median, variance",
+    "Distributions, the intuition",
+    "Correlation vs causation"
+   ],
+   "skim": [
+    "Mean, median, variance"
+   ],
+   "focus": [
+    "Distributions",
+    "Correlation vs causation"
+   ],
+   "links": [
+    {
+     "title": "Codebasics stats playlist",
+     "url": "https://bit.ly/3QrSXis",
+     "type": "video"
+    },
+    {
+     "title": "StatQuest",
+     "url": "https://www.youtube.com/@statquest",
+     "type": "video"
+    },
+    {
+     "title": "Khan Academy statistics",
+     "url": "https://www.khanacademy.org/math/statistics-probability",
+     "type": "course"
+    }
+   ],
+   "prompt": "Explain variance, distributions and p-values using IPL batting data. After each one, ask me a question to check I really understood.",
+   "task": "Explain p-value to a friend without jargon. Record yourself once."
+  },
+  {
+   "id": "ml",
+   "phase": 3,
+   "hours": 8,
+   "skill": "ml",
+   "name": "Machine learning (classical)",
+   "why": "Many AI engineer jobs still ask for it (see the job pulse). Know when a simple model beats an LLM, and how to measure it. The cohort assumes it; Bootcamp 4.0 teaches it in depth.",
+   "topics": [
+    "Regression and classification",
+    "Train, test and cross validation",
+    "Precision, recall, F1",
+    "Tree models and ensembles"
+   ],
+   "skim": [
+    "SVM",
+    "K means"
+   ],
+   "focus": [
+    "Overfitting",
+    "Precision, recall, F1",
+    "Random forest or XGBoost"
+   ],
+   "links": [
+    {
+     "title": "Machine learning tutorial for beginners",
+     "url": "https://www.youtube.com/watch?v=SkvBO4ROl3Q",
+     "type": "video",
+     "length": "5:24:57",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:03:47",
+       "title": "What is ML",
+       "skip_if": 1,
+       "t": 227
+      },
+      {
+       "at": "0:13:33",
+       "title": "Prerequisites",
+       "skip_if": 1,
+       "t": 813
+      },
+      {
+       "at": "0:16:18",
+       "title": "Linear regression, one variable",
+       "skip_if": 2,
+       "t": 978
+      },
+      {
+       "at": "0:36:37",
+       "title": "Linear regression, many variables",
+       "skip_if": 2,
+       "t": 2197
+      },
+      {
+       "at": "0:42:44",
+       "title": "Train test split",
+       "skip_if": 2,
+       "t": 2564
+      },
+      {
+       "at": "0:54:12",
+       "title": "Classification vs regression",
+       "skip_if": 2,
+       "t": 3252
+      },
+      {
+       "at": "0:59:12",
+       "title": "Logistic regression",
+       "skip_if": 2,
+       "t": 3552
+      },
+      {
+       "at": "1:18:13",
+       "title": "Classification report, confusion matrix",
+       "skip_if": 3,
+       "t": 4693
+      },
+      {
+       "at": "1:28:51",
+       "title": "Multiclass logistic regression",
+       "skip_if": 3,
+       "t": 5331
+      },
+      {
+       "at": "1:41:29",
+       "title": "Data cleaning and preparation",
+       "skip_if": 3,
+       "t": 6089
+      },
+      {
+       "at": "2:10:23",
+       "title": "SVM",
+       "skip_if": 2,
+       "t": 7823
+      },
+      {
+       "at": "2:41:02",
+       "title": "Overfitting and underfitting",
+       "skip_if": 3,
+       "t": 9662
+      },
+      {
+       "at": "2:54:29",
+       "title": "Bias and variance",
+       "skip_if": 3,
+       "t": 10469
+      },
+      {
+       "at": "3:00:21",
+       "title": "Decision tree",
+       "skip_if": 2,
+       "t": 10821
+      },
+      {
+       "at": "3:18:11",
+       "title": "Random forest",
+       "skip_if": 3,
+       "t": 11891
+      },
+      {
+       "at": "3:30:26",
+       "title": "Cross validation",
+       "skip_if": 3,
+       "t": 12626
+      },
+      {
+       "at": "3:51:07",
+       "title": "Grid search CV",
+       "skip_if": 2,
+       "t": 13867
+      },
+      {
+       "at": "4:01:59",
+       "title": "Ensembles: bagging and boosting",
+       "skip_if": 3,
+       "t": 14519
+      },
+      {
+       "at": "4:08:59",
+       "title": "Unsupervised learning",
+       "skip_if": 2,
+       "t": 14939
+      },
+      {
+       "at": "4:14:39",
+       "title": "K means",
+       "skip_if": 2,
+       "t": 15279
+      },
+      {
+       "at": "4:27:50",
+       "title": "Capstone project",
+       "t": 16070
+      }
+     ],
+     "len_s": 19497
+    },
+    {
+     "title": "Is statistical ML dead? (Dhaval)",
+     "url": "https://www.linkedin.com/posts/dhavalsays_is-statistical-ml-dead-in-gen-ai-age-we-activity-7355439576363991040-JGxo",
+     "type": "article"
+    }
+   ],
+   "prompt": "I have a Kaggle dataset. Walk me through training 3 models on it. Explain each choice, make me predict the result before we run it, and quiz me at the end.",
+   "task": "Train 3 models on one dataset, compare them, and post what surprised you."
+  },
+  {
+   "id": "cloud",
+   "phase": 4,
+   "hours": 6,
+   "skill": "cloud",
+   "name": "Deploy: Docker, AWS and AgentCore",
+   "why": "Containers, a cloud account and agent deployment, so Mission 4 is about shipping, not setup pain. Cohort session 11.",
+   "topics": [
+    "Docker and docker compose",
+    "AWS account and CLI",
+    "Deploy an agent on AgentCore",
+    "Observability and memory"
+   ],
+   "skim": [
+    "AWS account setup"
+   ],
+   "focus": [
+    "Deploy and invoke an agent",
+    "Observability"
+   ],
+   "links": [
+    {
+     "title": "Amazon Bedrock AgentCore tutorial",
+     "url": "https://www.youtube.com/watch?v=cTBGIKAckKE",
+     "type": "video",
+     "length": "0:57:30",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:00:50",
+       "title": "AgentCore and project overview",
+       "skip_if": 2,
+       "t": 50
+      },
+      {
+       "at": "0:04:40",
+       "title": "Hugging Face, Groq setup",
+       "skip_if": 2,
+       "t": 280
+      },
+      {
+       "at": "0:07:12",
+       "title": "Build a local agent",
+       "skip_if": 2,
+       "skill": "llm",
+       "t": 432
+      },
+      {
+       "at": "0:14:40",
+       "title": "AWS account setup",
+       "skip_if": 2,
+       "t": 880
+      },
+      {
+       "at": "0:17:02",
+       "title": "AWS CLI",
+       "skip_if": 2,
+       "t": 1022
+      },
+      {
+       "at": "0:18:19",
+       "title": "Set up an AWS user",
+       "skip_if": 2,
+       "t": 1099
+      },
+      {
+       "at": "0:25:31",
+       "title": "Runtime: deploy the agent",
+       "t": 1531
+      },
+      {
+       "at": "0:33:03",
+       "title": "Runtime: invoke the agent",
+       "t": 1983
+      },
+      {
+       "at": "0:37:46",
+       "title": "Memory",
+       "skip_if": 3,
+       "t": 2266
+      },
+      {
+       "at": "0:43:18",
+       "title": "Memory: invoke",
+       "skip_if": 3,
+       "t": 2598
+      },
+      {
+       "at": "0:50:01",
+       "title": "Observability",
+       "t": 3001
+      },
+      {
+       "at": "0:52:31",
+       "title": "Identity, built-in tools, evaluations",
+       "skip_if": 3,
+       "t": 3151
+      },
+      {
+       "at": "0:54:39",
+       "title": "Gateways",
+       "skip_if": 3,
+       "t": 3279
+      },
+      {
+       "at": "0:55:49",
+       "title": "Policies",
+       "skip_if": 3,
+       "t": 3349
+      }
+     ],
+     "len_s": 3450
+    },
+    {
+     "title": "Docker tutorial",
+     "url": "https://bit.ly/3uCNpeE",
+     "type": "video"
+    },
+    {
+     "title": "GitHub Actions docs",
+     "url": "https://docs.github.com/actions",
+     "type": "docs"
+    }
+   ],
+   "prompt": "Help me containerise a small FastAPI app. Give me one step at a time, explain why each Dockerfile line exists, and check my file before I build it.",
+   "task": "Containerise your FastAPI service, run it with docker compose, then deploy your Mission 2 agent on AgentCore."
+  },
+  {
+   "id": "security",
+   "phase": 4,
+   "hours": 4,
+   "skill": null,
+   "name": "AI security, cost and system design",
+   "why": "Ship safely and cheaply: prompt injection, PII, semantic caching, model routing, fallbacks. Cohort sessions 17 and 18.",
+   "topics": [
+    "OWASP Top 10 for LLM apps",
+    "Prompt injection and PII",
+    "Semantic cache and model routing",
+    "Fallbacks and monitoring"
+   ],
+   "skim": [
+    "Why AI apps get attacked"
+   ],
+   "focus": [
+    "Prompt injection",
+    "Semantic cache",
+    "Model routing"
+   ],
+   "links": [
+    {
+     "title": "AI system design tutorial",
+     "url": "https://www.youtube.com/watch?v=S6jy0T85DFs",
+     "type": "video",
+     "length": "0:43:12",
+     "until": "0:42:51",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "t": 0
+      },
+      {
+       "at": "0:05:58",
+       "title": "API gateway and auth",
+       "t": 358
+      },
+      {
+       "at": "0:10:53",
+       "title": "Guardrails",
+       "t": 653
+      },
+      {
+       "at": "0:13:59",
+       "title": "Semantic cache",
+       "t": 839
+      },
+      {
+       "at": "0:17:15",
+       "title": "Data freshness, CDC",
+       "t": 1035
+      },
+      {
+       "at": "0:21:01",
+       "title": "Human in the loop",
+       "t": 1261
+      },
+      {
+       "at": "0:23:15",
+       "title": "Model router, orchestrator",
+       "t": 1395
+      },
+      {
+       "at": "0:30:03",
+       "title": "Fallback provider",
+       "t": 1803
+      },
+      {
+       "at": "0:35:14",
+       "title": "Observability and monitoring",
+       "t": 2114
+      }
+     ],
+     "len_s": 2592,
+     "until_s": 2571
+    },
+    {
+     "title": "OWASP Top 10 for LLM applications",
+     "url": "https://genai.owasp.org/llm-top-10/",
+     "type": "docs"
+    },
+    {
+     "title": "Prompt injection explained (Simon Willison)",
+     "url": "https://simonwillison.net/series/prompt-injection/",
+     "type": "article"
+    }
+   ],
+   "prompt": "Act as my AI security tutor. Explain the OWASP Top 10 for LLM apps with one example each from a RAG chatbot. Then quiz me with 5 questions and grade my answers.",
+   "task": "Try 5 prompt injection attacks on your Mission 1 bot. Fix every one that works and note what you changed."
+  },
+  {
+   "id": "finetune",
+   "phase": 4,
+   "hours": 4,
+   "skill": "llm",
+   "name": "Fine-tuning and local AI",
+   "why": "When to fine-tune instead of RAG, LoRA and QLoRA, and running small models locally. Cohort sessions 14 and 20.",
+   "topics": [
+    "Fine-tune vs RAG",
+    "LoRA and QLoRA",
+    "Small language models with Ollama",
+    "Serving with vLLM"
+   ],
+   "skim": [
+    "Quantization math"
+   ],
+   "focus": [
+    "Fine-tune vs RAG",
+    "Run a small model locally"
+   ],
+   "links": [
+    {
+     "title": "LLM fine-tuning crash course",
+     "url": "https://www.youtube.com/watch?v=IIvORO248Zs",
+     "type": "video",
+     "length": "0:53:42",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:00:17",
+       "title": "What is fine-tuning",
+       "skip_if": 2,
+       "t": 17
+      },
+      {
+       "at": "0:06:48",
+       "title": "LoRA",
+       "skip_if": 3,
+       "t": 408
+      },
+      {
+       "at": "0:13:10",
+       "title": "Quantization basics",
+       "skip_if": 3,
+       "t": 790
+      },
+      {
+       "at": "0:29:29",
+       "title": "QLoRA",
+       "skip_if": 3,
+       "t": 1769
+      },
+      {
+       "at": "0:34:37",
+       "title": "Fine-tune Llama with Unsloth",
+       "t": 2077
+      }
+     ],
+     "len_s": 3222
+    },
+    {
+     "title": "Ollama: run models locally",
+     "url": "https://ollama.com/",
+     "type": "tool"
+    },
+    {
+     "title": "vLLM docs",
+     "url": "https://docs.vllm.ai/",
+     "type": "docs"
+    }
+   ],
+   "prompt": "I have a RAG chatbot. Give me 5 scenarios and for each one ask me: fine-tune, RAG or both? Grade my reasoning.",
+   "task": "Run a small model locally with Ollama and route simple questions to it, hard ones to a big model."
+  },
+  {
+   "id": "resume",
+   "phase": 5,
+   "hours": 3,
+   "skill": null,
+   "name": "Resume, LinkedIn and GitHub portfolio",
+   "why": "Your missions are your experience. Put them on top of a one-page resume, your LinkedIn Featured section and a GitHub portfolio. Cohort session 21.",
+   "topics": [
+    "One-page resume",
+    "Mission bullets with numbers",
+    "LinkedIn Featured",
+    "GitHub portfolio page"
+   ],
+   "skim": [
+    "Fancy templates"
+   ],
+   "focus": [
+    "One page, your 4 missions on top",
+    "Numbers in every bullet"
+   ],
+   "links": [
+    {
+     "title": "Free resume templates (Overleaf)",
+     "url": "https://www.overleaf.com/latex/templates/tagged/cv",
+     "type": "tool"
+    },
+    {
+     "title": "GitHub Pages for your portfolio",
+     "url": "https://pages.github.com/",
+     "type": "tool"
+    }
+   ],
+   "prompt": "Here is my resume and my 4 mission READMEs. Rewrite my resume as one page for an AI engineer role. Put the missions on top with one number in each bullet. No buzzwords.",
+   "task": "Ship a one-page resume and a GitHub portfolio page, and add all 4 missions to your LinkedIn Featured section."
+  },
+  {
+   "id": "outreach",
+   "phase": 5,
+   "hours": 4,
+   "skill": null,
+   "name": "Cold messages, cold calls and referrals",
+   "why": "Do not wait for replies to job ads. Reach the people who hire, with proof. Short messages, one mission link, a polite follow-up.",
+   "topics": [
+    "Pick 30 companies from this week's job list",
+    "Cold message the hiring manager",
+    "A 60-second cold call",
+    "Ask for referrals",
+    "Follow up once after 5 days"
+   ],
+   "skim": [
+    "Mass applying"
+   ],
+   "focus": [
+    "One mission link in every message",
+    "Follow up once, politely"
+   ],
+   "links": [
+    {
+     "title": "This week's AI engineer jobs (from the job pulse)",
+     "url": "https://github.com/codebasics-all/ai-engineer-mission-map/blob/main/data/ai-engineer-jobs.csv",
+     "type": "tool"
+    },
+    {
+     "title": "AI engineer jobs on LinkedIn",
+     "url": "https://www.linkedin.com/jobs/search/?keywords=AI%20Engineer",
+     "type": "tool"
+    },
+    {
+     "title": "AI engineer jobs on Naukri",
+     "url": "https://www.naukri.com/ai-engineer-jobs",
+     "type": "tool"
+    },
+    {
+     "title": "Codebasics Discord (ask for referrals)",
+     "url": "https://discord.gg/r42Kbuk",
+     "type": "tool"
+    }
+   ],
+   "prompt": "Here is a job post and my best mission. Write a cold LinkedIn message to the hiring manager in under 80 words, then a 60-second cold call script. Plain words, no flattery.",
+   "task": "This week: 10 cold messages, 3 cold calls, 3 referral requests and 10 matched applications. Track every one."
+  },
+  {
+   "id": "interview",
+   "phase": 5,
+   "hours": 8,
+   "skill": "dsa",
+   "name": "Interview prep: AI system design, DSA and mock interviews",
+   "why": "Interviews test system design, coding basics and how well you explain your missions. Cohort sessions 18 and 21.",
+   "topics": [
+    "AI system design questions",
+    "DSA basics in Python",
+    "Explain your missions out loud",
+    "Mock interviews"
+   ],
+   "skim": [
+    "Big O theory"
+   ],
+   "focus": [
+    "AI system design",
+    "Explaining your approach out loud"
+   ],
+   "links": [
+    {
+     "title": "AI system design: interview questions",
+     "url": "https://www.youtube.com/watch?v=S6jy0T85DFs",
+     "type": "video",
+     "length": "0:43:12",
+     "chapters": [
+      {
+       "at": "0:42:51",
+       "title": "AI system design interview questions",
+       "t": 2571
+      }
+     ],
+     "len_s": 2592
+    },
+    {
+     "title": "Codebasics DSA playlist",
+     "url": "https://bit.ly/3uiW2Lf",
+     "type": "video",
+     "note": "You can skip videos 15 to 19"
+    },
+    {
+     "title": "LeetCode Top Interview 150",
+     "url": "https://leetcode.com/studyplan/top-interview-150/",
+     "type": "tool"
+    },
+    {
+     "title": "Interview practice skill (free, for Claude)",
+     "url": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/skills/interview-practice",
+     "type": "tool"
+    }
+   ],
+   "prompt": "Act as the hiring manager for this job description. Interview me for 20 minutes about my missions and one AI system design question, one question at a time. Then grade me and tell me the 3 things to fix.",
+   "task": "Solve 15 interview problems out loud and do 2 recorded mock interviews."
+  }
+ ],
+ "missions": [
+  {
+   "code": "M1",
+   "title": "Build a RAG",
+   "hook": "Chat with company documents, safely",
+   "theme": "#3B82F6",
+   "thumb": "rag",
+   "hours": 30,
+   "skills": [
+    "llm",
+    "python"
+   ],
+   "repo": "aie-mission-1-build-a-rag",
+   "challenge": {
+    "title": "Codebasics RAG + RBAC challenge",
+    "url": "https://bit.ly/47SttUq",
+    "type": "tool"
+   },
+   "scenario": "{co} has thousands of pages of {docs}. Staff ask the same questions all day, and finance data must never reach the marketing team. Build a RAG chatbot that answers with citations and respects who is allowed to see what.",
+   "youBuild": "A citation-grounded RAG chatbot with role-based access control",
+   "stack": [
+    "Python",
+    "LangChain",
+    "Qdrant or Chroma",
+    "Docling",
+    "Streamlit",
+    "OpenAI or Groq"
+   ],
+   "learn": [
+    {
+     "title": "Agentic AI crash course: RAG part",
+     "url": "https://www.youtube.com/watch?v=D74el9mvNak&t=2510s",
+     "type": "video"
+    },
+    {
+     "title": "Gen AI course: RAG and projects",
+     "url": "https://www.youtube.com/watch?v=d4yCWBGFCEs&t=1284s",
+     "type": "video"
+    },
+    {
+     "title": "Qdrant quickstart",
+     "url": "https://qdrant.tech/documentation/quickstart/",
+     "type": "docs"
+    },
+    {
+     "title": "Codebasics RAG + RBAC challenge",
+     "url": "https://bit.ly/47SttUq",
+     "type": "tool"
+    }
+   ],
+   "datasets": [
+    {
+     "file": "docs/{slug}/",
+     "what": "40+ PDFs and Word files of {docs}"
+    },
+    {
+     "file": "roles.yaml",
+     "what": "5 roles and what each one may see"
+    },
+    {
+     "file": "eval_questions.csv",
+     "what": "50 questions with expected answers and sources"
+    }
+   ],
+   "build": [
+    "Ingestion: parse, chunk, embed and store in a vector DB",
+    "Retrieval with citations and an honest \"I don't know\"",
+    "Hybrid search (keywords + vectors) and a re-ranker",
+    "Role-based access filter on retrieval",
+    "Simple chat UI in Streamlit",
+    "Score yourself on the 50 eval questions"
+   ],
+   "stretch": "Add SQL RAG or graph RAG for one type of question. Show the before and after scores.",
+   "interview": [
+    "How did you choose chunk size and overlap?",
+    "Where can access control leak data in a RAG system?",
+    "A wrong answer: was it retrieval or generation? How do you tell?"
+   ],
+   "bullet": "Built a citation-grounded RAG chatbot over {co} {docs} with role-based access control, evaluated on 50 questions.",
+   "insight": "At AtliQ, 30 to 40% of AI projects need some form of RAG. This is the most hireable project you can build."
+  },
+  {
+   "code": "M2",
+   "title": "Agent Ops",
+   "hook": "From answers to actions",
+   "theme": "#6F53C1",
+   "thumb": "agent",
+   "hours": 30,
+   "skills": [
+    "llm",
+    "web"
+   ],
+   "repo": "aie-mission-2-agent-ops",
+   "scenario": "{co} support is drowning in {ticket}. Build an agent that reads each one, looks up the record through a tool, checks policy using your Mission 1 RAG, and either resolves it or hands it to a human.",
+   "youBuild": "A LangGraph agent with tools, your own MCP server and human-in-the-loop",
+   "stack": [
+    "LangGraph",
+    "MCP",
+    "FastAPI",
+    "CrewAI (optional)"
+   ],
+   "learn": [
+    {
+     "title": "LangGraph tutorial",
+     "url": "https://www.youtube.com/watch?v=CnXdddeZ4tQ",
+     "type": "video"
+    },
+    {
+     "title": "Build your first MCP server",
+     "url": "https://www.youtube.com/watch?v=jLM6n4mdRuA",
+     "type": "video"
+    },
+    {
+     "title": "Agentic AI crash course: agents part",
+     "url": "https://www.youtube.com/watch?v=D74el9mvNak&t=3774s",
+     "type": "video"
+    },
+    {
+     "title": "LangChain Academy: LangGraph",
+     "url": "https://academy.langchain.com/",
+     "type": "course"
+    }
+   ],
+   "datasets": [
+    {
+     "file": "tickets_500.jsonl",
+     "what": "500 {ticket} labelled with the right action"
+    },
+    {
+     "file": "mock_api/",
+     "what": "A FastAPI mock of the {txn} system to call as a tool"
+    }
+   ],
+   "build": [
+    "Agent graph: state, nodes, conditional edges, memory",
+    "Expose {co} data as tools through your own MCP server",
+    "Human-in-the-loop when confidence is low or the action is irreversible",
+    "Measure: % auto-resolved and % correctly escalated",
+    "Trace every run in LangSmith"
+   ],
+   "stretch": "Split it into a multi-agent system and compare results with the single agent.",
+   "interview": [
+    "Why an agent here and not a fixed workflow?",
+    "How do you stop an irreversible wrong action?",
+    "What does MCP give you over plain function calls?"
+   ],
+   "bullet": "Built a LangGraph agent with a custom MCP server to triage 500 {ticket} for {co}, with human-in-the-loop for risky actions.",
+   "insight": "Everyone is talking about agents. Very few freshers can show one with guardrails."
+  },
+  {
+   "code": "M3",
+   "title": "Hybrid Classifier",
+   "hook": "Regex + ML + LLM, used wisely",
+   "theme": "#20C997",
+   "thumb": "hybrid",
+   "hours": 30,
+   "skills": [
+    "ml",
+    "python",
+    "stats"
+   ],
+   "repo": "aie-mission-3-hybrid-classifier",
+   "challenge": {
+    "title": "Codebasics log classification project",
+    "url": "https://bit.ly/4hu5EoL",
+    "type": "tool"
+   },
+   "scenario": "{co} produces millions of {logs} a day. Calling an LLM for each line costs a fortune. Build a hybrid classifier: regex for the obvious, a trained ML or BERT model for the common, and an LLM only for the rare and messy.",
+   "youBuild": "A 3-layer classifier that cuts LLM calls by 80%+ without losing accuracy",
+   "stack": [
+    "scikit-learn",
+    "BERT / sentence-transformers",
+    "DBSCAN",
+    "FastAPI",
+    "MLflow"
+   ],
+   "learn": [
+    {
+     "title": "Log classification project (Codebasics)",
+     "url": "https://bit.ly/4hu5EoL",
+     "type": "video"
+    },
+    {
+     "title": "NLP playlist",
+     "url": "https://bit.ly/3XnjfEZ",
+     "type": "video"
+    },
+    {
+     "title": "MLflow tutorial",
+     "url": "https://www.youtube.com/watch?v=6ngxBkx05Fs",
+     "type": "video"
+    }
+   ],
+   "datasets": [
+    {
+     "file": "logs_100k.csv",
+     "what": "100k labelled {logs}"
+    },
+    {
+     "file": "rare_cases.csv",
+     "what": "2k rare, messy cases the models struggle with"
+    }
+   ],
+   "build": [
+    "Feature engineering, train/test split, cross-validation",
+    "Regex layer, ML or BERT layer, LLM fallback layer",
+    "Compare accuracy, cost per 1,000 lines and latency per layer",
+    "Serve it with FastAPI",
+    "Track experiments in MLflow"
+   ],
+   "stretch": "Use DBSCAN to discover new log types the labels missed.",
+   "interview": [
+    "Is statistical ML dead in the Gen AI era? Defend it with this project.",
+    "Precision or recall: which mattered more here?",
+    "How did you decide what goes to the LLM?"
+   ],
+   "bullet": "Designed a hybrid regex + ML + LLM classifier for {co} {logs}, cutting LLM calls by over 80% at the same accuracy; served via FastAPI and tracked in MLflow.",
+   "insight": "This is the project that shows judgement, the \"expert handyman\" picking the right tool."
+  },
+  {
+   "code": "M4",
+   "title": "Ship It",
+   "hook": "Live, monitored, on the cloud",
+   "theme": "#FD7E15",
+   "thumb": "ship",
+   "hours": 24,
+   "skills": [
+    "cloud",
+    "git",
+    "web"
+   ],
+   "repo": "aie-mission-4-ship-it",
+   "scenario": "Demos do not get offers. Production does. Take your Mission 1 to 3 systems live on Azure or AWS with Docker, CI/CD, monitoring and a public link that {co} leadership can click. Then contribute to an open-source AI repo.",
+   "youBuild": "A live, monitored AI service plus your first open-source pull request",
+   "stack": [
+    "Docker",
+    "GitHub Actions",
+    "Azure (App Service / OpenAI) or AWS (App Runner / Bedrock)",
+    "MLflow"
+   ],
+   "learn": [
+    {
+     "title": "Docker tutorial",
+     "url": "https://bit.ly/3uCNpeE",
+     "type": "video"
+    },
+    {
+     "title": "What is MLOps",
+     "url": "https://bit.ly/3R4uGA0",
+     "type": "video"
+    },
+    {
+     "title": "GitHub Actions docs",
+     "url": "https://docs.github.com/actions",
+     "type": "docs"
+    },
+    {
+     "title": "Good first issues on GitHub",
+     "url": "https://github.com/topics/good-first-issue",
+     "type": "tool"
+    }
+   ],
+   "datasets": [
+    {
+     "file": "load_test_scenarios.py",
+     "what": "Traffic scenarios to load test your API"
+    },
+    {
+     "file": "budget.md",
+     "what": "A monthly cloud budget you must stay under"
+    }
+   ],
+   "build": [
+    "Containerise with Docker and push to a registry",
+    "CI/CD with GitHub Actions: lint, test, build, deploy",
+    "Deploy on Azure or AWS with a public URL",
+    "Security pass: prompt injection tests, no secrets in code, PII masked in logs",
+    "Logging, latency and cost dashboard",
+    "Raise a pull request on a \"good first issue\" in an AI repo",
+    "Portfolio site on GitHub Pages linking all 4 missions"
+   ],
+   "stretch": "Fine-tune a small open-source model for one task and compare its cost with the API model.",
+   "interview": [
+    "Walk me through git push to live.",
+    "How do you monitor an LLM app in production?",
+    "Your cloud bill doubled overnight. Where do you look first?"
+   ],
+   "bullet": "Deployed {co} AI services on Azure/AWS with Docker, GitHub Actions CI/CD and cost and latency monitoring; contributed to an open-source AI repo.",
+   "insight": "Azure topped our AI job analysis for cloud. A live link on your resume is an unfair advantage."
+  }
+ ],
+ "version": "2026.12.14.1200",
+ "updated": "14 Dec 2026"
+};
+const BUILTIN_PULSE={
+  "updated": "14 Dec 2026",
+  "date": "2026-12-14",
+  "jobs": 783,
+  "scraped": 1000,
+  "bySource": {
+    "LinkedIn India": 100,
+    "LinkedIn US": 100,
+    "Naukri India": 200,
+    "Indeed India": 200,
+    "Indeed US": 200,
+    "Glassdoor US": 200
+  },
+  "regions": {
+    "India": 332,
+    "US": 451
+  },
+  "source": "LinkedIn, Naukri and Indeed (India); LinkedIn, Indeed and Glassdoor (US). AI engineer job posts from the last 30 days.",
+  "skills": [
+    [
+      "Python",
+      74
+    ],
+    [
+      "LLMs and prompting",
+      70
+    ],
+    [
+      "AI agents and tool calling",
+      65
+    ],
+    [
+      "Communication and stakeholders",
+      65
+    ],
+    [
+      "Machine learning (classical)",
+      58
+    ],
+    [
+      "Evaluation and guardrails",
+      54
+    ],
+    [
+      "APIs and FastAPI",
+      51
+    ],
+    [
+      "RAG and vector databases",
+      48
+    ],
+    [
+      "Cloud (AWS, Azure, GCP)",
+      48
+    ],
+    [
+      "Security, privacy, compliance",
+      47
+    ],
+    [
+      "Generative AI",
+      43
+    ],
+    [
+      "MLOps and CI/CD",
+      38
+    ],
+    [
+      "Deep learning (PyTorch, TensorFlow)",
+      34
+    ],
+    [
+      "Docker and Kubernetes",
+      30
+    ],
+    [
+      "Data engineering (Spark, Airflow)",
+      29
+    ],
+    [
+      "SQL",
+      22
+    ],
+    [
+      "LangChain or LlamaIndex",
+      21
+    ],
+    [
+      "Fine-tuning",
+      21
+    ],
+    [
+      "NLP",
+      18
+    ],
+    [
+      "Computer vision",
+      11
+    ]
+  ],
+  "india": [
+    [
+      "Python",
+      72
+    ],
+    [
+      "LLMs and prompting",
+      69
+    ],
+    [
+      "AI agents and tool calling",
+      61
+    ],
+    [
+      "Generative AI",
+      54
+    ],
+    [
+      "RAG and vector databases",
+      54
+    ],
+    [
+      "APIs and FastAPI",
+      54
+    ],
+    [
+      "Communication and stakeholders",
+      54
+    ],
+    [
+      "Cloud (AWS, Azure, GCP)",
+      52
+    ],
+    [
+      "Machine learning (classical)",
+      50
+    ],
+    [
+      "Evaluation and guardrails",
+      46
+    ],
+    [
+      "MLOps and CI/CD",
+      38
+    ],
+    [
+      "Security, privacy, compliance",
+      36
+    ],
+    [
+      "Deep learning (PyTorch, TensorFlow)",
+      32
+    ],
+    [
+      "Docker and Kubernetes",
+      30
+    ],
+    [
+      "LangChain or LlamaIndex",
+      29
+    ],
+    [
+      "NLP",
+      22
+    ],
+    [
+      "Fine-tuning",
+      21
+    ],
+    [
+      "SQL",
+      19
+    ],
+    [
+      "Data engineering (Spark, Airflow)",
+      18
+    ],
+    [
+      "Computer vision",
+      11
+    ]
+  ],
+  "us": [
+    [
+      "Python",
+      75
+    ],
+    [
+      "Communication and stakeholders",
+      73
+    ],
+    [
+      "LLMs and prompting",
+      71
+    ],
+    [
+      "AI agents and tool calling",
+      69
+    ],
+    [
+      "Machine learning (classical)",
+      64
+    ],
+    [
+      "Evaluation and guardrails",
+      59
+    ],
+    [
+      "Security, privacy, compliance",
+      56
+    ],
+    [
+      "APIs and FastAPI",
+      49
+    ],
+    [
+      "Cloud (AWS, Azure, GCP)",
+      45
+    ],
+    [
+      "RAG and vector databases",
+      43
+    ],
+    [
+      "MLOps and CI/CD",
+      38
+    ],
+    [
+      "Data engineering (Spark, Airflow)",
+      37
+    ],
+    [
+      "Deep learning (PyTorch, TensorFlow)",
+      36
+    ],
+    [
+      "Generative AI",
+      35
+    ],
+    [
+      "Docker and Kubernetes",
+      30
+    ],
+    [
+      "SQL",
+      24
+    ],
+    [
+      "Fine-tuning",
+      20
+    ],
+    [
+      "NLP",
+      16
+    ],
+    [
+      "LangChain or LlamaIndex",
+      15
+    ],
+    [
+      "Computer vision",
+      12
+    ]
+  ]
+};
 </script>
 <script>
 /*! ExcelJS 19-10-2023 */
@@ -738,7 +2946,16 @@ const ic=(n,cls)=>{const p=ICONS[n];if(!p)return'';if(n==='github')return `<svg 
 const paintIcons=root=>(root||document).querySelectorAll('[data-i]').forEach(el=>{if(!el.firstChild)el.innerHTML=ic(el.dataset.i)});
 const KIND={video:['circle-play','Video'],course:['graduation-cap','Course'],docs:['file-text','Read'],article:['file-text','Read'],tool:['wrench','Practice']};
 const isExt=u=>{try{const h=new URL(u).hostname.replace(/^www\./,'');return !/(^|\.)(youtube\.com|youtu\.be|codebasics\.io|bit\.ly)$/.test(h)&&!/github\.com\/codebasics/.test(u)}catch(e){return false}};
-const plist=links=>`<ol class="pl">${(links||[]).map(l=>{const k=KIND[l[2]]||KIND.docs;return `<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${ic(k[0])}<span class="tt">${esc(l[0])}</span><span class="kd">${isExt(l[1])?'External · ':''}${k[1]}</span>${ic('arrow-up-right')}</a></li>`}).join('')}</ol>`;
+const hms=t=>{t=Math.max(0,Math.round(t));const h=Math.floor(t/3600),m=Math.floor(t%3600/60),x=t%60;return h?`${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`:`${m}:${String(x).padStart(2,'0')}`};
+const dur=t=>{const h=Math.floor(t/3600),m=Math.round(t%3600/60);return h?`${h}h ${String(m).padStart(2,'0')}m`:`${m} min`};
+const tsUrl=(u,t)=>u+(u.includes('?')?'&':'?')+'t='+t+'s';
+function chapters(l,f){const x=l[3]||{},C=x.chapters||[];if(!C.length)return '';
+  const end=x.until_s||x.len_s||0,lvlOf=c=>S.skills[c.skill||(f&&f.skill)]||0;let w=0,all=0;
+  const rows=C.map((c,i)=>{const nx=i+1<C.length?C[i+1].t:end,d=Math.max(0,(nx||c.t)-c.t),sk=!!(c.skip_if&&lvlOf(c)>=c.skip_if);all+=d;if(!sk)w+=d;
+    return `<li class="${sk?'s':'w'}"><a href="${esc(tsUrl(l[1],c.t))}" target="_blank" rel="noopener">${hms(c.t)}</a><span class="tt2">${esc(c.title)}</span><span class="wt">${sk?'Skip':'Watch'}</span></li>`}).join('');
+  const sum=!S.generated?`Customize your map to see which parts you can skip.${all?' Total '+dur(all)+'.':''}`:(w<all?`Watch ${dur(w)} of ${dur(all)}. Skip the rest, you know it.`:`Watch all ${dur(all)}.`);
+  return `<details class="chs"${S.generated?' open':''}><summary>${ic('list-checks')}Chapters: what to watch, what to skip ${ic('chevron-down')}</summary><p class="sum2">${sum}</p><ol>${rows}</ol></details>`}
+const plist=(links,f)=>`<ol class="pl">${(links||[]).map(l=>{const k=KIND[l[2]]||KIND.docs,x=l[3]||{};return `<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${ic(k[0])}<span class="tt">${esc(l[0])}</span><span class="kd">${isExt(l[1])?'External · ':''}${k[1]}${x.length?' · '+esc(x.length):''}</span>${ic('arrow-up-right')}</a>${x.note?`<div class="lnote">${esc(x.note)}</div>`:''}${chapters(l,f)}</li>`}).join('')}</ol>`;
 const LEVELS=['None','Basic','Intermediate','Expert'];
 const STEPS={learn:['Learn','book-open','Free courses and videos. Only what the job needs. AI is your tutor.'],do:['Do','hammer','4 real projects with starter code and data, in your industry.'],show:['Show','megaphone','Push to GitHub, post on LinkedIn, record a short walkthrough.'],approach:['Approach','send','Resume, referrals, interview practice. Apply with proof.']};
 const STAGES=[['student','Student','graduation-cap'],['fresher','Fresher','sparkle'],['tech','Developer','code-xml'],['data','Data professional','chart-column'],['nontech','Non-tech role','briefcase'],['break','Career break','coffee']];
@@ -787,21 +3004,34 @@ function weekPlan(){
 }
 
 /* ---------------- RENDER ---------------- */
+let STEPTXT={},COHORT=null,SKILLMAP={},OPENSTEP=null;
 function renderSteps(){
   const wp=weekPlan(),hs={learn:0,do:0,show:0,approach:0};wp.items.forEach(it=>hs[it.step]+=it.h);
-  $('#steps').innerHTML=Object.entries(STEPS).map(([k,s],i)=>`<div class="st c-${k}"><div class="n"><span class="ti">${ic(s[1])}</span>${i+1}. ${s[0]}</div><p>${s[2]}</p><b class="h">About ${Math.round(hs[k])} hours</b></div>`).join('');
+  $('#big4').innerHTML=Object.entries(STEPS).map(([k,s],i)=>`<button class="b4 c-${k} ${OPENSTEP===k?'on':''}" data-s="${k}" role="tab" aria-selected="${OPENSTEP===k}"><span class="n">${i+1} · ABOUT ${Math.round(hs[k])} H</span><span class="w">${s[0]}</span><span class="ar">${ic('chevron-down')}</span></button>`).join('');
+  $$('#big4 .b4').forEach(b=>b.onclick=()=>{OPENSTEP=OPENSTEP===b.dataset.s?null:b.dataset.s;renderSteps()});
+  const pn=$('#stepPanel');$('#tapHint').classList.toggle('hide',!!OPENSTEP);
+  if(!OPENSTEP){pn.classList.add('hide');return}
+  const k=OPENSTEP,t=STEPTXT[k]||{},s=STEPS[k];pn.className='card spanel c-'+k;pn.style.borderColor='color-mix(in srgb,var(--c) 35%,#fff)';
+  let extra='';
+  if(k==='learn'&&MARKET){const T=(MARKET.tech||(MARKET.skills||[]).filter(x=>!CORE_NAMES.includes(x[0]))).slice(0,4);extra=`<div class="mini">${T.map(x=>`<div>${ic('trending-up')}<div><b>${esc(x[0])}</b><span>${Math.round(x[1])}% of the latest job posts</span></div></div>`).join('')}</div><p class="tap"><button class="lnk" data-go="pulse">See all skills from the latest ${MARKET.jobs||''} job posts ${ic('arrow-right')}</button></p>`}
+  if(k==='do'){const pl=buildPlan();extra=`<div class="mini">${pl.ms.map(m=>`<a href="${esc(CONFIG.repoBase+m.repo)}" target="_blank" rel="noopener">${ic('github')}<div><b>Mission ${m.n}: ${esc(m.title)}</b><span>${esc(m.hook)}</span></div></a>`).join('')}</div>`}
+  if(k==='approach'){extra=`<p class="tap">Your Approach weeks have message templates, a cold call script and AI prompts for each step.</p>`}
+  pn.innerHTML=`<h3>${ic(s[1])} ${s[0]}: ${esc(t.line||'')}</h3><ul>${(t.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${extra}`;
+  pn.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$('#'+b.dataset.go).scrollIntoView({behavior:'smooth'}));
 }
 function cLine(){
-  const live=CONTENT.source==='github',when=CONTENT.updated||CONTENT.version;
-  $('#cLine').innerHTML=`${ic(live?'circle-check-big':'hard-drive')}<span>${live?`<b>Latest map from GitHub</b> · updated ${esc(when)}`:`<b>Built-in map</b> · ${esc(CONFIG.updatedLabel||when)}. Tap Update to get this month's version.`}</span>`;
+  const live=CONTENT.source==='github',when=CONTENT.updated||CONTENT.version,M=MARKET;
+  $('#cLine').innerHTML=`${M&&M.jobs?`Based on the latest ${Number(M.jobs).toLocaleString('en-IN')} AI engineer job posts, scanned ${esc(M.updated)}. `:''}${live?`Content updated ${esc(when)}.`:`Built-in version from ${esc(when)}. Tap Update to get the newest.`}`;
 }
 function renderCStatus(state){const b=$('#cStatus');if(!b)return;b.classList.toggle('busy',state==='busy');
   b.querySelector('.t').textContent=state==='busy'?'Checking GitHub…':'Update from GitHub';
   b.querySelector('svg').outerHTML=ic(state==='busy'?'refresh-cw':'github');cLine()}
+function renderCohort(){const c=COHORT,el=$('#cohort');if(!c||!c.url){el.classList.add('hide');return}el.classList.remove('hide');
+  el.innerHTML=`<div class="card coh"><div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><ul>${(c.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${c.note?`<p class="nt">${esc(c.note)}</p>`:''}</div><a class="btn big" href="${esc(c.url)}" target="_blank" rel="noopener">${ic('users')}${esc(c.button||'Join the waitlist')}</a></div>`}
 const itemDetail=it=>{
   if(it.f){const f=it.f,sk=(f.skim||[]).join(', '),fo=(f.focus||[]).join(', ');
     const fs=f.lvl===1&&fo?`<div class="fs"><b>You know the basics.</b> ${sk?'Skip: '+esc(sk)+'. ':''}Focus on: ${esc(fo)}.</div>`:f.lvl===2&&fo?`<div class="fs"><b>Quick refresh.</b> Only check: ${esc(fo)}.</div>`:(sk&&fo?`<div class="fs"><b>Know some of this?</b> Skip: ${esc(sk)}. Focus on: ${esc(fo)}.</div>`:'');
-    return `<details class="more"><summary>Free resources ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p>${fs}${plist(f.links)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}${f.prompt?`<div class="aip"><div class="h">${ic('wand-sparkles')}Learn it with AI<button class="btn sm" data-copy="f:${esc(f.id)}">${ic('copy')}Copy prompt</button></div>${esc(f.prompt)}</div>`:''}</div></details>`}
+    return `<details class="more"><summary>Free resources ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(f.why)}</p>${fs}${plist(f.links,f)}${f.task?`<h5>Done when</h5><p>${esc(f.task)}</p>`:''}${f.prompt?`<div class="aip"><div class="h">${ic('wand-sparkles')}Learn it with AI<button class="btn sm" data-copy="f:${esc(f.id)}">${ic('copy')}Copy prompt</button></div>${esc(f.prompt)}</div>`:''}</div></details>`}
   const m=it.m,x=it.k.split(':')[1];
   if(x==='w0')return `<details class="more"><summary>LinkedIn post template ${ic('chevron-down')}</summary><div class="dbox"><div class="pre">${esc(post(m))}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-copy="post:${m.code}">${ic('copy')}Copy post</button></div></div></details>`;
   if(x==='p0')return `<details class="more"><summary>Interview questions ${ic('chevron-down')}</summary><div class="dbox"><ul>${m.interview.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div></details>`;
@@ -809,7 +3039,7 @@ const itemDetail=it=>{
   return '';
 };
 const missionHead=(m,first)=>`<li class="gh"><span class="tag c-do">${ic('hammer')}Mission ${m.n}</span><h4>${esc(m.title)}${first?'':' (continued)'}</h4><span class="sp"></span><a class="lnk" href="${esc(CONFIG.repoBase+m.repo)}" target="_blank" rel="noopener">${ic('github')}Mission kit</a>
-  ${first?`<div style="flex-basis:100%"><details class="more"><summary>The brief, data and stack ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(m.sc)}</p><h5>You build</h5><p>${esc(m.youBuild)}</p><h5>Data in the kit</h5><ul>${m.ds.map(d=>`<li><b>${esc(d[0])}</b>: ${esc(d[1])}</li>`).join('')}</ul><h5>Stack</h5><p>${esc(m.stack.join(', '))}</p><h5>Learn as you build</h5>${plist(m.learn)}${m.stretch?`<h5>Stretch goal</h5><p>${esc(m.stretch)}</p>`:''}</div></details></div>`:''}</li>`;
+  ${first?`<div style="flex-basis:100%"><details class="more"><summary>The brief, data and stack ${ic('chevron-down')}</summary><div class="dbox"><p>${esc(m.sc)}</p><h5>You build</h5><p>${esc(m.youBuild)}</p><h5>Data in the kit</h5><ul>${m.ds.map(d=>`<li><b>${esc(d[0])}</b>: ${esc(d[1])}</li>`).join('')}</ul><h5>Stack</h5><p>${esc(m.stack.join(', '))}</p><h5>Learn as you build</h5>${plist(m.learn,null)}${m.stretch?`<h5>Stretch goal</h5><p>${esc(m.stretch)}</p>`:''}</div></details></div>`:''}</li>`;
 const itemRow=it=>{const on=done(it.k),s=STEPS[it.step],multi=it.last>it.wk,h=it.h<1?'under 1 h':'about '+Math.round(it.h)+' h';
   const title=it.f?esc(it.f.name.replace(/^AI Literacy: /,'')):esc(it.t);
   return `<li class="it ${it.m?'sub':''} ${on?'on':''}"><button class="ck ${on?'on':''}" data-k="${esc(it.k)}" aria-pressed="${on}" aria-label="Mark done: ${title}">${on?ic('check'):''}</button><div><div class="t">${title}</div><div class="m"><span class="tag c-${it.step}">${s[0]}</span><span>${h}${multi?`, runs into week ${it.last}`:''}</span></div>${itemDetail(it)}</div></li>`};
@@ -855,19 +3085,36 @@ function bindCopy(){$$('[data-copy]').forEach(b=>b.onclick=()=>{const [t,id]=b.d
   if(t==='f'){const f=FUND.find(x=>x.id===id);if(f)copy(f.prompt)}else{const m=pl.ms.find(x=>x.code===id);if(m)copy(t==='post'?post(m):m.bl)}})}
 
 /* ---------------- JOB PULSE ---------------- */
+let PULSEALL=false;
+const CORE_NAMES=['Communication','Stakeholder management','Problem solving','Collaboration','Ownership','Product thinking','Documentation and presenting','Mentoring and leadership','Learning agility','Communication and stakeholders'];
+function whereLearned(name){const v=SKILLMAP[name];if(!v)return null;const wp=weekPlan();
+  if(/^M\d$/.test(v)){const it=wp.items.find(x=>x.m&&x.m.code===v);return it?{wk:it.wk,label:'Mission '+v.slice(1)}:null}
+  const it=wp.items.find(x=>x.k==='f:'+v);if(it)return {wk:it.wk,label:'Week '+it.wk};
+  return FUND.some(f=>f.id===v)?{label:'Skipped, you know it'}:{label:v}}
 function renderPulse(){
-  const M=MARKET,sec=$('#pulse');if(!M||!Array.isArray(M.skills)||!M.skills.length){sec.classList.add('hide');return}
+  const M=MARKET,sec=$('#pulse');if(!M||!(M.tech||M.skills||[]).length){sec.classList.add('hide');return}
   sec.classList.remove('hide');
-  const hasR=Array.isArray(M.india)&&Array.isArray(M.us);$('#pulseTabs').classList.toggle('hide',!hasR);if(!hasR)REGION='all';
-  const list=(REGION==='india'?M.india:REGION==='us'?M.us:M.skills).slice(0,12),n=REGION==='all'?M.jobs:(M.regions||{})[REGION==='india'?'India':'US'];
-  $('#pulseH').textContent=`What ${n?Number(n).toLocaleString('en-IN')+' ':''}AI engineer jobs ask for`;
-  $('#pulseLede').innerHTML=`Latest job posts${M.updated?`, updated <b>${esc(M.updated)}</b>`:''}. We refresh this every week, so the map follows the market.`;
-  const covered=s=>/python|llm|rag|agent|langchain|api|sql|cloud|docker|mlops|evaluation|security|machine learning|deep|data eng|communication|generative|prompt/i.test(s);
-  $('#pulseBox').innerHTML=list.map(s=>`<div class="bar"><b>${esc(s[0])}${covered(s[0])?`<span class="in">${ic('check')}in this map</span>`:''}</b><span>${Math.round(+s[1])}%</span><i><em style="width:${Math.max(2,+s[1])}%"></em></i></div>`).join('');
-  $('#pulseSrc').innerHTML=`Share of job posts that mention each skill.${M.source?' Sources: '+esc(M.source):''}${CONFIG.jobsUrl?` · <a href="${esc(CONFIG.jobsUrl)}" target="_blank" rel="noopener">See the job list</a>`:''}`;
+  const R=M.byRegion||{},regs=['all',...Object.keys(R)];if(!regs.includes(REGION))REGION='all';
+  $('#pulseTabs').innerHTML=regs.length>1?regs.map(r=>`<button data-r="${r}" class="${REGION===r?'on':''}">${r==='all'?'All':esc(r)}</button>`).join(''):'';
+  $$('#pulseTabs button').forEach(b=>b.onclick=()=>{REGION=b.dataset.r;renderPulse()});
+  const src=REGION==='all'?M:R[REGION],n=REGION==='all'?M.jobs:src.jobs;
+  let tech=src.tech||(src.skills||[]).filter(x=>!CORE_NAMES.includes(x[0])),core=src.core||(src.skills||[]).filter(x=>CORE_NAMES.includes(x[0]));
+  $('#pulseH').textContent=`What the latest ${n?Number(n).toLocaleString('en-IN')+' ':''}AI engineer jobs ask for`;
+  const cs=M.countries?Object.keys(M.countries).length:0;
+  $('#pulseLede').innerHTML=`This map updates every week from the latest AI engineer job posts${cs>2?` across ${cs} countries`:''}. Last scan: <b>${esc(M.updated||'')}</b>. Tap a week to jump to where you learn it.`;
+  const row=s=>{const w=whereLearned(s[0]);return `<div class="bar"><b>${esc(s[0])}${s[2]==='rising'?`<span class="up">${ic('trending-up')}rising</span>`:''}${w?(w.wk?`<button class="wkb" data-w="${w.wk}">${esc(w.label)}</button>`:`<span class="wkb no">${esc(w.label)}</span>`):''}</b><span>${Math.round(+s[1])}%</span><i><em style="width:${Math.max(2,+s[1])}%"></em></i></div>`};
+  const nt=PULSEALL?tech.length:8,nc=PULSEALL?core.length:5;
+  $('#pulseTech').innerHTML=tech.slice(0,nt).map(row).join('');
+  $('#pulseCore').innerHTML=core.length?core.slice(0,nc).map(row).join(''):'<p class="src">Core skills appear after the next weekly scan.</p>';
+  $('#pulseCore').classList.add('core');
+  const more=tech.length>8||core.length>5;$('#pulseMore').classList.toggle('hide',!more);
+  $('#pulseMore').innerHTML=PULSEALL?`${ic('chevron-down')}Show top skills only`:`${ic('chevron-down')}Show all ${tech.length+core.length} skills`;
+  $('#pulseMore').onclick=()=>{PULSEALL=!PULSEALL;renderPulse()};
+  const cl=M.countries?Object.entries(M.countries).map(([c,v])=>`${esc(c)} ${v}`).join(', '):'';
+  $('#pulseSrc').innerHTML=`Share of job posts that mention each skill. Sources: ${esc(String(M.source||'LinkedIn, Naukri, Indeed, Glassdoor').replace(/\.$/,''))}${M.postedFrom?`, posted ${esc(M.postedFrom)} to ${esc(M.postedTo)}`:''}.${cl?' Countries: '+cl+'.':''}${CONFIG.jobsUrl?` <a href="${esc(CONFIG.jobsUrl)}" target="_blank" rel="noopener">See the job list</a>`:''}`;
+  $$('#pulse .wkb[data-w]').forEach(b=>b.onclick=()=>{const t=$('#w'+b.dataset.w);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})});
   paintIcons(sec);
 }
-$$('#pulseTabs button').forEach(b=>b.onclick=()=>{REGION=b.dataset.r;$$('#pulseTabs button').forEach(x=>x.classList.toggle('on',x===b));renderPulse()});
 
 /* ---------------- CUSTOMIZE ---------------- */
 function hoursPreview(){const wp=weekPlan(),mo=wp.W/4.35;$('#pPreview').innerHTML=`${ic('calendar-days')}<span>${wp.W} weeks (${mo<1.5?'about a month':'about '+mo.toFixed(1).replace(/\.0$/,'')+' months'}) · ${Math.round(wp.hours)} hours · done by ${fmtDate(addDays(S.prefs.start||todayISO(),wp.W*7-1))}</span>`}
@@ -894,7 +3141,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#cust').classList.contai
 $('#road').addEventListener('click',e=>{if(e.target.closest('[data-cust]'))openCust()});
 $('#go').onclick=()=>{S.generated=true;save();closeCust();renderAll(true);const W=weekPlan().W;toast(`Your map is ready: ${W} weeks`)};
 $('#defBtn').onclick=()=>{S.skills={};S.prefs=Object.assign(S.prefs,{stage:'fresher',hours:20});S.generated=false;save();closeCust();renderAll(true);toast('Back to the default map')};
-function renderAll(scroll){renderSteps();renderPlan(scroll)}
+function renderAll(scroll){renderSteps();renderPlan(scroll);renderPulse()}
 
 /* ---------------- EXCEL TRACKER (mini database) ---------------- */
 const FS=typeof window.showOpenFilePicker==='function'&&typeof window.showSaveFilePicker==='function';
@@ -1007,23 +3254,21 @@ function resetAll(){if(!confirm('Reset everything this page saved in this browse
 $('#resetBtn').onclick=resetAll;$('#printBtn').onclick=()=>print();
 
 /* ---------------- LIVE CONTENT FROM GITHUB ---------------- */
+const lk=l=>Array.isArray(l)?l:[l.title,l.url,l.type,{note:l.note,length:l.length,len_s:l.len_s,until_s:l.until_s,chapters:l.chapters}];
 function applyContent(c,source){
-  if(!c||c.map!=='ai-engineer'||!c.version)return false;
-  const has=v=>Array.isArray(v)?v.length>0:(v!==undefined&&v!==null&&v!=='');
-  (c.fundamentals||[]).forEach(u=>{if(!u||!u.id)return;let f=FUND.find(x=>x.id===u.id);
-    if(u.hidden){if(f)FUND.splice(FUND.indexOf(f),1);return}
-    if(u.camp&&!u.gate)u.gate=u.camp;
-    if(!f){if(!u.name||!u.gate||!u.hours||!CAMPS[u.gate]||!has(u.links))return;f={id:u.id,skill:null,links:[],topics:[],why:'',prompt:'',task:'',gate:u.gate,hours:u.hours};FUND.push(f)}
-    Object.keys(u).forEach(k=>{if(!['id','camp','phase','hidden','icon','color','captain'].includes(k)&&has(u[k]))f[k]=u[k]})});
-  FUND.sort((a,b)=>a.gate-b.gate);
-  (c.missions||[]).forEach(u=>{const m=u&&MISSIONS.find(x=>x.code===u.code);if(!m)return;Object.keys(u).forEach(k=>{if(!['code','n','captain','cmd'].includes(k)&&has(u[k]))m[k]=u[k]})});
-  Object.entries(c.phases||{}).forEach(([g,v])=>{if(CAMPS[g]&&typeof v==='string'&&v)CAMPS[g]=v});
-  if(c.market&&Array.isArray(c.market.skills))MARKET=c.market;
-  if(c.repoBase)CONFIG.repoBase=c.repoBase;if(c.skillsUrl)CONFIG.skillsUrl=c.skillsUrl;if(c.pulseUrl)CONFIG.pulseUrl=c.pulseUrl;if(c.jobsUrl)CONFIG.jobsUrl=c.jobsUrl;
-  Object.entries(c.links||{}).forEach(([k,v])=>{if(['bootcamp','discord'].includes(k)&&typeof v==='string')CONFIG[k]=v});
+  if(!c||c.map!=='ai-engineer'||!c.version||!Array.isArray(c.blocks)||!c.blocks.length||!Array.isArray(c.missions)||c.missions.length!==4)return false;
+  try{
+    const F=c.blocks.map(b=>({id:b.id,name:b.name,gate:+b.phase,hours:+b.hours,skill:b.skill||null,why:b.why||'',topics:b.topics||[],skim:b.skim||[],focus:b.focus||[],prompt:b.prompt||'',task:b.task||'',links:(b.links||[]).map(lk)}));
+    const Ms=c.missions.map((m,i)=>Object.assign({},m,{n:i+1,skills:m.skills||[],learn:(m.learn||[]).map(lk),challenge:m.challenge?[m.challenge.title,m.challenge.url]:null,datasets:(m.datasets||[]).map(d=>Array.isArray(d)?d:[d.file,d.what]),stack:m.stack||[],interview:m.interview||[]}));
+    if(F.some(f=>!f.id||!f.links.length||!(f.gate>=1&&f.gate<=5)))return false;
+    FUND.splice(0,FUND.length,...F.sort((a,b)=>a.gate-b.gate));MISSIONS.splice(0,MISSIONS.length,...Ms);
+  }catch(e){return false}
+  Object.entries(c.phases||{}).forEach(([g,v])=>{if(typeof v==='string'&&v)CAMPS[g]=v});
+  if(c.steps)STEPTXT=c.steps;if(c.cohort)COHORT=c.cohort;if(c.skill_map)SKILLMAP=c.skill_map;
+  if(c.links){if(c.links.bootcamp)CONFIG.bootcamp=c.links.bootcamp;if(c.links.discord)CONFIG.discord=c.links.discord}
   CONTENT={version:c.version,updated:c.updated||'',source};return true;
 }
-function applyPulse(p){if(p&&Array.isArray(p.skills)&&p.skills.length&&(!MARKET||!MARKET.date||(p.date||'')>=MARKET.date)){MARKET=p;return true}return false}
+function applyPulse(p){const ok=p&&Array.isArray(p.tech||p.skills)&&(p.tech||p.skills).length;if(ok&&(!MARKET||!MARKET.date||(p.date||'')>=MARKET.date)){MARKET=p;return true}return false}
 function loadCached(){try{const c=JSON.parse(localStorage.getItem(CKEY)||'null');if(c&&c.version>CONFIG.version)applyContent(c,'github')}catch(e){}
   try{applyPulse(JSON.parse(localStorage.getItem(PKEY)||'null'))}catch(e){}}
 async function getJSON(u){const ac=new AbortController(),to=setTimeout(()=>ac.abort(),8000);try{const r=await fetch(u+(u.includes('?')?'&':'?')+'t='+Date.now(),{signal:ac.signal,cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw new Error('http '+r.status);return await r.json()}finally{clearTimeout(to)}}
@@ -1037,7 +3282,7 @@ async function syncContent(manual){
     else if(c&&c.version>CONFIG.version&&CONTENT.source!=='github')applyContent(c,'github');}catch(e){}
   try{if(CONFIG.pulseUrl){const p=await getJSON(CONFIG.pulseUrl);ok=true;const before=MARKET&&MARKET.date;if(applyPulse(p)){try{localStorage.setItem(PKEY,JSON.stringify(p))}catch(e){}if(p.date!==before)changed=true}}}catch(e){}
   renderCStatus();
-  if(changed){renderPulse();renderAll(false);toast('Updated to the latest map'+(CONTENT.updated?' ('+CONTENT.updated+')':''))}
+  if(changed){renderPulse();renderCohort();renderAll(false);toast('Updated to the latest map'+(CONTENT.updated?' ('+CONTENT.updated+')':''))}
   else if(manual)toast(ok?'You already have the latest map':'Could not reach GitHub. Showing the map saved in this file.');
 }
 $('#cStatus').onclick=()=>syncContent(true);
@@ -1045,8 +3290,9 @@ $$('[data-skills]').forEach(a=>{a.href=CONFIG.skillsUrl+'/'+a.dataset.skills;a.t
 $('#discordA').href=CONFIG.discord;
 $('#bootLine').innerHTML=`Prefer live classes, mentors and a virtual internship? See the <a href="${esc(CONFIG.bootcamp)}" target="_blank" rel="noopener">Codebasics AI and Data Science bootcamp</a>. This map stays free either way.`;
 
-load();loadCached();$('#ver').textContent=CONFIG.version;paintIcons();
-renderCStatus();renderPulse();renderAll(false);
+applyContent(BUILTIN,'built-in');CONFIG.version=BUILTIN.version;applyPulse(BUILTIN_PULSE);
+load();loadCached();$('#ver').textContent=CONTENT.version;paintIcons();
+renderCStatus();renderPulse();renderCohort();renderAll(false);
 initTracker();renderTrk();
 syncContent(false);
 })();
