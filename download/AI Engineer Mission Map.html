@@ -214,6 +214,14 @@ h2.four u{text-decoration-color:var(--lime);text-decoration-thickness:.3em;text-
 .tr{display:grid;grid-template-columns:1fr 1.4fr 1.2fr;gap:12px;padding:10px 12px;font-size:13.5px;color:var(--ink2)}.tr+.tr{border-top:1px solid var(--line)}
 .tr b{color:var(--ink)}.tr.th{background:#F6F7FC;font-weight:800;color:var(--ink)}.tr a{font-weight:700}
 .gh.ph2{border-top:1px solid var(--line)}.gh.ph2 h4{font-size:17px;color:var(--ink2)}
+.shelf{display:grid;grid-auto-flow:column;grid-auto-columns:168px;gap:12px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory}
+.sc{scroll-snap-align:start;text-decoration:none;color:var(--ink)}
+.sc .th{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:linear-gradient(160deg,var(--blue),var(--purple));box-shadow:var(--shadow)}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.sc .ft{position:absolute;inset:auto 10px 12px;color:#fff;font:800 17px/1.15 var(--h)}
+.sc .pl2{position:absolute;z-index:2;right:8px;top:8px;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:grid;place-items:center;font-size:13px}
+.sc:hover .th{transform:translateY(-2px)}.sc .th{transition:.15s}
+.sc b{display:block;font-size:13px;line-height:1.35;margin-top:8px;font-weight:700}
 /* cohort */
 .coh{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;padding:22px 24px;border:2px solid #D8CCF5;background:linear-gradient(120deg,#F6F2FF,#fff 60%)}
 .coh h3{font-size:clamp(24px,3vw,30px)}
@@ -280,6 +288,8 @@ h2.four u{text-decoration-color:var(--lime);text-decoration-thickness:.3em;text-
   </section>
 
   <section class="sect" id="deeper"></section>
+
+  <section class="sect" id="shorts"></section>
 
   <section class="sect" id="cohort"></section>
 
@@ -652,6 +662,53 @@ const BUILTIN={
    ]
   }
  ],
+ "shorts": {
+  "title": "Career guidance in 60 seconds",
+  "text": "Short answers to the questions learners ask us most. New ones are added as we publish them.",
+  "channel": "https://www.youtube.com/@codebasics/shorts",
+  "items": [
+   {
+    "id": "mcS0smQHxww",
+    "title": "2027 Layoffs: Think Before You Take any Debt"
+   },
+   {
+    "id": "SJeFX5ypW2g",
+    "title": "Skills alone won't get you HIRED!"
+   },
+   {
+    "id": "OVuOPNQk4MQ",
+    "title": "How can freshers break into Swiggy?"
+   },
+   {
+    "id": "QH30081LoOY",
+    "title": "Do hiring managers care about your degree?"
+   },
+   {
+    "id": "-5dbsFxY6vg",
+    "title": "Do Soft Skills Matter in the AI Era?"
+   },
+   {
+    "id": "b2xvgDIccSc",
+    "title": "Service Company vs Product Company"
+   },
+   {
+    "id": "gaATwH58LCE",
+    "title": "The one thing that decides your coding interview"
+   },
+   {
+    "id": "DmvXzQ2w7p8",
+    "title": "Some freshers are moving faster than senior engineers right now"
+   },
+   {
+    "id": "FHj9smIRM58",
+    "title": "LeetCode Is Dead For AI Hiring. Here's What Replaced It."
+   },
+   {
+    "id": "g1qaqnA8PSI",
+    "title": "What Top AI Companies Really Look For When Hiring"
+   }
+  ]
+ },
  "blocks": [
   {
    "id": "start",
@@ -2423,7 +2480,7 @@ const BUILTIN={
    "insight": "Azure topped our AI job analysis for cloud. A live link on your resume is an unfair advantage."
   }
  ],
- "version": "2026.12.14.1400",
+ "version": "2026.12.14.1500",
  "updated": "14 Dec 2026"
 };
 const BUILTIN_PULSE={
@@ -3283,7 +3340,7 @@ const dom=()=>DOMAINS[S.prefs.domain]||DOMAINS.retail;
 const done=k=>!!S.progress[k];
 
 /* ---------------- PLAN ENGINE ---------------- */
-let PHASES=[],AUDIENCE=null,SPECS=[];
+let PHASES=[],AUDIENCE=null,SPECS=[],SHORTS=null;
 const PH=g=>PHASES.find(p=>p.id===g)||{};
 const isExp=()=>['tech','data'].includes(S.prefs.stage);
 const inPlan=g=>!PH(g).optional||isExp();
@@ -3351,6 +3408,11 @@ function renderDeeper(){const el=$('#deeper');let h='';
   if(SPECS.length)h+=`<div class="card dp"><h3>Optional specializations</h3><p>Each of these appears in relatively few job posts. Pick one only when your target roles ask for it.</p><div class="tbl">${SPECS.map(x=>`<div class="tr"><b>${esc(x.name)}</b><span>${esc(x.when)}</span><span>${(x.links||[]).map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join('<br>')}</span></div>`).join('')}</div></div>`;
   if(AUDIENCE)h+=`<div class="card dp"><h3>Freshers vs experienced professionals</h3><p>${esc(AUDIENCE.intro)}</p><div class="tbl"><div class="tr th"><b>You are</b><span>Go deep on</span><span>Can go lighter on</span></div>${AUDIENCE.rows.map(r=>`<div class="tr"><b>${esc(r.who)}</b><span>${esc(r.deep)}</span><span>${esc(r.light)}</span></div>`).join('')}</div><p class="tap">${esc(AUDIENCE.tip||'')}</p></div>`;
   el.innerHTML=h?`<div class="sh"><div><h2>Go deeper</h2><p>Optional extras, from the same mission map.</p></div></div>${h}`:'';paintIcons(el)}
+function renderShorts(){const el=$('#shorts'),S2=SHORTS,it=(S2&&S2.items||[]).filter(x=>/^[\w-]{11}$/.test(x.id));
+  if(!it.length){el.classList.add('hide');return}el.classList.remove('hide');
+  el.innerHTML=`<div class="sh"><div><h2>${esc(S2.title||'Career guidance in 60 seconds')}</h2><p>${esc(S2.text||'')}</p></div><span class="sp"></span>${S2.channel?`<a class="btn sm" href="${esc(S2.channel)}" target="_blank" rel="noopener">${ic('circle-play')}All Shorts</a>`:''}</div>
+  <div class="shelf">${it.map(x=>`<a class="sc" href="https://www.youtube.com/shorts/${esc(x.id)}" target="_blank" rel="noopener" title="${esc(x.title)}"><span class="th"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(x.id)}/hqdefault.jpg" onerror="this.remove()"><span class="pl2">${ic('play')}</span><span class="ft">${esc(x.title)}</span></span><b>${esc(x.title)}</b></a>`).join('')}</div>`;
+  paintIcons(el)}
 function renderCohort(){const c=COHORT,el=$('#cohort');if(!c||!c.url){el.classList.add('hide');return}el.classList.remove('hide');
   el.innerHTML=`<div class="card coh"><div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><ul>${(c.points||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${c.note?`<p class="nt">${esc(c.note)}</p>`:''}</div><a class="btn big" href="${esc(c.url)}" target="_blank" rel="noopener">${ic('users')}${esc(c.button||'Join the waitlist')}</a></div>`}
 const itemDetail=it=>{
@@ -3466,7 +3528,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#cust').classList.contai
 $('#road').addEventListener('click',e=>{if(e.target.closest('[data-cust]'))openCust()});
 $('#go').onclick=()=>{S.generated=true;save();closeCust();renderAll(true);const W=weekPlan().W;toast(`Your map is ready: ${W} weeks`)};
 $('#defBtn').onclick=()=>{S.skills={};S.prefs=Object.assign(S.prefs,{stage:'fresher',hours:20});S.generated=false;save();closeCust();renderAll(true);toast('Back to the default map')};
-function renderAll(scroll){renderSteps();renderPlan(scroll);renderPulse();renderDeeper()}
+function renderAll(scroll){renderSteps();renderPlan(scroll);renderPulse();renderDeeper();renderShorts()}
 
 /* ---------------- EXCEL TRACKER (mini database) ---------------- */
 const FS=typeof window.showOpenFilePicker==='function'&&typeof window.showSaveFilePicker==='function';
@@ -3589,7 +3651,7 @@ function applyContent(c,source){
     FUND.splice(0,FUND.length,...F.sort((a,b)=>ids.indexOf(a.gate)-ids.indexOf(b.gate)));MISSIONS.splice(0,MISSIONS.length,...Ms);
     PHASES=c.phases.map(p=>Object.assign({},p,{skim:/^Phase [14]:/.test(p.name)}));Object.keys(CAMPS).forEach(k=>delete CAMPS[k]);PHASES.forEach(p=>CAMPS[p.id]=p.name);
   }catch(e){return false}
-  AUDIENCE=c.audience||null;SPECS=c.specializations||[];
+  AUDIENCE=c.audience||null;SPECS=c.specializations||[];SHORTS=c.shorts||null;
   if(c.steps)STEPTXT=c.steps;if(c.cohort)COHORT=c.cohort;if(c.skill_map)SKILLMAP=c.skill_map;
   if(c.links){if(c.links.bootcamp)CONFIG.bootcamp=c.links.bootcamp;if(c.links.discord)CONFIG.discord=c.links.discord}
   CONTENT={version:c.version,updated:c.updated||'',source};return true;

@@ -16,6 +16,8 @@
 #   - Video chapters: at (h:mm:ss), title, skip_if (skip when the learner's level is at least this:
 #       1 basic, 2 intermediate, 3 expert; leave out to always watch), skill (defaults to the block's skill).
 #   - until: where to stop in a long video. note: one short line shown under the link.
+#   - shorts: career guidance Shorts. Add or remove items by their YouTube id (the part after /shorts/).
+#       Newest first. The thumbnail comes from YouTube automatically.
 #   - If something is wrong, the check fails, you get an email, and learners keep the last good version.
 # ============================================================================
 
@@ -170,6 +172,31 @@ specializations:
       - title: MongoDB University (free)
         url: https://learn.mongodb.com/
         type: course
+shorts:
+  title: Career guidance in 60 seconds
+  text: Short answers to the questions learners ask us most. New ones are added as we publish them.
+  channel: https://www.youtube.com/@codebasics/shorts
+  items:
+    - id: mcS0smQHxww
+      title: '2027 Layoffs: Think Before You Take any Debt'
+    - id: SJeFX5ypW2g
+      title: Skills alone won't get you HIRED!
+    - id: OVuOPNQk4MQ
+      title: How can freshers break into Swiggy?
+    - id: QH30081LoOY
+      title: Do hiring managers care about your degree?
+    - id: -5dbsFxY6vg
+      title: Do Soft Skills Matter in the AI Era?
+    - id: b2xvgDIccSc
+      title: Service Company vs Product Company
+    - id: gaATwH58LCE
+      title: The one thing that decides your coding interview
+    - id: DmvXzQ2w7p8
+      title: Some freshers are moving faster than senior engineers right now
+    - id: FHj9smIRM58
+      title: LeetCode Is Dead For AI Hiring. Here's What Replaced It.
+    - id: g1qaqnA8PSI
+      title: What Top AI Companies Really Look For When Hiring
 blocks:
   - id: start
     phase: 0

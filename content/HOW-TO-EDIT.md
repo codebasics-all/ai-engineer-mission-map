@@ -23,6 +23,7 @@ If something is wrong (a missing link, a bad timestamp, broken indentation), the
 | Change a mission | `missions` → `M1` to `M4`: title, scenario, build steps, interview questions |
 | Change the Learn / Do / Show / Approach text | `steps` |
 | Change the cohort box | `cohort` (title, points, date note, waitlist link) |
+| Add or remove a career guidance Short | `shorts` → `items`: the YouTube id (after /shorts/ in the link) and a title. Newest first |
 | Link a job skill to where it is taught | `skill_map`: job skill name → block `id`, mission (`M1` to `M4`), or plain text |
 
 ## Keep in sync with the courses

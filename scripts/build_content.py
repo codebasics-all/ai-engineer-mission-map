@@ -104,6 +104,17 @@ def main():
     for k, v in (d.get("skill_map") or {}).items():
         if isinstance(v, str) and re.fullmatch(r"[a-z0-9]+", v) and v not in ids:
             err(f"skill_map '{k}'", f"no block with id '{v}'")
+    sh = d.get("shorts") or {}
+    seen_s = set()
+    for i, it in enumerate(sh.get("items") or []):
+        w = f"shorts item {i + 1}"
+        if not re.fullmatch(r"[A-Za-z0-9_-]{11}", str(it.get("id", ""))):
+            err(w, f"id must be the 11-character YouTube id, got '{it.get('id')}'")
+        if not it.get("title"):
+            err(w, "needs a title")
+        if it.get("id") in seen_s:
+            err(w, "this Short is listed twice")
+        seen_s.add(it.get("id"))
     if errors:
         print("Content check failed. Nothing was published. Fix these and commit again:\n")
         for e in errors:
@@ -137,6 +148,8 @@ def write_pack(d):
         if ph.get("mission"):
             m = ms[ph["mission"]]
             L += [f"### Build: Mission {m['code'][1]}: {m['title']} ({m['hours']} h)", "", m["scenario"], "", "Build:"] + [f"- {x}" for x in m["build"]] + [""]
+    if d.get("shorts"):
+        L += ["## Career guidance Shorts", ""] + [f"- [{x['title']}](https://www.youtube.com/shorts/{x['id']})" for x in d["shorts"].get("items", [])] + [""]
     L += ["## Optional specializations", ""] + [f"- **{x['name']}**: {x['when']}. " + ", ".join(f"[{l['title']}]({l['url']})" for l in x["links"]) for x in d.get("specializations") or []] + [""]
     L += ["## What 1,000 job posts map to (skill_map)", ""] + [f"- {k} → {v}" for k, v in d["skill_map"].items()]
     open(PACK, "w", encoding="utf-8").write("\n".join(L) + "\n")

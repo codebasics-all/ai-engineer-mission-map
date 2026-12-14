@@ -1,6 +1,6 @@
 # AI Engineer Mission Map: content pack
 
-Version 2026.12.14.0510 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.14.1500 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
@@ -392,6 +392,19 @@ Focus: One project link in every message, Follow up once, politely
 - [Codebasics Discord (ask for referrals)](https://discord.gg/r42Kbuk) (tool)
 
 Done when: This week: 10 cold messages, 3 cold calls, 3 referral requests and 10 matched applications. Track every one.
+
+## Career guidance Shorts
+
+- [2027 Layoffs: Think Before You Take any Debt](https://www.youtube.com/shorts/mcS0smQHxww)
+- [Skills alone won't get you HIRED!](https://www.youtube.com/shorts/SJeFX5ypW2g)
+- [How can freshers break into Swiggy?](https://www.youtube.com/shorts/OVuOPNQk4MQ)
+- [Do hiring managers care about your degree?](https://www.youtube.com/shorts/QH30081LoOY)
+- [Do Soft Skills Matter in the AI Era?](https://www.youtube.com/shorts/-5dbsFxY6vg)
+- [Service Company vs Product Company](https://www.youtube.com/shorts/b2xvgDIccSc)
+- [The one thing that decides your coding interview](https://www.youtube.com/shorts/gaATwH58LCE)
+- [Some freshers are moving faster than senior engineers right now](https://www.youtube.com/shorts/DmvXzQ2w7p8)
+- [LeetCode Is Dead For AI Hiring. Here's What Replaced It.](https://www.youtube.com/shorts/FHj9smIRM58)
+- [What Top AI Companies Really Look For When Hiring](https://www.youtube.com/shorts/g1qaqnA8PSI)
 
 ## Optional specializations
 
