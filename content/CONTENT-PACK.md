@@ -1,10 +1,10 @@
 # AI Engineer Mission Map: content pack
 
-Version 2026.12.14.0749 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
+Version 2026.12.14.1600 · 14 Dec 2026 · generated from `content/mission-map.yaml`. Edit the YAML, not this file.
 
 ## Before you start
 
-### Before you start: fit, study slot and LinkedIn  (3 h, skill: none, id: `start`)
+### Before you start: fit and study slot  (3 h, skill: none, id: `start`)
 
 Check that the role fits you before you invest months in it. The mindset: be an expert handyman. Strong fundamentals, wide knowledge of tools, and the judgement to pick the right tool for each job.
 
@@ -21,7 +21,30 @@ Check that the role fits you before you invest months in it. The mindset: be an 
 - [Codebasics Discord](https://discord.gg/r42Kbuk) (tool) · Ask questions and find a study partner
 - [Also free: AI in 30 Days](https://codebasics.io/ai-in-30-days#tracks) (course) · Optional. 30 minutes a day, pick the Software Engineer or Fresher track
 
-Done when: Watch AI basics in one video, fix your weekly study slot, set up your LinkedIn profile and join the Discord.
+Done when: Watch AI basics in one video, fix your weekly study slot and join the Discord.
+
+### LinkedIn profile checklist  (2 h, skill: comms, id: `linkedin`)
+
+LinkedIn is the busy street where recruiters walk. Set up the shop on day 1; your credibility builds week by week as you post what you build.
+
+Focus: Headline, Featured section
+
+- [LinkedIn and ATS resume checklists (Codebasics)](https://codebasics.io/resources/ai-engineer-roadmap-2026) (tool) · Download both checklists from this page
+- [How to build a professional network as a student or new grad](https://careerservices.fas.harvard.edu/blog/2025/12/01/building-a-professional-network-in-a-digital-world-a-guide-for-college-students-and-new-grads/) (article)
+
+Done when: Tick every item on the checklist today. Then comment meaningfully on 3 AI posts every week.
+
+### Build your network from week 1  (2 h, skill: none, id: `network`)
+
+Most jobs come through people, and you cannot build a network the week you need it. Start now, with peers on the same path, and you will refer each other later.
+
+Focus: A study group that refers each other, 5 new connections every week
+
+- [Codebasics Discord: find a study group partner](https://discord.gg/r42Kbuk) (tool) · Use the partner and group finder channel
+- [Developer communities: long-term and short-term networking strategy (freeCodeCamp)](https://www.freecodecamp.org/news/developer-community-guide/) (article)
+- [How to build a tech network when you know no one (Cisco)](https://talentbridge.cisco.com/blog/candidates/how-build-tech-network-when-you-know-no-one) (article)
+
+Done when: Join or start a study group of 5 on Discord this week, and send 5 personal connection notes. Repeat the 5 notes every week.
 
 ## Phase 1: Foundations (Python, Git, LLM basics)
 
@@ -62,6 +85,67 @@ Focus: Branches and pull requests, A good README
 - [Codebasics Git and GitHub playlist](https://bit.ly/3SECQQ7) (video)
 
 Done when: Push your Python exercises to GitHub with a profile README.
+
+### SQL and a database for your app  (3 h, skill: sql, id: `sqlbasics`)
+
+Every AI feature runs inside a backend with a database. Learn enough SQL now to store and query your app's data.
+
+Focus: GROUP BY and joins, Using a database from Python
+
+- [SQL tutorial](https://www.youtube.com/watch?v=Rm0xH2Vpfi0) (video, 1:26:10)
+  - 0:00:00 MySQL installation · skip at level 1+
+  - 0:13:06 SELECT, WHERE, DISTINCT, LIKE, ORDER BY · skip at level 2+
+  - 0:34:04 MIN, MAX, AVG, GROUP BY · skip at level 2+
+  - 0:46:24 HAVING, calculated columns · skip at level 3+
+  - 1:05:09 SQL joins · skip at level 3+
+- [SQLBolt (interactive)](https://sqlbolt.com/) (tool)
+
+Done when: Store your LLM app's chat history in SQLite and answer 3 questions about it with SQL.
+
+### CS fundamentals: OOP, databases, operating systems and networking  (6 h, skill: none, id: `csfund`)
+
+Companies now pay engineers to debug, secure and scale AI-written code. That needs the basics: OOP, how databases work, processes and memory, and how the web works. Product-company interviews still ask them.
+
+Focus: Indexes and transactions, Processes vs threads, HTTP and DNS
+
+- [Codebasics Python playlist: OOP videos](https://bit.ly/3X6CCC7) (video) · Classes, inheritance and the rest of OOP
+- [Operating Systems: Three Easy Pieces (free book)](https://pages.cs.wisc.edu/~remzi/OSTEP/) (article)
+- [High Performance Browser Networking (free book)](https://hpbn.co/) (article)
+- [Harvard CS50 (free)](https://cs50.harvard.edu/x/) (course)
+
+Done when: Explain processes vs threads, a database index, and what happens when you open a URL, in 3 lines each, out loud.
+
+### Coding with AI agents: Claude Code and Cursor  (3 h, skill: none, id: `aicoding`)
+
+Half of an engineer's day is now describing work to coding agents and reviewing what they write. Use them well, and never ship code you cannot explain.
+
+Focus: Plan before code, Review every diff
+
+- [Claude Code crash course for beginners](https://www.youtube.com/watch?v=HpnISrNvo0U) (video, 0:28:27)
+  - 0:00:00 Introduction · skip at level 1+
+  - 0:00:52 Install Claude Code · skip at level 1+
+  - 0:01:49 Build a finance app · always watch
+  - 0:09:53 Migrate the app to Node.js · always watch
+  - 0:13:42 Modes in Claude Code · always watch
+  - 0:15:18 Fixing bugs with Claude Code · always watch
+  - 0:18:38 The claude.md file · always watch
+  - 0:20:57 Structured logging · always watch
+  - 0:22:35 Git commands via Claude · always watch
+  - 0:25:21 Skills in Claude Code · always watch
+- [Cursor crash course: AI coding on a large codebase](https://www.youtube.com/watch?v=5tvsM6l7TiU) (video, 0:45:04) · Watch one of the two, whichever tool you use
+  - 0:00:00 Introduction · skip at level 1+
+  - 0:00:52 Install Cursor · skip at level 1+
+  - 0:01:36 Plan and agent mode · always watch
+  - 0:02:50 Build a website · always watch
+  - 0:14:26 Fix a bug in a large codebase · always watch
+  - 0:22:36 Implement a feature · always watch
+  - 0:24:38 Git commits for context · always watch
+  - 0:28:14 Cursor commands · always watch
+  - 0:31:05 Cursor rules · always watch
+  - 0:34:17 Context7 MCP server · always watch
+  - 0:36:25 Humans as orchestrators · always watch
+
+Done when: Use a coding agent to add one feature to your LLM app, then explain every changed line out loud.
 
 ### How LLMs work, prompt engineering and model APIs  (6 h, skill: llm, id: `llm`)
 
@@ -108,6 +192,21 @@ Focus: Chunking, Citations, Access control on retrieval, Retrieval vs generation
 - [Chroma docs](https://docs.trychroma.com/) (docs)
 
 Done when: Explain the two stages of RAG, and build a tiny RAG over 5 PDFs with citations.
+
+### Advanced RAG: hybrid search, re-ranking, graph and SQL RAG  (4 h, skill: llm, id: `advrag`)
+
+Basic RAG breaks on real company data. Hybrid search and re-ranking fix most of it; SQL and graph RAG handle numbers and relationships.
+
+Focus: Hybrid search, Re-ranking, Measuring the before and after
+
+- [RAG explained: types of RAG](https://www.youtube.com/watch?v=dDkynerzV-Q) (video, 0:14:36)
+  - 0:08:16 Types of RAG · always watch
+  - 0:13:49 Reference material · always watch
+- [We built a RAG system for a real client (hybrid RAG at AtliQ)](https://www.youtube.com/watch?v=-TlA_89Djkg) (video, 0:29:34)
+- [Gen AI course: SQL question-answering project](https://www.youtube.com/watch?v=d4yCWBGFCEs) (video, 3:19:26)
+  - 2:28:25 Project 2: retail Q&A tool over SQL · always watch
+
+Done when: Add hybrid search and a re-ranker to your Mission 1 chatbot and show the before and after scores.
 
 ### Build: Mission 1: Build a RAG (30 h)
 
@@ -180,11 +279,11 @@ Build:
 
 ## Phase 4: Machine learning that still matters
 
-### Data handling and just-enough statistics  (6 h, skill: sql, id: `data`)
+### Pandas and just-enough statistics  (4 h, skill: sql, id: `data`)
 
-You need clean data and enough statistics to know when a model's numbers are lying to you.
+You need clean data and enough statistics to know when a model's numbers are lying to you. You learned SQL in Phase 1; here you use it on real data.
 
-Focus: GROUP BY and joins, Correlation vs causation
+Focus: Pandas merges, Correlation vs causation
 
 - [Codebasics Pandas playlist](https://www.youtube.com/playlist?list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy) (video)
 - [SQL tutorial](https://www.youtube.com/watch?v=Rm0xH2Vpfi0) (video, 1:26:10)
@@ -295,6 +394,31 @@ Focus: MLflow, Latency and cost monitoring, System design trade-offs
 
 Done when: Track 3 experiments in MLflow and sketch the production design of your agent.
 
+### Evaluation, latency and cost optimization  (3 h, skill: llm, id: `cost`)
+
+A working demo is easy. Jobs go to people who can show accuracy, latency and cost per request, and bring them down. Interviewers now ask this every time.
+
+Focus: Cost per request, Caching, Model routing
+
+- [AI system design: caching, routing and fallbacks](https://www.youtube.com/watch?v=S6jy0T85DFs) (video, 0:43:12)
+  - 0:13:59 Semantic cache · always watch
+  - 0:23:15 Model router, orchestrator · always watch
+  - 0:30:03 Fallback provider · always watch
+  - 0:35:14 Observability and monitoring · always watch
+- [JEV explained: cheaper decisions than an LLM](https://www.youtube.com/watch?v=_yD790y_gq4) (video, 0:17:06)
+
+Done when: Report accuracy, p95 latency and cost per 1,000 requests for your Mission 2 agent, then cut the cost by at least 30%.
+
+### AI security and red-teaming  (3 h, skill: none, id: `security`)
+
+Prompt injection, data leakage and over-powered agents are how AI apps get attacked. Attack your own app before someone else does.
+
+Focus: Prompt injection, Input and output guards
+
+- [OWASP Top 10 for LLM applications](https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/) (docs)
+
+Done when: Attack your own RAG chatbot with prompt-injection attempts, then add input and output guards and show what they block.
+
 ### Build: Mission 4: Ship It (24 h)
 
 Demos do not get offers. Production does. Take your Mission 1 to 3 systems live on Azure or AWS with Docker, CI/CD, monitoring and a public link that {co} leadership can click. Then contribute to an open-source AI repo.
@@ -310,30 +434,16 @@ Build:
 
 Optional for freshers, recommended for experienced engineers. Takes your projects from working to production-grade, and gives you strong material for system design interviews.
 
-### AI security basics  (3 h, skill: none, id: `security`)
+### Context engineering and harness design  (3 h, skill: llm, id: `context`)
 
-Prompt injection, data leakage and over-powered agents are how AI apps get attacked.
+Deciding what goes into the context window keeps long-running agents reliable.
 
-Focus: Prompt injection, Input and output guards
-
-- [OWASP Top 10 for LLM applications](https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/) (docs)
-
-Done when: Attack your own RAG chatbot with prompt-injection attempts, then add input and output guards and show what they block.
-
-### Context engineering, cost and latency  (3 h, skill: llm, id: `context`)
-
-Deciding what goes into the context window keeps agents reliable. Caching and routing keep them cheap.
-
-Focus: Context design, Caching and model routing
+Focus: Context design, Agent memory
 
 - [Effective context engineering for AI agents (Anthropic)](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) (article)
 - [Build agents that don't break: harness engineering explained](https://www.youtube.com/watch?v=T4Xjplt-ZKs) (video, 0:24:19)
-- [AI system design: cost, latency and quality trade-offs](https://www.youtube.com/watch?v=S6jy0T85DFs) (video, 0:43:12)
-  - 0:13:59 Semantic cache · always watch
-  - 0:23:15 Model router, orchestrator · always watch
-  - 0:30:03 Fallback provider · always watch
 
-Done when: Cut your agent's cost per request with caching and model routing, and report the before and after numbers.
+Done when: Run your agent for a 50-step task without it losing track, and write down what you kept in context and why.
 
 ### Multimodal AI and fine-tuning  (3 h, skill: llm, id: `finetune`)
 
@@ -380,18 +490,35 @@ Focus: AI system design, Explaining out loud
 
 Done when: Answer 3 interview questions per project out loud and record yourself once. Solve 15 interview problems explaining each out loud. Run mock system design interviews with an AI assistant or a study partner.
 
-### Cold messages, cold calls and referrals  (4 h, skill: none, id: `outreach`)
+### Cold emails, cold messages, cold calls and referrals  (4 h, skill: none, id: `outreach`)
 
-Do not wait for replies to job ads. Reach the people who hire, with proof: short messages, one project link, a polite follow-up.
+Do not wait for replies to job ads. Reach the people who hire, with proof: short, personal, one project link, one polite follow-up. Then ask your network pool for referrals.
 
-Focus: One project link in every message, Follow up once, politely
+Focus: One project link in every email, Follow up once, politely
 
 - [This week's AI engineer jobs (from the job pulse)](https://github.com/codebasics-all/ai-engineer-mission-map/blob/main/data/ai-engineer-jobs.csv) (tool)
+- [Cold email templates for job seekers (Hunter)](https://hunter.io/templates/networking/job) (tool)
+- [How to ace a cold email, according to hiring experts (CNBC)](https://www.cnbc.com/2023/07/03/how-to-ace-a-cold-email-according-to-hiring-experts.html) (article)
+- [Email templates for hiring managers (Workable)](https://resources.workable.com/career-center/4-templates-for-emails-to-hiring-managers/) (article)
+- [How to use your network to get a job, with a referral note example](https://dev.to/launchdarkly/how-to-use-your-network-to-get-a-job-4j08) (article)
 - [AI engineer jobs on LinkedIn](https://www.linkedin.com/jobs/search/?keywords=AI%20Engineer) (tool)
 - [AI engineer jobs on Naukri](https://www.naukri.com/ai-engineer-jobs) (tool)
 - [Codebasics Discord (ask for referrals)](https://discord.gg/r42Kbuk) (tool)
 
-Done when: This week: 10 cold messages, 3 cold calls, 3 referral requests and 10 matched applications. Track every one.
+Done when: This week: 10 cold emails or messages, 3 cold calls, 3 referral requests from your network pool and 10 matched applications. Track every one.
+
+### Mentoring and leadership (core skill)  (3 h, skill: none, id: `mentoring`)
+
+Job posts ask for mentoring and leadership even at junior levels, and helping others is how you get noticed. Mentoring also sharpens your own skills: you learn twice by teaching once.
+
+Focus: Teach what you learn, Run one study session
+
+- [Mentoring software engineers (The Pragmatic Engineer)](https://blog.pragmaticengineer.com/mentoring/) (article)
+- [Ultimate guide to mentorship for software engineers (daily.dev)](https://daily.dev/blog/mentorship-guide-software-engineers) (article)
+- [StaffEng: guides to technical leadership](https://staffeng.com/guides/) (article)
+- [Codebasics Discord: help others](https://discord.gg/r42Kbuk) (tool)
+
+Done when: Answer 10 questions on Discord, run one study session for your group, and write one post teaching what you built.
 
 ## Career guidance Shorts
 
@@ -436,12 +563,13 @@ Done when: This week: 10 cold messages, 3 cold calls, 3 referral requests and 10
 - NLP → Optional specialization
 - Computer vision → Optional specialization
 - Data engineering (Spark, Airflow) → Optional specialization
-- Communication → start
+- Communication → linkedin
 - Stakeholder management → interview
 - Problem solving → interview
 - Collaboration → git
 - Ownership → M4
 - Product thinking → M2
 - Documentation and presenting → resume
-- Mentoring and leadership → Not in this map
+- Mentoring and leadership → mentoring
 - Learning agility → start
+- Networking → network

@@ -26,6 +26,7 @@
     "LLMs, RAG and agents come first. Machine learning is still in, but compressed. Cloud and deployment are core, not an add-on.",
     "Agent reliability is new: guardrails, evaluation and observability now show up in real job requirements.",
     "What the job needs keeps changing, so we scan the latest 1,000 AI engineer job posts every week and update this mission map.",
+    "Targeting big product companies? Customize adds a weekly DSA track, because DSA is still their first filter.",
     "Free resources only, with the exact video parts to watch or skip once you customize your map."
    ]
   },
@@ -47,12 +48,15 @@
    ]
   },
   "approach": {
-   "line": "After you show, reach out.",
+   "line": "Build your network early, then reach out with proof.",
    "points": [
-    "Cold message hiring managers with one project link that matches their job.",
+    "Start in week 1: tick the LinkedIn checklist and build a referral pool of 5 to 10 learners who refer each other later.",
+    "Connect with 5 people every week. Give before you ask.",
+    "Cold email hiring managers with one project link that matches their job.",
     "Make short cold calls and ask for referrals. Follow up once, politely.",
     "Apply to 10 matched jobs a week, not 100 random ones.",
-    "Practise AI system design and the story of each project, out loud."
+    "Practise AI system design and the story of each project, out loud.",
+    "Mentor others: answer questions, run a study session, teach what you build."
    ]
   }
  },
@@ -126,15 +130,16 @@
   "NLP": "Optional specialization",
   "Computer vision": "Optional specialization",
   "Data engineering (Spark, Airflow)": "Optional specialization",
-  "Communication": "start",
+  "Communication": "linkedin",
   "Stakeholder management": "interview",
   "Problem solving": "interview",
   "Collaboration": "git",
   "Ownership": "M4",
   "Product thinking": "M2",
   "Documentation and presenting": "resume",
-  "Mentoring and leadership": "Not in this map",
-  "Learning agility": "start"
+  "Mentoring and leadership": "mentoring",
+  "Learning agility": "start",
+  "Networking": "network"
  },
  "audience": {
   "intro": "The core is the same for both: LLMs, Python, RAG and machine learning. The difference is how much production depth is expected.",
@@ -214,6 +219,56 @@
    ]
   }
  ],
+ "dsa_track": {
+  "question": "Which companies are you targeting?",
+  "why": "Big product companies get thousands of applications per role, so DSA is still their first filter. AI-first startups look at your agents and deployed projects instead.",
+  "default": "both",
+  "options": [
+   {
+    "id": "product",
+    "label": "Big product companies (Google, Amazon, Microsoft)",
+    "hours": 4
+   },
+   {
+    "id": "both",
+    "label": "Keep both doors open",
+    "hours": 2
+   },
+   {
+    "id": "startup",
+    "label": "AI-first startups",
+    "hours": 0
+   }
+  ],
+  "goal": "About 150 pattern-based problems in total, solved and explained out loud. Do not memorise 500.",
+  "patterns": [
+   "Arrays and strings",
+   "Hash maps and sets",
+   "Two pointers and sliding window",
+   "Stacks and queues",
+   "Binary search",
+   "Linked lists",
+   "Recursion and backtracking",
+   "Trees",
+   "Heaps and priority queues",
+   "Graphs: BFS and DFS",
+   "Dynamic programming basics",
+   "Mixed practice, timed"
+  ],
+  "links": [
+   {
+    "title": "Codebasics DSA playlist",
+    "url": "https://bit.ly/3uiW2Lf",
+    "type": "video"
+   },
+   {
+    "title": "LeetCode Top Interview 150",
+    "url": "https://leetcode.com/studyplan/top-interview-150/",
+    "type": "tool"
+   }
+  ],
+  "prompt": "Give me one {pattern} problem at a time, easy to medium. Let me explain my approach out loud first, then hint, never the full solution. Grade my approach like an interviewer."
+ },
  "shorts": {
   "title": "Career guidance in 60 seconds",
   "text": "Short answers to the questions learners ask us most. New ones are added as we publish them.",
@@ -267,12 +322,11 @@
    "phase": 0,
    "hours": 3,
    "skill": null,
-   "name": "Before you start: fit, study slot and LinkedIn",
+   "name": "Before you start: fit and study slot",
    "why": "Check that the role fits you before you invest months in it. The mindset: be an expert handyman. Strong fundamentals, wide knowledge of tools, and the judgement to pick the right tool for each job.",
    "topics": [
     "How ML, deep learning, Gen AI and agentic AI fit together",
     "A weekly study slot you protect",
-    "A professional LinkedIn profile, from day 1",
     "The Codebasics Discord for questions and a study partner"
    ],
    "skim": [],
@@ -362,7 +416,90 @@
     }
    ],
    "prompt": "I want to become an AI engineer. Ask me 10 questions about my background, interests and constraints, then tell me honestly whether this role fits me and why.",
-   "task": "Watch AI basics in one video, fix your weekly study slot, set up your LinkedIn profile and join the Discord."
+   "task": "Watch AI basics in one video, fix your weekly study slot and join the Discord."
+  },
+  {
+   "id": "linkedin",
+   "phase": 0,
+   "step": "approach",
+   "hours": 2,
+   "skill": "comms",
+   "name": "LinkedIn profile checklist",
+   "why": "LinkedIn is the busy street where recruiters walk. Set up the shop on day 1; your credibility builds week by week as you post what you build.",
+   "topics": [
+    "Clear photo and a simple banner",
+    "Headline: 'Aspiring AI Engineer | Python, RAG, Agents', not 'Student'",
+    "About: 3 lines on what you build and what you want next",
+    "Open to work turned on, with AI engineer roles",
+    "Skills: the top 5 from the job pulse",
+    "Featured: your GitHub, and each project as you ship it",
+    "Custom profile URL",
+    "Follow 10 AI engineers and companies you want to work for"
+   ],
+   "skim": [
+    "Photo and banner"
+   ],
+   "focus": [
+    "Headline",
+    "Featured section"
+   ],
+   "links": [
+    {
+     "title": "LinkedIn and ATS resume checklists (Codebasics)",
+     "url": "https://codebasics.io/resources/ai-engineer-roadmap-2026",
+     "type": "tool",
+     "note": "Download both checklists from this page"
+    },
+    {
+     "title": "How to build a professional network as a student or new grad",
+     "url": "https://careerservices.fas.harvard.edu/blog/2025/12/01/building-a-professional-network-in-a-digital-world-a-guide-for-college-students-and-new-grads/",
+     "type": "article"
+    }
+   ],
+   "prompt": "Review my LinkedIn headline, About section and Featured section for an aspiring AI engineer. Make it specific and honest, no buzzwords. Score it against this checklist.",
+   "task": "Tick every item on the checklist today. Then comment meaningfully on 3 AI posts every week."
+  },
+  {
+   "id": "network",
+   "phase": 0,
+   "step": "approach",
+   "hours": 2,
+   "skill": null,
+   "name": "Build your network from week 1",
+   "why": "Most jobs come through people, and you cannot build a network the week you need it. Start now, with peers on the same path, and you will refer each other later.",
+   "topics": [
+    "Your referral pool: a study group of 5 to 10 learners who agree to refer each other when one of you gets in",
+    "Connect with 5 people every week: AI engineers at target companies, alumni, Codebasics learners. Always with a short personal note",
+    "Give before you ask: comment on their posts, share their work, answer questions on Discord",
+    "Ask about their journey first, never for a referral in the first message",
+    "Keep a simple network tracker: name, company, how you met, last contact, how you helped",
+    "Meet people in person: meetups, hackathons, conferences"
+   ],
+   "skim": [],
+   "focus": [
+    "A study group that refers each other",
+    "5 new connections every week"
+   ],
+   "links": [
+    {
+     "title": "Codebasics Discord: find a study group partner",
+     "url": "https://discord.gg/r42Kbuk",
+     "type": "tool",
+     "note": "Use the partner and group finder channel"
+    },
+    {
+     "title": "Developer communities: long-term and short-term networking strategy (freeCodeCamp)",
+     "url": "https://www.freecodecamp.org/news/developer-community-guide/",
+     "type": "article"
+    },
+    {
+     "title": "How to build a tech network when you know no one (Cisco)",
+     "url": "https://talentbridge.cisco.com/blog/candidates/how-build-tech-network-when-you-know-no-one",
+     "type": "article"
+    }
+   ],
+   "prompt": "Help me write a short, personal LinkedIn connection note to an AI engineer at a company I admire. Ask one genuine question about their journey. No flattery, no request for a job.",
+   "task": "Join or start a study group of 5 on Discord this week, and send 5 personal connection notes. Repeat the 5 notes every week."
   },
   {
    "id": "python",
@@ -540,6 +677,277 @@
    ],
    "prompt": "Give me a 30-minute hands-on Git drill: create a repo, branch, make a conflict and resolve it. One step at a time.",
    "task": "Push your Python exercises to GitHub with a profile README."
+  },
+  {
+   "id": "sqlbasics",
+   "phase": 1,
+   "hours": 3,
+   "skill": "sql",
+   "name": "SQL and a database for your app",
+   "why": "Every AI feature runs inside a backend with a database. Learn enough SQL now to store and query your app's data.",
+   "topics": [
+    "SELECT, WHERE, GROUP BY, JOIN",
+    "SQLite or Postgres from Python",
+    "Store chat history and users in a table"
+   ],
+   "skim": [
+    "Installation"
+   ],
+   "focus": [
+    "GROUP BY and joins",
+    "Using a database from Python"
+   ],
+   "links": [
+    {
+     "title": "SQL tutorial",
+     "url": "https://www.youtube.com/watch?v=Rm0xH2Vpfi0",
+     "type": "video",
+     "length": "1:26:10",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "MySQL installation",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:13:06",
+       "title": "SELECT, WHERE, DISTINCT, LIKE, ORDER BY",
+       "skip_if": 2,
+       "t": 786
+      },
+      {
+       "at": "0:34:04",
+       "title": "MIN, MAX, AVG, GROUP BY",
+       "skip_if": 2,
+       "t": 2044
+      },
+      {
+       "at": "0:46:24",
+       "title": "HAVING, calculated columns",
+       "skip_if": 3,
+       "t": 2784
+      },
+      {
+       "at": "1:05:09",
+       "title": "SQL joins",
+       "skip_if": 3,
+       "t": 3909
+      }
+     ],
+     "len_s": 5170
+    },
+    {
+     "title": "SQLBolt (interactive)",
+     "url": "https://sqlbolt.com/",
+     "type": "tool"
+    }
+   ],
+   "prompt": "Give me 6 SQL exercises on a small chat-app database (users, chats, messages), easy to hard. Check my queries but do not write them for me.",
+   "task": "Store your LLM app's chat history in SQLite and answer 3 questions about it with SQL."
+  },
+  {
+   "id": "csfund",
+   "phase": 1,
+   "hours": 6,
+   "skill": null,
+   "for_stages": [
+    "student",
+    "fresher",
+    "nontech",
+    "break"
+   ],
+   "name": "CS fundamentals: OOP, databases, operating systems and networking",
+   "why": "Companies now pay engineers to debug, secure and scale AI-written code. That needs the basics: OOP, how databases work, processes and memory, and how the web works. Product-company interviews still ask them.",
+   "topics": [
+    "OOP: classes, inheritance, composition",
+    "Databases: indexes, transactions, normalisation",
+    "Operating systems: processes, threads, memory",
+    "Networking: HTTP, DNS, what happens when you open a URL"
+   ],
+   "skim": [],
+   "focus": [
+    "Indexes and transactions",
+    "Processes vs threads",
+    "HTTP and DNS"
+   ],
+   "links": [
+    {
+     "title": "Codebasics Python playlist: OOP videos",
+     "url": "https://bit.ly/3X6CCC7",
+     "type": "video",
+     "note": "Classes, inheritance and the rest of OOP"
+    },
+    {
+     "title": "Operating Systems: Three Easy Pieces (free book)",
+     "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+     "type": "article"
+    },
+    {
+     "title": "High Performance Browser Networking (free book)",
+     "url": "https://hpbn.co/",
+     "type": "article"
+    },
+    {
+     "title": "Harvard CS50 (free)",
+     "url": "https://cs50.harvard.edu/x/",
+     "type": "course"
+    }
+   ],
+   "prompt": "Quiz me on CS fundamentals the way a product-company interviewer would: OOP, database indexes and transactions, processes vs threads, and what happens when I open a URL. One question at a time, then grade me.",
+   "task": "Explain processes vs threads, a database index, and what happens when you open a URL, in 3 lines each, out loud."
+  },
+  {
+   "id": "aicoding",
+   "phase": 1,
+   "hours": 3,
+   "skill": null,
+   "name": "Coding with AI agents: Claude Code and Cursor",
+   "why": "Half of an engineer's day is now describing work to coding agents and reviewing what they write. Use them well, and never ship code you cannot explain.",
+   "topics": [
+    "Plan first, then build in small steps",
+    "Review every change and run the tests",
+    "Project rules files: CLAUDE.md and Cursor rules",
+    "Fixing a bug in a large codebase with an agent",
+    "When to switch the agent off and write it yourself"
+   ],
+   "skim": [],
+   "focus": [
+    "Plan before code",
+    "Review every diff"
+   ],
+   "links": [
+    {
+     "title": "Claude Code crash course for beginners",
+     "url": "https://www.youtube.com/watch?v=HpnISrNvo0U",
+     "type": "video",
+     "length": "0:28:27",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:00:52",
+       "title": "Install Claude Code",
+       "skip_if": 1,
+       "t": 52
+      },
+      {
+       "at": "0:01:49",
+       "title": "Build a finance app",
+       "t": 109
+      },
+      {
+       "at": "0:09:53",
+       "title": "Migrate the app to Node.js",
+       "t": 593
+      },
+      {
+       "at": "0:13:42",
+       "title": "Modes in Claude Code",
+       "t": 822
+      },
+      {
+       "at": "0:15:18",
+       "title": "Fixing bugs with Claude Code",
+       "t": 918
+      },
+      {
+       "at": "0:18:38",
+       "title": "The claude.md file",
+       "t": 1118
+      },
+      {
+       "at": "0:20:57",
+       "title": "Structured logging",
+       "t": 1257
+      },
+      {
+       "at": "0:22:35",
+       "title": "Git commands via Claude",
+       "t": 1355
+      },
+      {
+       "at": "0:25:21",
+       "title": "Skills in Claude Code",
+       "t": 1521
+      }
+     ],
+     "len_s": 1707
+    },
+    {
+     "title": "Cursor crash course: AI coding on a large codebase",
+     "url": "https://www.youtube.com/watch?v=5tvsM6l7TiU",
+     "type": "video",
+     "length": "0:45:04",
+     "note": "Watch one of the two, whichever tool you use",
+     "chapters": [
+      {
+       "at": "0:00:00",
+       "title": "Introduction",
+       "skip_if": 1,
+       "t": 0
+      },
+      {
+       "at": "0:00:52",
+       "title": "Install Cursor",
+       "skip_if": 1,
+       "t": 52
+      },
+      {
+       "at": "0:01:36",
+       "title": "Plan and agent mode",
+       "t": 96
+      },
+      {
+       "at": "0:02:50",
+       "title": "Build a website",
+       "t": 170
+      },
+      {
+       "at": "0:14:26",
+       "title": "Fix a bug in a large codebase",
+       "t": 866
+      },
+      {
+       "at": "0:22:36",
+       "title": "Implement a feature",
+       "t": 1356
+      },
+      {
+       "at": "0:24:38",
+       "title": "Git commits for context",
+       "t": 1478
+      },
+      {
+       "at": "0:28:14",
+       "title": "Cursor commands",
+       "t": 1694
+      },
+      {
+       "at": "0:31:05",
+       "title": "Cursor rules",
+       "t": 1865
+      },
+      {
+       "at": "0:34:17",
+       "title": "Context7 MCP server",
+       "t": 2057
+      },
+      {
+       "at": "0:36:25",
+       "title": "Humans as orchestrators",
+       "t": 2185
+      }
+     ],
+     "len_s": 2704
+    }
+   ],
+   "prompt": "Here is a diff my coding agent wrote. Act as a strict senior reviewer: find bugs, security issues and anything I would not be able to explain in an interview.",
+   "task": "Use a coding agent to add one feature to your LLM app, then explain every changed line out loud."
   },
   {
    "id": "llm",
@@ -765,6 +1173,71 @@
    "task": "Explain the two stages of RAG, and build a tiny RAG over 5 PDFs with citations."
   },
   {
+   "id": "advrag",
+   "phase": 2,
+   "hours": 4,
+   "skill": "llm",
+   "name": "Advanced RAG: hybrid search, re-ranking, graph and SQL RAG",
+   "why": "Basic RAG breaks on real company data. Hybrid search and re-ranking fix most of it; SQL and graph RAG handle numbers and relationships.",
+   "topics": [
+    "Hybrid search: keywords (BM25) plus vectors",
+    "Re-ranking the top results",
+    "SQL RAG for questions about numbers",
+    "Graph RAG for relationships",
+    "When vectorless RAG is enough"
+   ],
+   "skim": [],
+   "focus": [
+    "Hybrid search",
+    "Re-ranking",
+    "Measuring the before and after"
+   ],
+   "links": [
+    {
+     "title": "RAG explained: types of RAG",
+     "url": "https://www.youtube.com/watch?v=dDkynerzV-Q",
+     "type": "video",
+     "length": "0:14:36",
+     "chapters": [
+      {
+       "at": "0:08:16",
+       "title": "Types of RAG",
+       "t": 496
+      },
+      {
+       "at": "0:13:49",
+       "title": "Reference material",
+       "t": 829
+      }
+     ],
+     "len_s": 876
+    },
+    {
+     "title": "We built a RAG system for a real client (hybrid RAG at AtliQ)",
+     "url": "https://www.youtube.com/watch?v=-TlA_89Djkg",
+     "type": "video",
+     "length": "0:29:34",
+     "len_s": 1774
+    },
+    {
+     "title": "Gen AI course: SQL question-answering project",
+     "url": "https://www.youtube.com/watch?v=d4yCWBGFCEs",
+     "type": "video",
+     "length": "3:19:26",
+     "chapters": [
+      {
+       "at": "2:28:25",
+       "title": "Project 2: retail Q&A tool over SQL",
+       "t": 8905
+      }
+     ],
+     "len_s": 11966
+    }
+   ],
+   "prompt": "My RAG chatbot answers wrong on 6 of my 20 test questions. Help me find out which are retrieval failures and which are generation failures, then pick the fix for each.",
+   "task": "Add hybrid search and a re-ranker to your Mission 1 chatbot and show the before and after scores."
+  },
+  {
    "id": "web",
    "phase": 3,
    "hours": 4,
@@ -953,20 +1426,21 @@
   {
    "id": "data",
    "phase": 4,
-   "hours": 6,
+   "hours": 4,
    "skill": "sql",
-   "name": "Data handling and just-enough statistics",
-   "why": "You need clean data and enough statistics to know when a model's numbers are lying to you.",
+   "name": "Pandas and just-enough statistics",
+   "why": "You need clean data and enough statistics to know when a model's numbers are lying to you. You learned SQL in Phase 1; here you use it on real data.",
    "topics": [
-    "Pandas, NumPy and SQL: select, filter, group by, joins",
+    "Pandas and NumPy: load, clean, group, merge",
+    "SQL practice on the mission dataset",
     "Mean, variance, distributions",
     "Correlation vs causation, p-values in plain words"
    ],
    "skim": [
-    "SQL SELECT and WHERE"
+    "Pandas basics"
    ],
    "focus": [
-    "GROUP BY and joins",
+    "Pandas merges",
     "Correlation vs causation"
    ],
    "links": [
@@ -1439,17 +1913,81 @@
    "task": "Track 3 experiments in MLflow and sketch the production design of your agent."
   },
   {
+   "id": "cost",
+   "phase": 5,
+   "hours": 3,
+   "skill": "llm",
+   "name": "Evaluation, latency and cost optimization",
+   "why": "A working demo is easy. Jobs go to people who can show accuracy, latency and cost per request, and bring them down. Interviewers now ask this every time.",
+   "topics": [
+    "Measure accuracy, p95 latency and token cost per request",
+    "Prompt caching and semantic caching",
+    "Route easy requests to smaller, cheaper models",
+    "Streaming, batching and fallbacks",
+    "Budgets and alerts"
+   ],
+   "skim": [],
+   "focus": [
+    "Cost per request",
+    "Caching",
+    "Model routing"
+   ],
+   "links": [
+    {
+     "title": "AI system design: caching, routing and fallbacks",
+     "url": "https://www.youtube.com/watch?v=S6jy0T85DFs",
+     "type": "video",
+     "length": "0:43:12",
+     "until": "0:42:51",
+     "chapters": [
+      {
+       "at": "0:13:59",
+       "title": "Semantic cache",
+       "t": 839
+      },
+      {
+       "at": "0:23:15",
+       "title": "Model router, orchestrator",
+       "t": 1395
+      },
+      {
+       "at": "0:30:03",
+       "title": "Fallback provider",
+       "t": 1803
+      },
+      {
+       "at": "0:35:14",
+       "title": "Observability and monitoring",
+       "t": 2114
+      }
+     ],
+     "len_s": 2592,
+     "until_s": 2571
+    },
+    {
+     "title": "JEV explained: cheaper decisions than an LLM",
+     "url": "https://www.youtube.com/watch?v=_yD790y_gq4",
+     "type": "video",
+     "length": "0:17:06",
+     "len_s": 1026
+    }
+   ],
+   "prompt": "Here is my agent's prompt, model and traffic. Estimate the cost per 1,000 requests, then show me what to cache, what to route to a smaller model and what to cut. Show before and after numbers.",
+   "task": "Report accuracy, p95 latency and cost per 1,000 requests for your Mission 2 agent, then cut the cost by at least 30%."
+  },
+  {
    "id": "security",
-   "phase": 6,
+   "phase": 5,
    "hours": 3,
    "skill": null,
-   "name": "AI security basics",
-   "why": "Prompt injection, data leakage and over-powered agents are how AI apps get attacked.",
+   "name": "AI security and red-teaming",
+   "why": "Prompt injection, data leakage and over-powered agents are how AI apps get attacked. Attack your own app before someone else does.",
    "topics": [
     "Prompt injection",
     "Sensitive data leakage",
     "Excessive agent permissions",
-    "Securing MCP servers"
+    "Securing MCP servers",
+    "Red-teaming your own app"
    ],
    "skim": [],
    "focus": [
@@ -1471,18 +2009,17 @@
    "phase": 6,
    "hours": 3,
    "skill": "llm",
-   "name": "Context engineering, cost and latency",
-   "why": "Deciding what goes into the context window keeps agents reliable. Caching and routing keep them cheap.",
+   "name": "Context engineering and harness design",
+   "why": "Deciding what goes into the context window keeps long-running agents reliable.",
    "topics": [
     "What goes into the context window, long conversations, agent memory",
     "Tool and instruction design",
-    "Prompt caching, routing easy requests to smaller models, batching",
-    "Tracking token cost per request"
+    "Agent harness: tools, memory and recovery"
    ],
    "skim": [],
    "focus": [
     "Context design",
-    "Caching and model routing"
+    "Agent memory"
    ],
    "links": [
     {
@@ -1496,36 +2033,10 @@
      "type": "video",
      "length": "0:24:19",
      "len_s": 1459
-    },
-    {
-     "title": "AI system design: cost, latency and quality trade-offs",
-     "url": "https://www.youtube.com/watch?v=S6jy0T85DFs",
-     "type": "video",
-     "length": "0:43:12",
-     "until": "0:35:14",
-     "chapters": [
-      {
-       "at": "0:13:59",
-       "title": "Semantic cache",
-       "t": 839
-      },
-      {
-       "at": "0:23:15",
-       "title": "Model router, orchestrator",
-       "t": 1395
-      },
-      {
-       "at": "0:30:03",
-       "title": "Fallback provider",
-       "t": 1803
-      }
-     ],
-     "len_s": 2592,
-     "until_s": 2114
     }
    ],
-   "prompt": "Here is my agent's prompt and tools. Show me what to cut, cache or route to a smaller model, and estimate the cost per request before and after.",
-   "task": "Cut your agent's cost per request with caching and model routing, and report the before and after numbers."
+   "prompt": "Here is my agent's system prompt, tools and a long conversation. Show me what to keep, summarise or drop at each step so it stays reliable for 50 steps.",
+   "task": "Run your agent for a 50-step task without it losing track, and write down what you kept in context and why."
   },
   {
    "id": "finetune",
@@ -1703,20 +2214,23 @@
    "phase": 7,
    "hours": 4,
    "skill": null,
-   "name": "Cold messages, cold calls and referrals",
-   "why": "Do not wait for replies to job ads. Reach the people who hire, with proof: short messages, one project link, a polite follow-up.",
+   "name": "Cold emails, cold messages, cold calls and referrals",
+   "why": "Do not wait for replies to job ads. Reach the people who hire, with proof: short, personal, one project link, one polite follow-up. Then ask your network pool for referrals.",
    "topics": [
-    "Pick 30 companies from this week's job list",
-    "Cold message the hiring manager",
+    "Pick 30 companies from this week's job list and find the hiring manager",
+    "Find their email: the company site, LinkedIn, or the company's email pattern",
+    "Cold email in 4 lines: who you are, why this company, one project that proves it, a small ask",
+    "A subject line that is specific, not 'Job application'",
+    "Cold LinkedIn message: shorter, same 4 lines",
     "A 60-second cold call",
-    "Ask for referrals",
-    "Follow up once after 5 days"
+    "Ask your network pool for referrals, and refer them back",
+    "Follow up once after 5 to 7 days, then move on"
    ],
    "skim": [
     "Mass applying"
    ],
    "focus": [
-    "One project link in every message",
+    "One project link in every email",
     "Follow up once, politely"
    ],
    "links": [
@@ -1724,6 +2238,26 @@
      "title": "This week's AI engineer jobs (from the job pulse)",
      "url": "https://github.com/codebasics-all/ai-engineer-mission-map/blob/main/data/ai-engineer-jobs.csv",
      "type": "tool"
+    },
+    {
+     "title": "Cold email templates for job seekers (Hunter)",
+     "url": "https://hunter.io/templates/networking/job",
+     "type": "tool"
+    },
+    {
+     "title": "How to ace a cold email, according to hiring experts (CNBC)",
+     "url": "https://www.cnbc.com/2023/07/03/how-to-ace-a-cold-email-according-to-hiring-experts.html",
+     "type": "article"
+    },
+    {
+     "title": "Email templates for hiring managers (Workable)",
+     "url": "https://resources.workable.com/career-center/4-templates-for-emails-to-hiring-managers/",
+     "type": "article"
+    },
+    {
+     "title": "How to use your network to get a job, with a referral note example",
+     "url": "https://dev.to/launchdarkly/how-to-use-your-network-to-get-a-job-4j08",
+     "type": "article"
     },
     {
      "title": "AI engineer jobs on LinkedIn",
@@ -1741,8 +2275,53 @@
      "type": "tool"
     }
    ],
-   "prompt": "Here is a job post and my best project. Write a cold LinkedIn message to the hiring manager in under 80 words, then a 60-second cold call script. Plain words, no flattery.",
-   "task": "This week: 10 cold messages, 3 cold calls, 3 referral requests and 10 matched applications. Track every one."
+   "prompt": "Here is a job post and my best project. Write a cold email to the hiring manager: a specific subject line and 4 short lines (who I am, why this company, one project link, a small ask). Then a 40-word LinkedIn version and a 60-second cold call script. Plain words, no flattery.",
+   "task": "This week: 10 cold emails or messages, 3 cold calls, 3 referral requests from your network pool and 10 matched applications. Track every one."
+  },
+  {
+   "id": "mentoring",
+   "phase": 7,
+   "hours": 3,
+   "skill": null,
+   "name": "Mentoring and leadership (core skill)",
+   "why": "Job posts ask for mentoring and leadership even at junior levels, and helping others is how you get noticed. Mentoring also sharpens your own skills: you learn twice by teaching once.",
+   "topics": [
+    "Answer 10 questions a week on Discord or in your study group",
+    "Run one study session or code review for your group",
+    "Teach what you learn: a short post or video for every project",
+    "Pair with someone a few weeks behind you",
+    "Find your own mentor: a senior engineer you check in with once a month",
+    "Lead a small open-source contribution or a hackathon team"
+   ],
+   "skim": [],
+   "focus": [
+    "Teach what you learn",
+    "Run one study session"
+   ],
+   "links": [
+    {
+     "title": "Mentoring software engineers (The Pragmatic Engineer)",
+     "url": "https://blog.pragmaticengineer.com/mentoring/",
+     "type": "article"
+    },
+    {
+     "title": "Ultimate guide to mentorship for software engineers (daily.dev)",
+     "url": "https://daily.dev/blog/mentorship-guide-software-engineers",
+     "type": "article"
+    },
+    {
+     "title": "StaffEng: guides to technical leadership",
+     "url": "https://staffeng.com/guides/",
+     "type": "article"
+    },
+    {
+     "title": "Codebasics Discord: help others",
+     "url": "https://discord.gg/r42Kbuk",
+     "type": "tool"
+    }
+   ],
+   "prompt": "I am running a 45-minute study session on RAG for 5 learners. Help me plan it: one explanation, one hands-on exercise, and 3 questions to check understanding. Then give me feedback on how I explain chunking.",
+   "task": "Answer 10 questions on Discord, run one study session for your group, and write one post teaching what you built."
   }
  ],
  "missions": [
@@ -1815,11 +2394,12 @@
     "Simple chat UI in Streamlit",
     "Score your chatbot on at least 20 test questions with expected answers"
    ],
-   "stretch": "Add hybrid search (keywords + vectors) and a re-ranker. Show the before and after scores.",
+   "stretch": "Add SQL RAG or graph RAG for one type of question. Show the before and after scores.",
    "interview": [
     "How did you choose chunk size and overlap?",
     "Where can access control leak data in a RAG system?",
-    "A wrong answer: was it retrieval or generation? How do you tell?"
+    "A wrong answer: was it retrieval or generation? How do you tell?",
+    "How would you serve this to 10,000 users at the same time? Walk through caching, queues, rate limits, autoscaling and cost."
    ],
    "bullet": "Built a citation-grounded RAG chatbot over {co} {docs} with role-based access control, evaluated on 50 questions.",
    "insight": "At AtliQ, 30 to 40% of AI projects need some form of RAG. This is the most hireable project you can build."
@@ -1887,7 +2467,8 @@
    "interview": [
     "Why an agent here and not a fixed workflow?",
     "How do you stop an irreversible wrong action?",
-    "What does MCP give you over plain function calls?"
+    "What does MCP give you over plain function calls?",
+    "How would you serve this to 10,000 users at the same time? Walk through caching, queues, rate limits, autoscaling and cost."
    ],
    "bullet": "Built a LangGraph agent with a custom MCP server to triage 500 {ticket} for {co}, with human-in-the-loop for risky actions.",
    "insight": "Everyone is talking about agents. Very few freshers can show one with guardrails."
@@ -1957,7 +2538,8 @@
    "interview": [
     "Is statistical ML dead in the Gen AI era? Defend it with this project.",
     "Precision or recall: which mattered more here?",
-    "How did you decide what goes to the LLM?"
+    "How did you decide what goes to the LLM?",
+    "How would you serve this to 10,000 users at the same time? Walk through caching, queues, rate limits, autoscaling and cost."
    ],
    "bullet": "Designed a hybrid regex + ML + LLM classifier for {co} {logs}, cutting LLM calls by over 80% at the same accuracy; served via FastAPI and tracked in MLflow.",
    "insight": "This is the project that shows judgement, the \"expert handyman\" picking the right tool."
@@ -2026,12 +2608,13 @@
    "interview": [
     "Walk me through git push to live.",
     "How do you monitor an LLM app in production?",
-    "Your cloud bill doubled overnight. Where do you look first?"
+    "Your cloud bill doubled overnight. Where do you look first?",
+    "How would you serve this to 10,000 users at the same time? Walk through caching, queues, rate limits, autoscaling and cost."
    ],
    "bullet": "Deployed {co} AI services on Azure/AWS with Docker, GitHub Actions CI/CD and cost and latency monitoring; contributed to an open-source AI repo.",
    "insight": "Azure topped our AI job analysis for cloud. A live link on your resume is an unfair advantage."
   }
  ],
- "version": "2026.12.14.0749",
+ "version": "2026.12.14.1600",
  "updated": "14 Dec 2026"
 }

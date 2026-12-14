@@ -10,6 +10,7 @@ import yaml
 SRC, OUT, PACK = "content/mission-map.yaml", "content/mission-map.json", "content/CONTENT-PACK.md"
 SKILLS = {"python", "dsa", "git", "sql", "stats", "ml", "genai", "llm", "web", "cloud", "comms"}
 TYPES = {"video", "course", "docs", "article", "tool"}
+STAGES = {"student", "fresher", "tech", "data", "nontech", "break"}
 TS = re.compile(r"^(\d+:)?\d{1,2}:\d{2}$")
 errors = []
 
@@ -88,6 +89,11 @@ def main():
             err(w, "hours must be a number above 0")
         if b.get("skill") and b["skill"] not in SKILLS:
             err(w, f"skill must be one of {sorted(SKILLS)} or empty")
+        if b.get("step") not in (None, "approach"):
+            err(w, "step can only be approach (or left out)")
+        for st in b.get("for_stages") or []:
+            if st not in STAGES:
+                err(w, f"for_stages: unknown stage '{st}', use {sorted(STAGES)}")
         for l in b.get("links") or []:
             check_link(w, l)
     codes = []
@@ -104,6 +110,18 @@ def main():
     for k, v in (d.get("skill_map") or {}).items():
         if isinstance(v, str) and re.fullmatch(r"[a-z0-9]+", v) and v not in ids:
             err(f"skill_map '{k}'", f"no block with id '{v}'")
+    dt = d.get("dsa_track")
+    if dt:
+        ids_o = [o.get("id") for o in dt.get("options") or []]
+        if not ids_o or dt.get("default") not in ids_o:
+            err("dsa_track", "needs options, and default must be one of their ids")
+        for o in dt.get("options") or []:
+            if not isinstance(o.get("hours"), (int, float)) or o["hours"] < 0:
+                err(f"dsa_track option '{o.get('id')}'", "hours must be 0 or more")
+        if not dt.get("patterns"):
+            err("dsa_track", "needs a list of patterns")
+        for l in dt.get("links") or []:
+            check_link("dsa_track", l)
     sh = d.get("shorts") or {}
     seen_s = set()
     for i, it in enumerate(sh.get("items") or []):

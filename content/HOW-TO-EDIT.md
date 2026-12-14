@@ -18,12 +18,15 @@ If something is wrong (a missing link, a bad timestamp, broken indentation), the
 |---|---|
 | Change a video, playlist or doc link | `blocks` → the block → `links` |
 | Say which parts of a video to skip | `chapters`: `at`, `title`, `skip_if` (1 basic, 2 intermediate, 3 expert) |
-| Add or remove a learning block | Copy a block, give it a new `id`, set `phase` 1 to 5 and `hours` |
+| Add or remove a learning block | Copy a block, give it a new `id`, set `phase` (0 to 7, see `phases`) and `hours` |
 | Change hours | `hours` (beginner level; Customize shortens it for people who know the skill) |
 | Change a mission | `missions` → `M1` to `M4`: title, scenario, build steps, interview questions |
 | Change the Learn / Do / Show / Approach text | `steps` |
 | Change the cohort box | `cohort` (title, points, date note, waitlist link) |
 | Add or remove a career guidance Short | `shorts` → `items`: the YouTube id (after /shorts/ in the link) and a title. Newest first |
+| Show a block as an Approach task (LinkedIn, networking) | add `step: approach` to the block |
+| Give a block only to some learners | `for_stages`: any of student, fresher, tech, data, nontech, break. Everyone else sees it in Go deeper |
+| Change the weekly DSA track | `dsa_track`: the Customize question, `options` (hours per week for each target), `patterns` (one per week), links and prompt |
 | Link a job skill to where it is taught | `skill_map`: job skill name → block `id`, mission (`M1` to `M4`), or plain text |
 
 ## Keep in sync with the courses
