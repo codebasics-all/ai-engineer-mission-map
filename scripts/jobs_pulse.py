@@ -27,21 +27,22 @@ from concurrent.futures import ThreadPoolExecutor
 TOKEN = os.environ.get("APIFY_TOKEN", "")
 API = "https://api.apify.com/v2"
 KEYWORDS = [k.strip() for k in os.environ.get("JOB_KEYWORDS", "AI Engineer,LLM Engineer,Generative AI Engineer,Agentic AI Engineer").split(",") if k.strip()]
-# (source, country, actor, input builder, posts to fetch in total across all keywords)
+# (source, country, actor, input builder, posts to fetch in total across all keywords).
+# The 4 search terms return many of the same posts, so fetch about 3x each country's share.
 LI = lambda loc: (lambda kw, n: {"keywords": kw, "location": loc, "datePosted": "r2592000", "limit": n})
 SOURCES = [
     ("LinkedIn", "India", "valig~linkedin-jobs-scraper", LI("India"), 240),
-    ("LinkedIn", "United States", "valig~linkedin-jobs-scraper", LI("United States"), 280),
-    ("LinkedIn", "United Kingdom", "valig~linkedin-jobs-scraper", LI("United Kingdom"), 200),
-    ("LinkedIn", "Germany", "valig~linkedin-jobs-scraper", LI("Germany"), 120),
-    ("LinkedIn", "Canada", "valig~linkedin-jobs-scraper", LI("Canada"), 120),
-    ("LinkedIn", "Singapore", "valig~linkedin-jobs-scraper", LI("Singapore"), 80),
-    ("LinkedIn", "UAE", "valig~linkedin-jobs-scraper", LI("United Arab Emirates"), 80),
-    ("LinkedIn", "Australia", "valig~linkedin-jobs-scraper", LI("Australia"), 80),
+    ("LinkedIn", "United States", "valig~linkedin-jobs-scraper", LI("United States"), 450),
+    ("LinkedIn", "United Kingdom", "valig~linkedin-jobs-scraper", LI("United Kingdom"), 320),
+    ("LinkedIn", "Germany", "valig~linkedin-jobs-scraper", LI("Germany"), 200),
+    ("LinkedIn", "Canada", "valig~linkedin-jobs-scraper", LI("Canada"), 220),
+    ("LinkedIn", "Singapore", "valig~linkedin-jobs-scraper", LI("Singapore"), 110),
+    ("LinkedIn", "UAE", "valig~linkedin-jobs-scraper", LI("United Arab Emirates"), 160),
+    ("LinkedIn", "Australia", "valig~linkedin-jobs-scraper", LI("Australia"), 130),
     ("Naukri", "India", "valig~naukri-jobs-scraper", lambda kw, n: {"keywords": kw, "jobAge": "30", "sort": "f", "limit": n}, 240),
     ("Indeed", "India", "valig~indeed-jobs-scraper", lambda kw, n: {"title": kw, "country": "in", "datePosted": "14", "limit": n}, 120),
-    ("Indeed", "United States", "valig~indeed-jobs-scraper", lambda kw, n: {"title": kw, "country": "us", "datePosted": "14", "limit": n}, 160),
-    ("Glassdoor", "United States", "valig~glassdoor-jobs-scraper", lambda kw, n: {"keywords": kw, "location": "United States", "daysOld": 30, "sortBy": "date_desc", "limit": n}, 120),
+    ("Indeed", "United States", "valig~indeed-jobs-scraper", lambda kw, n: {"title": kw, "country": "us", "datePosted": "14", "limit": n}, 220),
+    ("Glassdoor", "United States", "valig~glassdoor-jobs-scraper", lambda kw, n: {"keywords": kw, "location": "United States", "daysOld": 30, "sortBy": "date_desc", "limit": n}, 180),
 ]
 QUOTA = {"India": 300, "United States": 300, "United Kingdom": 130, "Germany": 70, "Canada": 70, "Singapore": 45, "UAE": 45, "Australia": 40}
 KEEP = sum(QUOTA.values())   # 1,000
