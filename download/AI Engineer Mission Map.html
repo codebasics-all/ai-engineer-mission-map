@@ -322,6 +322,31 @@ footer{margin-top:96px}
 .tut ol{margin:12px 0 0;padding:0;list-style:none;columns:2;column-gap:24px}
 .tut ol li{margin:0 0 6px;break-inside:avoid;font-size:14px}
 .tut ol a{font:700 12px var(--b);color:var(--blue);margin-right:8px;text-decoration:none;background:#EEF4FF;border-radius:6px;padding:2px 6px}
+#trk .card{display:block}
+#trkView{min-width:0;margin-top:20px;border-top:1px solid #EEF0F5;padding-top:16px}
+.tvh{width:100%;display:flex;align-items:center;gap:12px;background:#F6FBF8;border:1px solid #D5EFE1;border-radius:14px;padding:12px 16px;cursor:pointer;text-align:left;font:inherit;color:var(--ink)}
+.tvh>span{flex:1;display:flex;flex-direction:column}.tvh small{color:var(--muted);font-size:13px}
+.tvh>svg:first-child{color:#10B981}.tvh>svg:last-child{transition:transform .2s}
+.tvh[aria-expanded=true]>svg:last-child{transform:rotate(180deg)}
+.tvb{margin-top:14px}
+.tvtabs{display:inline-flex;background:#F3F5F9;border-radius:10px;padding:3px;gap:2px;margin-bottom:14px}
+.tvtabs button{border:0;background:transparent;font:700 13px var(--b);color:var(--muted);padding:7px 14px;border-radius:8px;cursor:pointer}
+.tvtabs button.on{background:#fff;color:#0F7A55;box-shadow:0 1px 3px rgba(16,24,40,.12)}
+.tvt{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.tvt>div{min-width:0;background:#F4F8FF;border-radius:14px;padding:14px;text-align:center}
+.tvt b{display:block;font:800 26px var(--h);color:var(--blue)}.tvt span{font-size:12px;color:var(--muted)}
+.tvs{overflow:auto;max-height:480px;border:1px solid #EEF0F5;border-radius:12px}
+.tvs th{position:sticky;top:0;z-index:1}
+.tvs table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+.tvs th{background:#1E2A4A;color:#fff;text-align:left;font-weight:700;padding:9px 12px;white-space:nowrap}
+.tvs td{padding:9px 12px;border-top:1px solid #F0F2F7;white-space:nowrap}
+.tvs td:first-child{white-space:normal;font-weight:600}
+.tvs tr.cur td{background:#FFFBEA}.tvs td small{font:800 10px var(--b);color:#B45309;text-transform:uppercase;margin-left:4px}
+.pb{display:inline-block;width:70px;height:6px;background:#EEF0F5;border-radius:4px;margin-right:8px;vertical-align:middle;overflow:hidden}.pb i{display:block;height:100%;background:#10B981}
+.stt{font-weight:700;font-size:12px;padding:2px 8px;border-radius:6px;background:#F1F3F7;color:var(--muted)}
+.stt.ok{background:#E7F8EF;color:#15803D}.stt.bad{background:#FDECEC;color:#B42318}
+.tvn{margin:12px 0 0;font-size:14px}.tvn b{color:var(--ink);margin-right:6px}
+.tvf{margin:10px 0 0;font-size:12px;color:var(--muted)}
 @media (max-width:760px){
   .wrap{padding:0 20px}
   .hero{padding:44px 0 4px}
@@ -340,6 +365,7 @@ footer{margin-top:96px}
   .seg button{padding:7px 2px;font-size:11.5px}
   .tut{grid-template-columns:1fr;padding:18px}
   .tut ol{columns:1}
+  .tvt{grid-template-columns:1fr 1fr}
 }
 </style>
 </head>
@@ -388,7 +414,7 @@ footer{margin-top:96px}
 
   <section class="sect" id="trk">
     <div class="sh"><div><h2>Track it in Excel</h2><p>No login. Your progress lives in one Excel file on your laptop.</p></div></div>
-    <div class="card"><div id="trkBox"></div></div>
+    <div class="card"><div id="trkBox"></div><div id="trkView" class="hide"></div></div>
     <input type="file" id="trkFile" accept=".xlsx" class="hide">
   </section>
 
@@ -4017,7 +4043,7 @@ let CONTENT={version:CONFIG.version,updated:'',source:'built-in'};
 let S={skills:{},prefs:{name:'',stage:'fresher',domain:'retail',hours:20,start:todayISO()},progress:{},generated:false,profile:null};
 let REGION='all';
 function load(){try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);S=Object.assign(S,o);S.prefs=Object.assign({},S.prefs,o.prefs||{})}}catch(e){}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof scheduleWrite==='function')scheduleWrite()}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof scheduleWrite==='function')scheduleWrite();if(typeof renderTrkView==='function')renderTrkView()}
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('on'),2600)}
 const dom=()=>DOMAINS[S.prefs.domain]||DOMAINS.retail;
 const done=k=>!!S.progress[k];
@@ -4241,7 +4267,7 @@ function renderAll(scroll){renderSteps();renderPlan(scroll);renderPulse();render
 const FS=typeof window.showOpenFilePicker==='function'&&typeof window.showSaveFilePicker==='function';
 const XL_TYPES=[{description:'Excel tracker',accept:{'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet':['.xlsx']}}];
 const TRK_NAME='AI Engineer Mission Map Tracker.xlsx';
-let fileHandle=null,pendingHandle=null,saveTimer=null,lastSaved=null,trkError='',writing=false,dirty=false;
+let trkLoaded=false,trkTab='dash',trkOpen=false,fileHandle=null,pendingHandle=null,saveTimer=null,lastSaved=null,trkError='',writing=false,dirty=false;
 const idb=(()=>{let p;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open('cb-mission-map',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
   return{get:k=>open().then(db=>new Promise(res=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>res(null)})).catch(()=>null),
          set:(k,v)=>open().then(db=>new Promise(res=>{const tx=db.transaction('kv','readwrite');tx.objectStore('kv').put(v,k);tx.oncomplete=()=>res(true);tx.onerror=()=>res(false)})).catch(()=>false),
@@ -4286,7 +4312,7 @@ function applyTracker(d){
   if(d.blank&&S.generated){toast('Starter tracker connected. Your plan is now saved into it.');return}
   for(const [k,v] of Object.entries(d.prefs))if(v!==''&&v!=null)S.prefs[k]=v;
   if(d.profile&&(d.profile.headline||d.profile.years!=null))S.profile=Object.assign({source:'your Excel tracker'},S.profile||{},d.profile);
-  S.skills=Object.assign({},S.skills,d.skills);S.progress=d.progress;S.generated=true;
+  S.skills=Object.assign({},S.skills,d.skills);S.progress=d.progress;S.generated=true;trkLoaded=true;
   try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
   initPrefs();renderRates();renderMissions();renderPlan(true);
 }
@@ -4336,13 +4362,50 @@ function renderTrk(){
   if(trkError)sub+=`<div style="color:#B0256A;margin-top:4px;font-weight:700">${esc(trkError)}</div>`;
   box.innerHTML=`<div class="conn ${on?'on':''}"><span class="cnode" title="Mission Map page">${ic('route')}</span><span class="wire"><i></i><i></i><i></i></span><span class="cnode xlnode" title="Excel tracker">${ic('file-spreadsheet')}</span></div>
    <div class="msg"><b>${title}</b><span>${sub}</span></div><div class="row">${btns}</div>`;
-  wireTrk();
+  wireTrk();renderTrkView();
   const chip=$('#trkChip');if(chip)chip.innerHTML=on?`<span class="chip teal">${ic('file-spreadsheet')}Excel synced${t?' '+t:''}</span>`:`<span class="chip grey">${ic('file-spreadsheet')}Excel not connected</span>`;
 }
 function wireTrk(){$$('[data-trk]').forEach(b=>b.onclick=async()=>{const a=b.dataset.trk;
   if(a==='new')createTracker();else if(a==='open')openTracker();else if(a==='down')downloadTracker();else if(a==='save')writeTracker();
   else if(a==='off')disconnectTracker();else if(a==='re'&&pendingHandle){try{await loadFrom(pendingHandle)}catch(e){toast(e.message)}}})}
 async function initTracker(){wireTrk();if(FS){const h=await idb.get('trk');if(h&&h.getFile){pendingHandle=h;renderTrk()}}}
+
+/* ---- Tracker view on the page: mirrors the Excel Dashboard, Plan and Weekly sheets ---- */
+function renderTrkView(){
+  const el=$('#trkView');if(!el)return;
+  if(!(fileHandle||trkLoaded)){el.innerHTML='';el.classList.add('hide');return}
+  el.classList.remove('hide');
+  const pl=buildPlan(),fs=pl.funds.filter(f=>f.st!=='skip'&&f.st!=='optional'),fd=fs.filter(f=>done('f:'+f.id)).length;
+  const mk=pl.ms.flatMap(m=>mKeys(m)),md=mk.filter(done).length;
+  const pc=(a,b)=>b?Math.round(a/b*100):0,all=pc(fd+md,fs.length+mk.length);
+  const now=new Date(),keys=fs.map(f=>'f:'+f.id).concat(mk),dsa=pl.funds.filter(f=>f.gate==='dsa'&&f.st!=='skip');
+  const ws=weekSeries(pl).weeks.map(w=>{const a=new Date(w.start),b=new Date(a.getTime()+7*864e5);
+    const wk=keys.filter(k=>S.progress[k]&&new Date(S.progress[k])>=a&&new Date(S.progress[k])<b).length;
+    return Object.assign({},w,{a,planned:Math.round(w.planned+dsa.filter(f=>f.wk<=w.n).length),week:wk})});
+  let c=0;ws.forEach(w=>{c+=w.week;w.cum=c});
+  const curW=ws.find(w=>now>=w.a&&now-w.a<7*864e5),thisWeek=curW?curW.week:0;
+  const blocks=pl.blocks.map(b=>Object.assign({b},blockTrack(b,pl)));
+  const next=(()=>{for(const m of pl.ms){const k=mKeys(m).find(x=>!done(x));if(k)return 'Mission '+m.n+': '+taskText(m,k)}return 'All missions done. Time to apply!'})();
+  const d8=x=>x?fmtShort(new Date(x)):'';
+  const stc=s=>({'Done':'ok','Ahead':'ok','On track':'ok','Behind':'bad'}[s]||'');
+  const head=`<button class="tvh" id="tvToggle" aria-expanded="${trkOpen}">${ic('file-spreadsheet')}<span><b>My tracker</b><small>${all}% done · ${fd+md} of ${fs.length+mk.length} tasks · ${thisWeek} this week</small></span>${ic('chevron-down')}</button>`;
+  if(!trkOpen){el.innerHTML=head;wireTv();return}
+  let body='';
+  if(trkTab==='dash'){
+    body=`<div class="tvt">${[['Overall progress',all+'%'],['Fundamentals',pc(fd,fs.length)+'%'],['Missions',pc(md,mk.length)+'%'],['Done this week',thisWeek]].map(t=>`<div><b>${t[1]}</b><span>${t[0]}</span></div>`).join('')}</div>
+    <div class="tvs"><table><thead><tr><th>Block</th><th>Progress</th><th>Ends</th><th>Status</th></tr></thead><tbody>${blocks.map(x=>`<tr><td>${esc(x.b.label)}</td><td><span class="pb"><i style="width:${Math.round(x.pct*100)}%"></i></span>${Math.round(x.pct*100)}%</td><td>${d8(x.end)}</td><td><span class="stt ${stc(x.status)}">${esc(x.status)}</span></td></tr>`).join('')}</tbody></table></div>
+    <p class="tvn"><b>Next up</b> ${esc(next)}</p>`;
+  }else if(trkTab==='plan'){
+    body=`<div class="tvs"><table><thead><tr><th>Block</th><th>Starts</th><th>Ends</th><th>Hours</th><th>Progress</th><th>Status</th></tr></thead><tbody>${blocks.map(x=>`<tr><td>${esc(x.b.label)}</td><td>${d8(x.start)}</td><td>${d8(x.end)}</td><td>${Math.round(x.b.h)}</td><td><span class="pb"><i style="width:${Math.round(x.pct*100)}%"></i></span>${Math.round(x.pct*100)}%</td><td><span class="stt ${stc(x.status)}">${esc(x.status)}</span></td></tr>`).join('')}</tbody></table></div>`;
+  }else{
+    body=`<div class="tvs"><table><thead><tr><th>Week</th><th>Starts</th><th>Planned so far</th><th>Done this week</th><th>Done so far</th><th>Gap</th><th>Status</th></tr></thead><tbody>${ws.map(w=>{const fut=w.a>now,cur=w===curW,gap=Math.round(w.cum-w.planned);
+      return `<tr class="${cur?'cur':''}"><td>${w.n}${cur?' <small>now</small>':''}</td><td>${d8(w.start)}</td><td>${w.planned}</td><td>${fut?'':w.week}</td><td>${fut?'':w.cum}</td><td>${fut?'':(gap>0?'+':'')+gap}</td><td>${fut?'':`<span class="stt ${gap>=0?'ok':'bad'}">${gap>=0?'On track':'Behind'}</span>`}</td></tr>`}).join('')}</tbody></table></div>`;
+  }
+  el.innerHTML=head+`<div class="tvb"><div class="tvtabs" role="tablist">${[['dash','Dashboard'],['plan','Plan'],['weekly','Weekly']].map(t=>`<button role="tab" class="${trkTab===t[0]?'on':''}" data-tv="${t[0]}">${t[1]}</button>`).join('')}</div>${body}<p class="tvf">Same numbers as the Dashboard, Plan and Weekly sheets in your Excel file.</p></div>`;
+  wireTv();
+}
+function wireTv(){const t=$('#tvToggle');if(t)t.onclick=()=>{trkOpen=!trkOpen;renderTrkView()};
+  $$('#trkView [data-tv]').forEach(b=>b.onclick=()=>{trkTab=b.dataset.tv;renderTrkView()})}
 
 function resetAll(){if(!confirm('Reset everything this page saved in this browser? Your Excel tracker file is not touched.'))return;try{localStorage.removeItem(KEY)}catch(e){}idb.del('trk').then(()=>location.reload())}
 $('#resetBtn').onclick=resetAll;$('#printBtn').onclick=()=>print();
