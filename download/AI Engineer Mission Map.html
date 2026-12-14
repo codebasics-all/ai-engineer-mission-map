@@ -363,6 +363,13 @@ footer{margin-top:96px}
 .tvd{width:150px;max-width:100%;font:600 12.5px var(--b);border:1px solid #E3E7EF;border-radius:8px;padding:4px 6px;color:var(--ink2);background:#fff}
 .tvtabs.sm{margin-bottom:10px}.tvtabs.sm button{padding:5px 11px;font-size:12.5px}.tvtabs button span{opacity:.6;margin-left:3px}
 .tvs td:nth-child(2){white-space:normal}
+#pPreview small{display:block;font-weight:600;color:var(--muted);margin-top:3px}
+#pPreview small em{font-style:normal;color:#0F7A55}
+#pPreview.flash{animation:pvf .7s ease}
+@keyframes pvf{0%{background:#DCFCE7;transform:scale(1.01)}100%{background:#EEF4FF;transform:none}}
+.skn small{display:block;font:600 11.5px var(--b);margin-top:1px}.skn small.sv{color:#0F7A55}.skn small.sv0{color:var(--muted)}
+.mstick{position:sticky;bottom:-4vh;z-index:2;background:#fff;margin:16px -22px -18px;padding:12px 22px 16px;border-top:1px solid #EEF0F5;border-radius:0 0 20px 20px;box-shadow:0 -10px 24px rgba(16,24,40,.07)}
+.mstick .prev{margin-top:0}.mstick .mf{margin-top:12px}
 @media (max-width:760px){
   .wrap{padding:0 20px}
   .hero{padding:44px 0 4px}
@@ -464,8 +471,8 @@ footer{margin-top:96px}
       <div class="q"><label for="pStart">6. Start date</label><input type="date" id="pStart"></div>
     </div>
     <div class="q"><label for="pName">Your name <small>(optional, goes into your Excel tracker)</small></label><input type="text" id="pName" placeholder="Your name"></div>
-    <div class="prev" id="pPreview"></div>
-    <div class="mf"><button class="btn primary big" id="go"><span data-i="route"></span>Show my map</button><span class="sp"></span><button class="lnk" id="defBtn">Back to the default map</button></div>
+    <div class="mstick"><div class="prev" id="pPreview" aria-live="polite"></div>
+    <div class="mf"><button class="btn primary big" id="go"><span data-i="route"></span>Show my map</button><span class="sp"></span><button class="lnk" id="defBtn">Back to the default map</button></div></div>
   </div>
 </div>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -4757,7 +4764,16 @@ function renderPulse(){
 }
 
 /* ---------------- CUSTOMIZE ---------------- */
-function hoursPreview(){const wp=weekPlan(),mo=wp.W/4.35;$('#pPreview').innerHTML=`${ic('calendar-days')}<span>${wp.W} weeks (${mo<1.5?'about a month':'about '+mo.toFixed(1).replace(/\.0$/,'')+' months'}) · ${Math.round(wp.hours)} hours${wp.pl.dh?`, including ${wp.pl.dh} h of DSA a week`:''} · done by ${fmtDate(addDays(S.prefs.start||todayISO(),wp.W*7-1))}</span>`}
+function hoursWith(sk){const s=S.skills;S.skills=sk;try{return weekPlan().hours}finally{S.skills=s}}
+let lastPreview='';
+function hoursPreview(){const wp=weekPlan(),mo=wp.W/4.35,el=$('#pPreview');
+  let lh=0,bh=0,dh=0;wp.items.forEach(it=>{if(it.f&&it.f.gate==='dsa')dh+=it.h;else if(it.m)bh+=it.h;else lh+=it.h});
+  const skip=Math.round(hoursWith({})-wp.hours),R=Math.round;
+  const html=`${ic('calendar-days')}<span><b>${wp.W} weeks</b> (${mo<1.5?'about a month':'about '+mo.toFixed(1).replace(/\.0$/,'')+' months'}) · ${R(wp.hours)} hours · done by ${fmtDate(addDays(S.prefs.start||todayISO(),wp.W*7-1))}
+    <small>Learning ${R(lh)} h · Missions ${R(bh)} h${dh?` · DSA ${R(dh)} h (${wp.pl.dh} h a week)`:''}${skip>0?` · <em>You skip ${skip} h you already know</em>`:''}</small></span>`;
+  el.innerHTML=html;
+  if(lastPreview&&lastPreview!==html){el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+  lastPreview=html}
 function renderTarget(){const P=S.prefs;
   if(DSA){$('#qTargetWhy').textContent=DSA.why||'';$('#qTarget').innerHTML=(DSA.options||[]).map(o=>`<button class="opt ${(P.target||DSA.default)===o.id?'on':''}" data-t="${esc(o.id)}">${ic(o.hours>=4?'brain':o.hours?'puzzle':'rocket')}${esc(o.label)}<small style="margin-left:6px;opacity:.7">${(x=>x?x+' h DSA a week':'no DSA')(dsaHours(o.id))}</small></button>`).join('');
     $$('#qTarget .opt').forEach(b=>b.onclick=()=>{S.prefs.target=b.dataset.t;save();renderTarget();hoursPreview()})}else $('#qTargetW').classList.add('hide');
@@ -4775,7 +4791,8 @@ function initPrefs(){
   [['#pName','name'],['#pDomain','domain'],['#pHours','hours',1],['#pStart','start']].forEach(([id,k,num])=>$(id).addEventListener('input',e=>{const v=num?+e.target.value:e.target.value;if(k==='start'&&!v)return;S.prefs[k]=v;if(k==='hours'){$('#pHoursV').textContent=v+' hours'}save();hoursPreview();if(k==='hours')renderTarget()}));
 }
 function renderRates(){
-  $('#rates').innerHTML=Object.entries(SKILLS).map(([k,s])=>{const v=S.skills[k]||0;return `<div class="skr" role="radiogroup" aria-label="${esc(s.name)}"><span class="skn">${esc(s.name)}</span><span class="seg">${LEVELS.map((L,i)=>`<button type="button" role="radio" aria-checked="${i===v}" class="${i===v?'on l'+i:''}" data-k="${k}" data-v="${i}">${L}</button>`).join('')}</span></div>`}).join('');
+  const cur=weekPlan().hours;
+  $('#rates').innerHTML=Object.entries(SKILLS).map(([k,s])=>{const v=S.skills[k]||0,sv=v?Math.round(hoursWith(Object.assign({},S.skills,{[k]:0}))-cur):0;return `<div class="skr" role="radiogroup" aria-label="${esc(s.name)}"><span class="skn">${esc(s.name)}${v?`<small class="${sv>0?'sv':'sv0'}">${sv>0?`saves ${sv} h`:'no time saved in this map'}</small>`:''}</span><span class="seg">${LEVELS.map((L,i)=>`<button type="button" role="radio" aria-checked="${i===v}" class="${i===v?'on l'+i:''}" data-k="${k}" data-v="${i}">${L}</button>`).join('')}</span></div>`}).join('');
   $$('#rates .seg button').forEach(b=>b.onclick=()=>{const k=b.dataset.k;S.skills[k]=+b.dataset.v;save();renderRates();hoursPreview();if(k==='dsa')renderTarget()});
 }
 const openCust=()=>{initPrefs();renderRates();$('#cust').classList.remove('hide');document.body.style.overflow='hidden'};
