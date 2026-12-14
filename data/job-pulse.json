@@ -1,0 +1,265 @@
+{
+  "updated": "14 Dec 2026",
+  "date": "2026-12-14",
+  "jobs": 783,
+  "scraped": 1000,
+  "bySource": {
+    "LinkedIn India": 100,
+    "LinkedIn US": 100,
+    "Naukri India": 200,
+    "Indeed India": 200,
+    "Indeed US": 200,
+    "Glassdoor US": 200
+  },
+  "regions": {
+    "India": 332,
+    "US": 451
+  },
+  "source": "LinkedIn, Naukri and Indeed (India); LinkedIn, Indeed and Glassdoor (US). AI engineer job posts from the last 30 days.",
+  "skills": [
+    [
+      "Python",
+      74
+    ],
+    [
+      "LLMs and prompting",
+      70
+    ],
+    [
+      "AI agents and tool calling",
+      65
+    ],
+    [
+      "Communication and stakeholders",
+      65
+    ],
+    [
+      "Machine learning (classical)",
+      58
+    ],
+    [
+      "Evaluation and guardrails",
+      54
+    ],
+    [
+      "APIs and FastAPI",
+      51
+    ],
+    [
+      "RAG and vector databases",
+      48
+    ],
+    [
+      "Cloud (AWS, Azure, GCP)",
+      48
+    ],
+    [
+      "Security, privacy, compliance",
+      47
+    ],
+    [
+      "Generative AI",
+      43
+    ],
+    [
+      "MLOps and CI/CD",
+      38
+    ],
+    [
+      "Deep learning (PyTorch, TensorFlow)",
+      34
+    ],
+    [
+      "Docker and Kubernetes",
+      30
+    ],
+    [
+      "Data engineering (Spark, Airflow)",
+      29
+    ],
+    [
+      "SQL",
+      22
+    ],
+    [
+      "LangChain or LlamaIndex",
+      21
+    ],
+    [
+      "Fine-tuning",
+      21
+    ],
+    [
+      "NLP",
+      18
+    ],
+    [
+      "Computer vision",
+      11
+    ]
+  ],
+  "india": [
+    [
+      "Python",
+      72
+    ],
+    [
+      "LLMs and prompting",
+      69
+    ],
+    [
+      "AI agents and tool calling",
+      61
+    ],
+    [
+      "Generative AI",
+      54
+    ],
+    [
+      "RAG and vector databases",
+      54
+    ],
+    [
+      "APIs and FastAPI",
+      54
+    ],
+    [
+      "Communication and stakeholders",
+      54
+    ],
+    [
+      "Cloud (AWS, Azure, GCP)",
+      52
+    ],
+    [
+      "Machine learning (classical)",
+      50
+    ],
+    [
+      "Evaluation and guardrails",
+      46
+    ],
+    [
+      "MLOps and CI/CD",
+      38
+    ],
+    [
+      "Security, privacy, compliance",
+      36
+    ],
+    [
+      "Deep learning (PyTorch, TensorFlow)",
+      32
+    ],
+    [
+      "Docker and Kubernetes",
+      30
+    ],
+    [
+      "LangChain or LlamaIndex",
+      29
+    ],
+    [
+      "NLP",
+      22
+    ],
+    [
+      "Fine-tuning",
+      21
+    ],
+    [
+      "SQL",
+      19
+    ],
+    [
+      "Data engineering (Spark, Airflow)",
+      18
+    ],
+    [
+      "Computer vision",
+      11
+    ]
+  ],
+  "us": [
+    [
+      "Python",
+      75
+    ],
+    [
+      "Communication and stakeholders",
+      73
+    ],
+    [
+      "LLMs and prompting",
+      71
+    ],
+    [
+      "AI agents and tool calling",
+      69
+    ],
+    [
+      "Machine learning (classical)",
+      64
+    ],
+    [
+      "Evaluation and guardrails",
+      59
+    ],
+    [
+      "Security, privacy, compliance",
+      56
+    ],
+    [
+      "APIs and FastAPI",
+      49
+    ],
+    [
+      "Cloud (AWS, Azure, GCP)",
+      45
+    ],
+    [
+      "RAG and vector databases",
+      43
+    ],
+    [
+      "MLOps and CI/CD",
+      38
+    ],
+    [
+      "Data engineering (Spark, Airflow)",
+      37
+    ],
+    [
+      "Deep learning (PyTorch, TensorFlow)",
+      36
+    ],
+    [
+      "Generative AI",
+      35
+    ],
+    [
+      "Docker and Kubernetes",
+      30
+    ],
+    [
+      "SQL",
+      24
+    ],
+    [
+      "Fine-tuning",
+      20
+    ],
+    [
+      "NLP",
+      16
+    ],
+    [
+      "LangChain or LlamaIndex",
+      15
+    ],
+    [
+      "Computer vision",
+      12
+    ]
+  ]
+}
