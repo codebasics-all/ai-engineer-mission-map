@@ -19,9 +19,9 @@ TOKEN = os.environ.get("APIFY_TOKEN", "")
 API = "https://api.apify.com/v2"
 KEYWORDS = os.environ.get("JOB_KEYWORDS", "AI Engineer")
 SOURCES = [  # (source, country, actor, input). About 1,300 posts so ~1,000 stay after cleaning.
-    ("LinkedIn", "India", "valig~linkedin-jobs-scraper", {"keywords": KEYWORDS, "location": "India", "datePosted": "r2592000", "limit": 150}),
-    ("LinkedIn", "United States", "valig~linkedin-jobs-scraper", {"keywords": KEYWORDS, "location": "United States", "datePosted": "r2592000", "limit": 150}),
-    ("LinkedIn", "United Kingdom", "valig~linkedin-jobs-scraper", {"keywords": KEYWORDS, "location": "United Kingdom", "datePosted": "r2592000", "limit": 100}),
+    ("LinkedIn", "India", "valig~linkedin-jobs-scraper", {"keywords": KEYWORDS, "location": "India", "datePosted": "r2592000", "limit": 175}),
+    ("LinkedIn", "United States", "valig~linkedin-jobs-scraper", {"keywords": KEYWORDS, "location": "United States", "datePosted": "r2592000", "limit": 175}),
+    ("LinkedIn", "United Kingdom", "valig~linkedin-jobs-scraper", {"keywords": KEYWORDS, "location": "United Kingdom", "datePosted": "r2592000", "limit": 150}),
     ("LinkedIn", "Germany", "valig~linkedin-jobs-scraper", {"keywords": KEYWORDS, "location": "Germany", "datePosted": "r2592000", "limit": 75}),
     ("LinkedIn", "Canada", "valig~linkedin-jobs-scraper", {"keywords": KEYWORDS, "location": "Canada", "datePosted": "r2592000", "limit": 75}),
     ("LinkedIn", "Singapore", "valig~linkedin-jobs-scraper", {"keywords": KEYWORDS, "location": "Singapore", "datePosted": "r2592000", "limit": 50}),
@@ -30,7 +30,6 @@ SOURCES = [  # (source, country, actor, input). About 1,300 posts so ~1,000 stay
     ("Naukri", "India", "valig~naukri-jobs-scraper", {"keywords": KEYWORDS, "jobAge": "30", "sort": "f", "limit": 200}),
     ("Indeed", "India", "valig~indeed-jobs-scraper", {"title": KEYWORDS, "country": "in", "datePosted": "14", "limit": 100}),
     ("Indeed", "United States", "valig~indeed-jobs-scraper", {"title": KEYWORDS, "country": "us", "datePosted": "14", "limit": 150}),
-    ("Indeed", "United Kingdom", "valig~indeed-jobs-scraper", {"title": KEYWORDS, "country": "gb", "datePosted": "14", "limit": 75}),
     ("Glassdoor", "United States", "valig~glassdoor-jobs-scraper", {"keywords": KEYWORDS, "location": "United States", "daysOld": 30, "sortBy": "date_desc", "limit": 100}),
 ]
 OLD_ORDER = [("LinkedIn", "India"), ("LinkedIn", "United States"), ("Naukri", "India"), ("Indeed", "India"), ("Indeed", "United States"), ("Glassdoor", "United States")]
@@ -106,7 +105,7 @@ def norm(src, region, it):
         loc = ", ".join(l if isinstance(l, str) else l.get("label", "") for l in locs) if isinstance(locs, list) else str(locs)
         sk = " ".join(s if isinstance(s, str) else s.get("label", "") for s in (it.get("skills") or []))
         return dict(title=g(it, "title"), company=g(it, "company.name"), location=loc,
-                    posted=str(g(it, "createdDate"))[:10], url=g(it, "url"),
+                    posted=g(it, "createdDate"), url=g(it, "url"),
                     text=html.unescape(re.sub("<[^>]+>", " ", str(g(it, "description.full")))) + " " + sk)
     if src == "Indeed":
         loc = ", ".join(x for x in [g(it, "location.city"), g(it, "location.countryName")] if x)
@@ -120,6 +119,18 @@ def norm(src, region, it):
             posted = ""
         return dict(title=g(it, "title"), company=g(it, "employer.name"), location=g(it, "location.name"),
                     posted=posted, url=g(it, "seoUrl") or g(it, "url"), text=g(it, "description"))
+
+def iso(v):
+    """Dates arrive as ISO strings or epoch seconds/milliseconds. Return YYYY-MM-DD or ''."""
+    v = str(v or "").strip()
+    if v.isdigit():
+        n = int(v)
+        n = n / 1000 if n > 10**11 else n
+        try:
+            return datetime.datetime.fromtimestamp(n, datetime.timezone.utc).date().isoformat()
+        except Exception:
+            return ""
+    return v[:10]
 
 def region_of(country):
     return "India" if country == "India" else "US" if country == "United States" else "Rest of world"
@@ -153,7 +164,7 @@ def main():
             seen.add(key)
             blob = (title + " " + str(j["text"])).lower()
             rows.append(dict(title=title, company=str(j["company"]).strip(), location=str(j["location"]).strip(), country=country,
-                             region=region_of(country), source=src, posted=str(j["posted"] or ""), url=j["url"],
+                             region=region_of(country), source=src, posted=iso(j["posted"]), url=j["url"],
                              skills=[k for k, rx in RX.items() if rx.search(blob)]))
     rows.sort(key=lambda r: r["posted"], reverse=True)   # newest first
     rows = rows[:KEEP]                                    # the latest 1,000
@@ -163,7 +174,8 @@ def main():
     old = {}
     try:
         o = json.load(open("data/job-pulse.json"))
-        old = {s[0]: s[1] for s in (o.get("tech") or o.get("skills") or []) + (o.get("core") or [])}
+        if o.get("tech"):  # only compare like with like (same worldwide, tech/core format)
+            old = {s[0]: s[1] for s in o["tech"] + o.get("core", [])}
     except Exception:
         pass
     def shares(sub, names, flag=False):
