@@ -1,265 +1,620 @@
 {
   "updated": "14 Dec 2026",
   "date": "2026-12-14",
-  "jobs": 783,
-  "scraped": 1000,
+  "jobs": 982,
+  "scraped": 1250,
+  "postedFrom": "1796996141",
+  "postedTo": "2026-12-14",
   "bySource": {
-    "LinkedIn India": 100,
-    "LinkedIn US": 100,
+    "LinkedIn India": 150,
+    "LinkedIn United States": 150,
+    "LinkedIn United Kingdom": 100,
+    "LinkedIn Germany": 75,
+    "LinkedIn Canada": 75,
+    "LinkedIn Singapore": 50,
+    "LinkedIn UAE": 50,
+    "LinkedIn Australia": 50,
     "Naukri India": 200,
-    "Indeed India": 200,
-    "Indeed US": 200,
-    "Glassdoor US": 200
+    "Indeed India": 100,
+    "Indeed United States": 150,
+    "Indeed United Kingdom": 0,
+    "Glassdoor United States": 100
   },
   "regions": {
-    "India": 332,
-    "US": 451
+    "India": 292,
+    "US": 350,
+    "Rest of world": 340
   },
-  "source": "LinkedIn, Naukri and Indeed (India); LinkedIn, Indeed and Glassdoor (US). AI engineer job posts from the last 30 days.",
-  "skills": [
-    [
-      "Python",
-      74
-    ],
+  "countries": {
+    "United States": 350,
+    "India": 292,
+    "United Kingdom": 90,
+    "Canada": 62,
+    "Germany": 61,
+    "Singapore": 45,
+    "Australia": 41,
+    "UAE": 41
+  },
+  "source": "LinkedIn, Naukri, Indeed and Glassdoor",
+  "tech": [
     [
       "LLMs and prompting",
-      70
+      77,
+      "rising"
+    ],
+    [
+      "Python",
+      76
     ],
     [
       "AI agents and tool calling",
-      65
-    ],
-    [
-      "Communication and stakeholders",
-      65
+      62
     ],
     [
       "Machine learning (classical)",
-      58
+      62
     ],
     [
       "Evaluation and guardrails",
-      54
+      59,
+      "rising"
+    ],
+    [
+      "RAG and vector databases",
+      55,
+      "rising"
     ],
     [
       "APIs and FastAPI",
       51
     ],
     [
-      "RAG and vector databases",
-      48
-    ],
-    [
       "Cloud (AWS, Azure, GCP)",
-      48
-    ],
-    [
-      "Security, privacy, compliance",
-      47
-    ],
-    [
-      "Generative AI",
-      43
-    ],
-    [
-      "MLOps and CI/CD",
-      38
-    ],
-    [
-      "Deep learning (PyTorch, TensorFlow)",
-      34
-    ],
-    [
-      "Docker and Kubernetes",
-      30
-    ],
-    [
-      "Data engineering (Spark, Airflow)",
-      29
-    ],
-    [
-      "SQL",
-      22
-    ],
-    [
-      "LangChain or LlamaIndex",
-      21
-    ],
-    [
-      "Fine-tuning",
-      21
-    ],
-    [
-      "NLP",
-      18
-    ],
-    [
-      "Computer vision",
-      11
-    ]
-  ],
-  "india": [
-    [
-      "Python",
-      72
-    ],
-    [
-      "LLMs and prompting",
-      69
-    ],
-    [
-      "AI agents and tool calling",
-      61
-    ],
-    [
-      "Generative AI",
-      54
-    ],
-    [
-      "RAG and vector databases",
-      54
-    ],
-    [
-      "APIs and FastAPI",
-      54
-    ],
-    [
-      "Communication and stakeholders",
-      54
-    ],
-    [
-      "Cloud (AWS, Azure, GCP)",
-      52
-    ],
-    [
-      "Machine learning (classical)",
       50
     ],
     [
-      "Evaluation and guardrails",
-      46
+      "Security, privacy, compliance",
+      49
+    ],
+    [
+      "Generative AI",
+      44
     ],
     [
       "MLOps and CI/CD",
-      38
-    ],
-    [
-      "Security, privacy, compliance",
-      36
+      43,
+      "rising"
     ],
     [
       "Deep learning (PyTorch, TensorFlow)",
-      32
+      37
     ],
     [
       "Docker and Kubernetes",
-      30
+      31
+    ],
+    [
+      "Data engineering (Spark, Airflow)",
+      28
     ],
     [
       "LangChain or LlamaIndex",
-      29
-    ],
-    [
-      "NLP",
-      22
+      24
     ],
     [
       "Fine-tuning",
-      21
+      24
+    ],
+    [
+      "NLP",
+      20
     ],
     [
       "SQL",
       19
     ],
     [
-      "Data engineering (Spark, Airflow)",
-      18
+      "MCP",
+      17
     ],
     [
       "Computer vision",
       11
     ]
   ],
-  "us": [
+  "core": [
     [
-      "Python",
-      75
+      "Collaboration",
+      60
     ],
     [
-      "Communication and stakeholders",
-      73
+      "Ownership",
+      39
     ],
+    [
+      "Mentoring and leadership",
+      32
+    ],
+    [
+      "Stakeholder management",
+      31
+    ],
+    [
+      "Problem solving",
+      25
+    ],
+    [
+      "Communication",
+      21
+    ],
+    [
+      "Documentation and presenting",
+      21
+    ],
+    [
+      "Product thinking",
+      11
+    ],
+    [
+      "Learning agility",
+      11
+    ]
+  ],
+  "byRegion": {
+    "India": {
+      "jobs": 292,
+      "tech": [
+        [
+          "LLMs and prompting",
+          73
+        ],
+        [
+          "Python",
+          72
+        ],
+        [
+          "Generative AI",
+          57
+        ],
+        [
+          "RAG and vector databases",
+          57
+        ],
+        [
+          "AI agents and tool calling",
+          56
+        ],
+        [
+          "APIs and FastAPI",
+          54
+        ],
+        [
+          "Cloud (AWS, Azure, GCP)",
+          51
+        ],
+        [
+          "Machine learning (classical)",
+          51
+        ],
+        [
+          "Evaluation and guardrails",
+          48
+        ],
+        [
+          "MLOps and CI/CD",
+          40
+        ],
+        [
+          "Security, privacy, compliance",
+          34
+        ],
+        [
+          "Deep learning (PyTorch, TensorFlow)",
+          34
+        ],
+        [
+          "LangChain or LlamaIndex",
+          32
+        ],
+        [
+          "Docker and Kubernetes",
+          29
+        ],
+        [
+          "Fine-tuning",
+          25
+        ],
+        [
+          "NLP",
+          25
+        ],
+        [
+          "SQL",
+          21
+        ],
+        [
+          "Data engineering (Spark, Airflow)",
+          17
+        ],
+        [
+          "MCP",
+          13
+        ],
+        [
+          "Computer vision",
+          12
+        ]
+      ],
+      "core": [
+        [
+          "Collaboration",
+          52
+        ],
+        [
+          "Ownership",
+          30
+        ],
+        [
+          "Problem solving",
+          29
+        ],
+        [
+          "Stakeholder management",
+          23
+        ],
+        [
+          "Mentoring and leadership",
+          20
+        ],
+        [
+          "Documentation and presenting",
+          15
+        ],
+        [
+          "Communication",
+          14
+        ],
+        [
+          "Learning agility",
+          8
+        ],
+        [
+          "Product thinking",
+          6
+        ]
+      ]
+    },
+    "US": {
+      "jobs": 350,
+      "tech": [
+        [
+          "Python",
+          74
+        ],
+        [
+          "LLMs and prompting",
+          72
+        ],
+        [
+          "Machine learning (classical)",
+          68
+        ],
+        [
+          "AI agents and tool calling",
+          61
+        ],
+        [
+          "Evaluation and guardrails",
+          59
+        ],
+        [
+          "Security, privacy, compliance",
+          59
+        ],
+        [
+          "APIs and FastAPI",
+          47
+        ],
+        [
+          "RAG and vector databases",
+          45
+        ],
+        [
+          "Cloud (AWS, Azure, GCP)",
+          44
+        ],
+        [
+          "Deep learning (PyTorch, TensorFlow)",
+          42
+        ],
+        [
+          "MLOps and CI/CD",
+          39
+        ],
+        [
+          "Data engineering (Spark, Airflow)",
+          37
+        ],
+        [
+          "Generative AI",
+          35
+        ],
+        [
+          "Docker and Kubernetes",
+          29
+        ],
+        [
+          "SQL",
+          21
+        ],
+        [
+          "Fine-tuning",
+          21
+        ],
+        [
+          "NLP",
+          19
+        ],
+        [
+          "MCP",
+          18
+        ],
+        [
+          "LangChain or LlamaIndex",
+          15
+        ],
+        [
+          "Computer vision",
+          12
+        ]
+      ],
+      "core": [
+        [
+          "Collaboration",
+          68
+        ],
+        [
+          "Ownership",
+          42
+        ],
+        [
+          "Mentoring and leadership",
+          40
+        ],
+        [
+          "Stakeholder management",
+          34
+        ],
+        [
+          "Documentation and presenting",
+          28
+        ],
+        [
+          "Communication",
+          26
+        ],
+        [
+          "Problem solving",
+          22
+        ],
+        [
+          "Product thinking",
+          14
+        ],
+        [
+          "Learning agility",
+          13
+        ]
+      ]
+    },
+    "Rest of world": {
+      "jobs": 340,
+      "tech": [
+        [
+          "LLMs and prompting",
+          84
+        ],
+        [
+          "Python",
+          83
+        ],
+        [
+          "Evaluation and guardrails",
+          69
+        ],
+        [
+          "AI agents and tool calling",
+          68
+        ],
+        [
+          "Machine learning (classical)",
+          66
+        ],
+        [
+          "RAG and vector databases",
+          65
+        ],
+        [
+          "APIs and FastAPI",
+          54
+        ],
+        [
+          "Cloud (AWS, Azure, GCP)",
+          54
+        ],
+        [
+          "Security, privacy, compliance",
+          51
+        ],
+        [
+          "MLOps and CI/CD",
+          50
+        ],
+        [
+          "Generative AI",
+          43
+        ],
+        [
+          "Deep learning (PyTorch, TensorFlow)",
+          35
+        ],
+        [
+          "Docker and Kubernetes",
+          34
+        ],
+        [
+          "Data engineering (Spark, Airflow)",
+          29
+        ],
+        [
+          "Fine-tuning",
+          28
+        ],
+        [
+          "LangChain or LlamaIndex",
+          27
+        ],
+        [
+          "MCP",
+          20
+        ],
+        [
+          "NLP",
+          19
+        ],
+        [
+          "SQL",
+          16
+        ],
+        [
+          "Computer vision",
+          8
+        ]
+      ],
+      "core": [
+        [
+          "Collaboration",
+          59
+        ],
+        [
+          "Ownership",
+          44
+        ],
+        [
+          "Stakeholder management",
+          36
+        ],
+        [
+          "Mentoring and leadership",
+          35
+        ],
+        [
+          "Communication",
+          24
+        ],
+        [
+          "Problem solving",
+          23
+        ],
+        [
+          "Documentation and presenting",
+          19
+        ],
+        [
+          "Product thinking",
+          12
+        ],
+        [
+          "Learning agility",
+          11
+        ]
+      ]
+    }
+  },
+  "skills": [
     [
       "LLMs and prompting",
-      71
+      77,
+      "rising"
+    ],
+    [
+      "Python",
+      76
     ],
     [
       "AI agents and tool calling",
-      69
+      62
     ],
     [
       "Machine learning (classical)",
-      64
+      62
     ],
     [
       "Evaluation and guardrails",
-      59
-    ],
-    [
-      "Security, privacy, compliance",
-      56
-    ],
-    [
-      "APIs and FastAPI",
-      49
-    ],
-    [
-      "Cloud (AWS, Azure, GCP)",
-      45
+      59,
+      "rising"
     ],
     [
       "RAG and vector databases",
-      43
+      55,
+      "rising"
     ],
     [
-      "MLOps and CI/CD",
-      38
+      "APIs and FastAPI",
+      51
     ],
     [
-      "Data engineering (Spark, Airflow)",
-      37
+      "Cloud (AWS, Azure, GCP)",
+      50
     ],
     [
-      "Deep learning (PyTorch, TensorFlow)",
-      36
+      "Security, privacy, compliance",
+      49
     ],
     [
       "Generative AI",
-      35
+      44
+    ],
+    [
+      "MLOps and CI/CD",
+      43,
+      "rising"
+    ],
+    [
+      "Deep learning (PyTorch, TensorFlow)",
+      37
     ],
     [
       "Docker and Kubernetes",
-      30
+      31
     ],
     [
-      "SQL",
+      "Data engineering (Spark, Airflow)",
+      28
+    ],
+    [
+      "LangChain or LlamaIndex",
       24
     ],
     [
       "Fine-tuning",
-      20
+      24
     ],
     [
       "NLP",
-      16
+      20
     ],
     [
-      "LangChain or LlamaIndex",
-      15
+      "SQL",
+      19
+    ],
+    [
+      "MCP",
+      17
     ],
     [
       "Computer vision",
-      12
+      11
     ]
   ]
 }
