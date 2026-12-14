@@ -1,0 +1,125 @@
+{
+ "jobs": 1026,
+ "described": 927,
+ "tech": [
+  [
+   "LLMs and prompting",
+   69
+  ],
+  [
+   "Python",
+   56
+  ],
+  [
+   "AI agents and tool calling",
+   51
+  ],
+  [
+   "Generative AI",
+   50
+  ],
+  [
+   "RAG and vector databases",
+   45
+  ],
+  [
+   "APIs and FastAPI",
+   44
+  ],
+  [
+   "Cloud (AWS, Azure, GCP)",
+   40
+  ],
+  [
+   "Machine learning (classical)",
+   33
+  ],
+  [
+   "Evaluation and guardrails",
+   32
+  ],
+  [
+   "MLOps and CI/CD",
+   29
+  ],
+  [
+   "LangChain or LlamaIndex",
+   27
+  ],
+  [
+   "Security, privacy, compliance",
+   26
+  ],
+  [
+   "Deep learning (PyTorch, TensorFlow)",
+   21
+  ],
+  [
+   "Docker and Kubernetes",
+   19
+  ],
+  [
+   "Fine-tuning",
+   17
+  ],
+  [
+   "Data engineering (Spark, Airflow)",
+   17
+  ],
+  [
+   "NLP",
+   15
+  ],
+  [
+   "SQL",
+   13
+  ],
+  [
+   "MCP",
+   11
+  ],
+  [
+   "Computer vision",
+   4
+  ]
+ ],
+ "core": [
+  [
+   "Collaboration",
+   38
+  ],
+  [
+   "Stakeholder management",
+   18
+  ],
+  [
+   "Problem solving",
+   16
+  ],
+  [
+   "Mentoring and leadership",
+   16
+  ],
+  [
+   "Ownership",
+   13
+  ],
+  [
+   "Communication",
+   11
+  ],
+  [
+   "Documentation and presenting",
+   9
+  ],
+  [
+   "Learning agility",
+   6
+  ],
+  [
+   "Product thinking",
+   4
+  ]
+ ],
+ "source": "Naukri.com (India), scanned 13 Dec 2026"
+}

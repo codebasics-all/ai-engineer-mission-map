@@ -1,0 +1,1168 @@
+{
+ "meta": {
+  "title": "AI Engineer Mission Map 2027",
+  "promise": "Build 6 projects that companies actually build. Learn only what each project needs.",
+  "source": "Dhaval Patel's AI Engineer Roadmap 2027, 25+ AI projects at AtliQ Technologies, and 1,026 AI engineer job posts on Naukri.com (13 Dec 2026).",
+  "level_multipliers": {
+   "none": 1.0,
+   "basic": 0.75,
+   "intermediate": 0.5,
+   "expert": 0.0
+  },
+  "experienced_build_multiplier": 0.75,
+  "discord": "https://discord.gg/r42Kbuk",
+  "company": "Every mission is set at {company}, {desc}, so your projects tell one story.",
+  "dataset_per_industry": [
+   "M1",
+   "M2",
+   "M3",
+   "M4"
+  ],
+  "built": "2026-12-14T20:24:47Z"
+ },
+ "four_things": {
+  "title": "The market is competitive.",
+  "emphasis": "4 things at once",
+  "hint": "Tap one to see how.",
+  "steps": [
+   {
+    "id": "learn",
+    "name": "Learn",
+    "line": "Only what the job needs.",
+    "points": [
+     "Ordered by what 1,000+ real AI engineer job posts require.",
+     "LLMs, RAG and agents first. Machine learning, compressed. Cloud is core.",
+     "Free resources for every topic. Skip what you already know."
+    ]
+   },
+   {
+    "id": "do",
+    "name": "Do",
+    "line": "Build what companies build.",
+    "points": [
+     "5 industry projects: an API, a RAG chatbot, an agent, a hybrid classifier and a live deployment.",
+     "Starter code and data on GitHub, in the industry you pick.",
+     "AI is your tutor. You write the code."
+    ]
+   },
+   {
+    "id": "show",
+    "name": "Show",
+    "line": "The real game is showing.",
+    "points": [
+     "Every project on GitHub, with a clear README.",
+     "A 2-minute demo on LinkedIn for each one.",
+     "One portfolio page that links them all."
+    ]
+   },
+   {
+    "id": "approach",
+    "name": "Approach",
+    "line": "Network early. Reach out with proof.",
+    "points": [
+     "Set up your LinkedIn profile before Mission 1 and grow a referral pool of 5 to 10 learners.",
+     "5 new connections a week. Give before you ask.",
+     "Cold emails and calls to hiring managers, with one project link.",
+     "10 matched applications a week, not 100 random ones."
+    ]
+   }
+  ]
+ },
+ "industries": [
+  {
+   "id": "retail",
+   "label": "Retail and e-commerce",
+   "company": "AtliQ Mart",
+   "desc": "an online retail company",
+   "m1_api": "order management",
+   "m1_tables": "customers, products, orders",
+   "m1_records": "orders",
+   "m1_reports": "sales by day, top products, pending orders",
+   "docs": "return, refund and delivery policies",
+   "tickets": "order complaints",
+   "record": "order",
+   "logs": "checkout and payment logs"
+  },
+  {
+   "id": "finance",
+   "label": "Banking and finance",
+   "company": "AtliQ Bank",
+   "desc": "a retail bank",
+   "m1_api": "card transactions",
+   "m1_tables": "customers, merchants, transactions",
+   "m1_records": "transactions",
+   "m1_reports": "volume by day, top merchants, flagged transactions",
+   "docs": "loan, KYC and card policy documents",
+   "tickets": "customer service requests",
+   "record": "card transaction",
+   "logs": "transaction and fraud-check logs"
+  },
+  {
+   "id": "health",
+   "label": "Healthcare",
+   "company": "AtliQ Health",
+   "desc": "a hospital and clinic chain",
+   "m1_api": "appointment booking",
+   "m1_tables": "patients, doctors, appointments",
+   "m1_records": "appointments",
+   "m1_reports": "appointments by day, busiest doctors, no-shows",
+   "docs": "clinical SOPs and insurance policies",
+   "tickets": "patient and claim queries",
+   "record": "claim",
+   "logs": "hospital system logs"
+  },
+  {
+   "id": "food",
+   "label": "Food delivery",
+   "company": "AtliQ Eats",
+   "desc": "a food delivery app",
+   "m1_api": "food orders",
+   "m1_tables": "customers, restaurants, orders",
+   "m1_records": "orders",
+   "m1_reports": "orders by day, top restaurants, late deliveries",
+   "docs": "restaurant onboarding and refund policies",
+   "tickets": "delivery escalations",
+   "record": "food order",
+   "logs": "order and rider app logs"
+  },
+  {
+   "id": "mfg",
+   "label": "Manufacturing",
+   "company": "AtliQ Hardware",
+   "desc": "a hardware manufacturer",
+   "m1_api": "maintenance work orders",
+   "m1_tables": "technicians, machines, work orders",
+   "m1_records": "work orders",
+   "m1_reports": "work orders by day, machines with the most work orders, open work orders",
+   "docs": "equipment manuals and maintenance SOPs",
+   "tickets": "maintenance work orders",
+   "record": "work order",
+   "logs": "machine and sensor logs"
+  },
+  {
+   "id": "hr",
+   "label": "HR and people",
+   "company": "AtliQ Technologies",
+   "desc": "an IT services company",
+   "m1_api": "leave management",
+   "m1_tables": "employees, departments, leave requests",
+   "m1_records": "leave requests",
+   "m1_reports": "leave by start date, departments with the most leave days, pending approvals",
+   "docs": "HR policies and employee handbooks",
+   "tickets": "employee helpdesk tickets",
+   "record": "employee claim",
+   "logs": "HRMS access logs"
+  }
+ ],
+ "skills": [
+  {
+   "id": "csfund",
+   "name": "CS fundamentals"
+  },
+  {
+   "id": "python",
+   "name": "Python"
+  },
+  {
+   "id": "git",
+   "name": "Git and GitHub"
+  },
+  {
+   "id": "sql",
+   "name": "SQL and databases"
+  },
+  {
+   "id": "web",
+   "name": "APIs and FastAPI"
+  },
+  {
+   "id": "aicoding",
+   "name": "Coding with AI tools"
+  },
+  {
+   "id": "llm",
+   "name": "LLMs and prompting"
+  },
+  {
+   "id": "rag",
+   "name": "RAG"
+  },
+  {
+   "id": "agents",
+   "name": "AI agents and MCP"
+  },
+  {
+   "id": "data",
+   "name": "Pandas and statistics"
+  },
+  {
+   "id": "ml",
+   "name": "Machine learning"
+  },
+  {
+   "id": "cloud",
+   "name": "Docker",
+   "CI/CD and cloud": null
+  },
+  {
+   "id": "mlops",
+   "name": "MLOps and AI system design"
+  },
+  {
+   "id": "dsa",
+   "name": "DSA"
+  },
+  {
+   "id": "comms",
+   "name": "LinkedIn and communication"
+  }
+ ],
+ "roles": [
+  {
+   "id": "student",
+   "name": "Student",
+   "levels": {}
+  },
+  {
+   "id": "fresher",
+   "name": "Fresher (0 to 2 years)",
+   "levels": {
+    "python": "basic",
+    "git": "basic",
+    "sql": "basic"
+   }
+  },
+  {
+   "id": "swe",
+   "name": "Software engineer (Java, .NET, JS and others)",
+   "levels": {
+    "csfund": "expert",
+    "python": "basic",
+    "git": "expert",
+    "sql": "intermediate",
+    "web": "intermediate",
+    "aicoding": "basic",
+    "cloud": "basic",
+    "dsa": "intermediate"
+   }
+  },
+  {
+   "id": "data",
+   "name": "Data analyst or scientist",
+   "levels": {
+    "python": "intermediate",
+    "git": "basic",
+    "sql": "intermediate",
+    "data": "expert",
+    "ml": "intermediate"
+   }
+  },
+  {
+   "id": "nontech",
+   "name": "Non-tech background",
+   "levels": {}
+  },
+  {
+   "id": "break",
+   "name": "Returning after a career break",
+   "levels": {
+    "python": "basic",
+    "sql": "basic"
+   }
+  }
+ ],
+ "missions": [
+  {
+   "id": "M1",
+   "title": "Build a Python app with a database and an API",
+   "project": "A REST API for {m1_api} at {company}. Add, update and search {m1_records}, stored in a database and served through an API, with 3 business reports.",
+   "why": "Every AI system is a software system first. This mission teaches the software engineering every later mission stands on.",
+   "fast_track": "Can you already build a CRUD API backed by a database? Skim the topics and go straight to the build.",
+   "topics": [
+    {
+     "id": "csfund",
+     "name": "CS fundamentals",
+     "skill": "csfund",
+     "learn_hours": 6,
+     "subtopics": [
+      "How a program runs, memory, processes vs threads",
+      "OOP concepts, inheritance vs composition",
+      "Client and server, HTTP, DNS, what happens when you open a URL",
+      "Databases at a high level, indexes and transactions"
+     ],
+     "resources": [
+      {
+       "title": "Harvard CS50 (free)",
+       "url": "https://cs50.harvard.edu/x/",
+       "type": "course"
+      },
+      {
+       "title": "Operating Systems: Three Easy Pieces (free book)",
+       "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+       "type": "book"
+      },
+      {
+       "title": "High Performance Browser Networking (free book)",
+       "url": "https://hpbn.co/",
+       "type": "book"
+      }
+     ],
+     "practice": "Explain processes vs threads, a database index, and what happens when you open a URL, in 3 lines each, out loud."
+    },
+    {
+     "id": "python",
+     "name": "Python",
+     "skill": "python",
+     "learn_hours": 20,
+     "subtopics": [
+      "Variables, numbers, strings",
+      "Lists, dicts, sets, tuples",
+      "If conditions, loops, functions, lambda",
+      "Files, exceptions",
+      "Classes and objects",
+      "Modules, pip, virtual environments, .env files",
+      "Type hints",
+      "Decorators, generators and async, only when a project needs them"
+     ],
+     "resources": [
+      {
+       "title": "Python for AI crash course",
+       "url": "https://youtu.be/6GuyMZ-cSzE",
+       "type": "video"
+      },
+      {
+       "title": "Practice exercises",
+       "url": "https://bit.ly/3k1mof5",
+       "type": "tool"
+      },
+      {
+       "title": "AI tutor prompt: let ChatGPT or Claude quiz you and give you exercises",
+       "type": "prompt",
+       "text": "Act as my Python tutor and examiner. I just finished learning these Python topics: variables, numbers, strings, lists, dicts, sets, tuples, if conditions, loops, functions, lambda, files, exceptions, classes and objects, modules, pip, virtual environments and type hints. Test me one topic at a time. For each topic: 1) Ask me 3 theory questions, one at a time, and wait for my answer before the next. Correct me if I am wrong and explain why. 2) Give me one coding exercise, easy to medium, with a sample input and the expected output. Do not give me the solution. When I paste my code, review it like a senior engineer: correctness, edge cases and cleaner Python. Give hints only when I ask. 3) At the end of each topic, give me a score out of 10 and tell me what to revise. Then move to the next topic."
+      }
+     ],
+     "practice": "Finish the practice exercises, writing the code yourself. Then use the AI tutor prompt to test your theory and get more coding exercises until you score 8 out of 10 on every topic."
+    },
+    {
+     "id": "git",
+     "name": "Git and GitHub",
+     "skill": "git",
+     "learn_hours": 3,
+     "subtopics": [
+      "add, commit, push",
+      "Branches, merge, pull requests",
+      "A good README"
+     ],
+     "resources": [
+      {
+       "title": "Codebasics Git and GitHub playlist",
+       "url": "https://bit.ly/3SECQQ7",
+       "type": "video"
+      },
+      {
+       "title": "Git tutorials (Corey Schafer)",
+       "url": "https://www.youtube.com/playlist?list=PL-osiE80TeTuRUfjRe54Eea17-YfnOOAx",
+       "type": "video"
+      }
+     ],
+     "practice": "Push your Python exercises to GitHub with a profile README."
+    },
+    {
+     "id": "sql",
+     "name": "SQL and databases",
+     "skill": "sql",
+     "learn_hours": 8,
+     "subtopics": [
+      "Tables, primary and foreign keys",
+      "SELECT, WHERE, ORDER BY, GROUP BY",
+      "Joins (inner, left, right, full)",
+      "Insert, update, delete",
+      "Indexes and basic normalization",
+      "Using SQLite or Postgres from Python"
+     ],
+     "resources": [
+      {
+       "title": "SQL tutorial",
+       "url": "https://www.youtube.com/watch?v=Rm0xH2Vpfi0",
+       "type": "video"
+      },
+      {
+       "title": "SQLBolt (interactive)",
+       "url": "https://sqlbolt.com/",
+       "type": "tool"
+      }
+     ],
+     "practice": "Design the tables for the {company} app ({m1_tables}) and write 8 queries against them."
+    },
+    {
+     "id": "fastapi",
+     "name": "APIs with FastAPI",
+     "skill": "web",
+     "learn_hours": 6,
+     "subtopics": [
+      "What an API is, HTTP methods, REST, JSON",
+      "FastAPI routes and path and query parameters",
+      "Validation with Pydantic",
+      "Testing your API in Swagger"
+     ],
+     "resources": [
+      {
+       "title": "FastAPI tutorial",
+       "url": "https://bit.ly/497p6Ex",
+       "type": "video"
+      },
+      {
+       "title": "Pydantic docs",
+       "url": "https://docs.pydantic.dev/",
+       "type": "docs"
+      }
+     ],
+     "practice": "Build a 3-endpoint FastAPI service and test it in Swagger."
+    },
+    {
+     "id": "aicoding",
+     "name": "Coding with AI tools",
+     "skill": "aicoding",
+     "learn_hours": 3,
+     "subtopics": [
+      "Plan first, then build in small steps",
+      "Review every change and run the tests",
+      "Project rules files (CLAUDE.md, Cursor rules)",
+      "Spec-driven development: write the spec first (what to build, inputs, outputs, edge cases), then let the AI build from it",
+      "Never ship code you cannot explain"
+     ],
+     "resources": [
+      {
+       "title": "Claude Code crash course for beginners",
+       "url": "https://www.youtube.com/watch?v=HpnISrNvo0U",
+       "type": "video"
+      },
+      {
+       "title": "Cursor crash course: AI coding on a large codebase",
+       "url": "https://www.youtube.com/watch?v=5tvsM6l7TiU",
+       "type": "video"
+      },
+      {
+       "title": "Spec-driven development: AI assisted coding explained",
+       "url": "https://www.youtube.com/watch?v=mViFYTwWvcM",
+       "type": "video"
+      }
+     ],
+     "practice": "Use a coding agent to add one feature to your app, then explain every changed line out loud."
+    }
+   ],
+   "build": {
+    "build_hours": 15,
+    "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-1-python-db-api",
+    "steps": [
+     "Design the tables ({m1_tables})",
+     "CRUD endpoints for {m1_records} in FastAPI",
+     "3 reports through the API ({m1_reports})",
+     "Input validation with Pydantic and 5 tests",
+     "Push to GitHub with a README that a recruiter can run in 5 minutes"
+    ],
+    "stretch": "Add login with an API key and paginate the search endpoint."
+   },
+   "done_when": [
+    "Code is on GitHub with a clear README",
+    "You posted a short demo on LinkedIn"
+   ],
+   "interview_questions": [
+    "Walk me through what happens when a request hits your API.",
+    "Why did you pick these tables and keys?",
+    "How would you make the daily report fast with a million {m1_records}?"
+   ],
+   "resume_bullet": "Built a REST API for {m1_api} in Python, FastAPI and SQL with reporting endpoints and tests."
+  },
+  {
+   "id": "M2",
+   "title": "Build a RAG chatbot",
+   "project": "{company} staff ask the same policy questions all day. Build a chatbot that answers from {company}'s {docs} with citations, and never shows a document to the wrong role.",
+   "why": "RAG is one of the most required AI engineer skills. In real client work at AtliQ Technologies, roughly a third of AI projects need some form of RAG.",
+   "fast_track": "Already built a RAG with citations? Skim the topics, do Advanced RAG, then build.",
+   "topics": [
+    {
+     "id": "llm",
+     "name": "How LLMs work, prompting and model APIs",
+     "skill": "llm",
+     "learn_hours": 7,
+     "subtopics": [
+      "Tokens, embeddings, the transformer intuition",
+      "Temperature and reasoning models",
+      "Prompt engineering, examples, structured JSON output",
+      "Calling OpenAI, Claude or Gemini from Python"
+     ],
+     "resources": [
+      {
+       "title": "AI basics in one video (how ML, deep learning, Gen AI and agentic AI fit together)",
+       "url": "https://www.youtube.com/watch?v=VGFpV3Qj4as",
+       "type": "video"
+      },
+      {
+       "title": "Agentic AI crash course (Gen AI basics, hands-on)",
+       "url": "https://youtu.be/D74el9mvNak",
+       "type": "video"
+      }
+     ],
+     "practice": "Make your first LLM API call from Python that returns clean JSON every time."
+    },
+    {
+     "id": "rag",
+     "name": "RAG fundamentals",
+     "skill": "rag",
+     "learn_hours": 8,
+     "subtopics": [
+      "Embeddings and similarity search",
+      "Chunking, chunk size and overlap",
+      "Vector databases (Chroma, Qdrant, pgvector or FAISS)",
+      "Retrieval with citations and an honest \"I don't know\"",
+      "LangChain or LlamaIndex for the pipeline",
+      "Access control on retrieval",
+      "Basic RAG evaluation, retrieval vs generation errors"
+     ],
+     "resources": [
+      {
+       "title": "RAG explained, all about retrieval augmented generation",
+       "url": "https://youtu.be/dDkynerzV-Q",
+       "type": "video"
+      },
+      {
+       "title": "Agentic AI crash course (Gen AI and LangChain parts)",
+       "url": "https://youtu.be/D74el9mvNak",
+       "type": "video"
+      },
+      {
+       "title": "Chroma docs",
+       "url": "https://docs.trychroma.com/",
+       "type": "docs"
+      }
+     ],
+     "practice": "Build a tiny RAG over 5 PDFs that answers with citations."
+    },
+    {
+     "id": "advrag",
+     "name": "Advanced RAG",
+     "skill": "rag",
+     "learn_hours": 4,
+     "subtopics": [
+      "Hybrid search (keywords plus vectors)",
+      "Re-ranking",
+      "SQL RAG for questions about numbers",
+      "Graph RAG for relationships"
+     ],
+     "resources": [
+      {
+       "title": "RAG explained (types of RAG)",
+       "url": "https://youtu.be/dDkynerzV-Q",
+       "type": "video"
+      }
+     ],
+     "practice": "Add hybrid search and a re-ranker to your tiny RAG and compare answers before and after."
+    }
+   ],
+   "build": {
+    "build_hours": 25,
+    "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-2-build-a-rag",
+    "challenge": {
+     "title": "Codebasics RAG + RBAC challenge",
+     "url": "https://bit.ly/47SttUq"
+    },
+    "steps": [
+     "Ingestion: chunk, embed and store in a vector database",
+     "Retrieval with citations and an honest \"I don't know\"",
+     "Role-based access filter on retrieval",
+     "Simple chat UI in Streamlit",
+     "Score the chatbot on at least 20 test questions with expected answers"
+    ],
+    "stretch": "Add SQL RAG so it can answer questions about numbers in a table."
+   },
+   "done_when": [
+    "Code on GitHub with a README and a 2-minute demo video",
+    "LinkedIn post with the demo"
+   ],
+   "interview_questions": [
+    "How did you choose chunk size and overlap?",
+    "Where can access control leak data in a RAG system?",
+    "A wrong answer. Was it retrieval or generation? How do you tell?"
+   ],
+   "resume_bullet": "Built a citation-grounded RAG chatbot with role-based access control, evaluated on 20+ test questions."
+  },
+  {
+   "id": "M3",
+   "title": "Build an AI agent",
+   "project": "{company} support is buried in {tickets}. Build an agent that reads each ticket, looks up the {record} through a tool, checks policy using your Mission 2 RAG, and either resolves it or hands it to a human.",
+   "why": "Agents are the biggest gap between junior and senior AI engineer job posts.",
+   "fast_track": "Built a tool-calling agent before? Skim the topics, focus on MCP and reliability, then build.",
+   "topics": [
+    {
+     "id": "agents",
+     "name": "AI agents, LangGraph and MCP",
+     "skill": "agents",
+     "learn_hours": 8,
+     "subtopics": [
+      "The agent loop: think, act, observe",
+      "Tool calling with clear schemas",
+      "LangGraph: state, nodes, conditional edges, memory, human in the loop",
+      "MCP: expose your tools and data through your own MCP server",
+      "Multi-agent systems, and when a fixed workflow beats an agent"
+     ],
+     "resources": [
+      {
+       "title": "Agentic AI crash course using LangChain",
+       "url": "https://youtu.be/D74el9mvNak",
+       "type": "video"
+      },
+      {
+       "title": "What is MCP?",
+       "url": "https://youtu.be/tzrwxLNHtRY",
+       "type": "video"
+      },
+      {
+       "title": "Build your MCP server",
+       "url": "https://youtu.be/jLM6n4mdRuA",
+       "type": "video"
+      },
+      {
+       "title": "Optional: CrewAI tutorial",
+       "url": "https://www.youtube.com/watch?v=G42J2MSKyc8",
+       "type": "video"
+      }
+     ],
+     "practice": "Build an agent with 2 tools and memory, and expose one tool through your own MCP server."
+    },
+    {
+     "id": "reliable",
+     "name": "Making agents reliable",
+     "skill": "agents",
+     "learn_hours": 4,
+     "subtopics": [
+      "Guardrails, especially for irreversible actions",
+      "LLM evaluation",
+      "Observability with LangSmith or Langfuse",
+      "Harness engineering"
+     ],
+     "resources": [
+      {
+       "title": "Build agents that don't break: harness engineering explained",
+       "url": "https://youtu.be/T4Xjplt-ZKs",
+       "type": "video"
+      },
+      {
+       "title": "JEV explained in 17 minutes with code",
+       "url": "https://youtu.be/_yD790y_gq4",
+       "type": "video"
+      }
+     ],
+     "practice": "Add a guardrail for irreversible actions and trace every run of your agent."
+    }
+   ],
+   "build": {
+    "build_hours": 25,
+    "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-3-agent-ops",
+    "steps": [
+     "Agent that reads a ticket, looks up the record through a tool and checks policy using your Mission 2 RAG",
+     "Expose the record lookup through your own MCP server",
+     "Guardrail: a human approves every irreversible action",
+     "Measure the share of tickets auto-resolved vs correctly escalated",
+     "Trace every run with LangSmith or Langfuse"
+    ],
+    "stretch": "Split it into a multi-agent system and compare results with the single agent."
+   },
+   "done_when": [
+    "Code on GitHub with a README and a 2-minute demo video",
+    "LinkedIn post with the demo"
+   ],
+   "interview_questions": [
+    "Why an agent here and not a fixed workflow?",
+    "How do you stop an irreversible wrong action?",
+    "What does MCP give you over plain function calls?"
+   ],
+   "resume_bullet": "Built a LangGraph support agent with a custom MCP server and human approval for risky actions."
+  },
+  {
+   "id": "M4",
+   "title": "Build a hybrid classifier (regex + ML + LLM)",
+   "project": "{company}'s systems write millions of lines of {logs} a day. Build a classifier that uses regex for the obvious cases, a trained ML model for the common ones, and an LLM only for the rare and messy ones.",
+   "why": "Statistical ML is often cheaper, faster and more accurate than an LLM. Knowing when to use which is what interviewers test.",
+   "fast_track": "Already train and evaluate ML models at work? Skim the topics and go straight to the build.",
+   "topics": [
+    {
+     "id": "data",
+     "name": "Pandas and just-enough statistics",
+     "skill": "data",
+     "learn_hours": 6,
+     "subtopics": [
+      "Pandas and NumPy: load, clean, group, merge",
+      "Quick charts",
+      "Mean, median, variance, distributions",
+      "Correlation vs causation, p-values in plain words"
+     ],
+     "resources": [
+      {
+       "title": "Codebasics Pandas playlist",
+       "url": "https://www.youtube.com/playlist?list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy",
+       "type": "video"
+      },
+      {
+       "title": "Codebasics statistics playlist",
+       "url": "https://bit.ly/3QrSXis",
+       "type": "video"
+      },
+      {
+       "title": "StatQuest (when you get stuck)",
+       "url": "https://www.youtube.com/@statquest",
+       "type": "video"
+      }
+     ],
+     "practice": "Answer 8 questions on the mission dataset with Pandas."
+    },
+    {
+     "id": "ml",
+     "name": "Machine learning that still matters",
+     "skill": "ml",
+     "learn_hours": 12,
+     "subtopics": [
+      "Train/test split, cross validation, overfitting",
+      "Feature engineering",
+      "Linear and logistic regression",
+      "Decision trees, random forest, XGBoost",
+      "k-means and DBSCAN",
+      "Precision, recall, F1, confusion matrix, MAE",
+      "When regex is enough, when ML wins, when only an LLM will do"
+     ],
+     "resources": [
+      {
+       "title": "Machine learning full course for beginners",
+       "url": "https://youtu.be/SkvBO4ROl3Q",
+       "type": "video"
+      },
+      {
+       "title": "Feature engineering playlist",
+       "url": "https://bit.ly/3IFa3Yf",
+       "type": "video"
+      },
+      {
+       "title": "Is statistical ML dead in the Gen AI era?",
+       "url": "https://www.linkedin.com/posts/dhavalsays_is-statistical-ml-dead-in-gen-ai-age-we-activity-7355439576363991040-JGxo",
+       "type": "article"
+      }
+     ],
+     "practice": "Train 3 models on one Kaggle dataset, compare them, and post what surprised you."
+    }
+   ],
+   "build": {
+    "build_hours": 25,
+    "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-4-hybrid-classifier",
+    "reference": {
+     "title": "Log classification project (Codebasics)",
+     "url": "https://bit.ly/4hu5EoL"
+    },
+    "steps": [
+     "Regex layer for the obvious cases",
+     "ML layer for the common cases",
+     "LLM layer only for the rare and messy cases",
+     "Compare accuracy and cost per 1,000 lines for each layer",
+     "Serve it with FastAPI and track experiments in MLflow"
+    ],
+    "stretch": "Use DBSCAN to find new log types the labels missed."
+   },
+   "done_when": [
+    "Code on GitHub with a README and a 2-minute demo video",
+    "LinkedIn post with the cost vs accuracy numbers"
+   ],
+   "interview_questions": [
+    "Is statistical ML dead in the Gen AI era? Defend your answer with this project.",
+    "Precision or recall, which mattered more here?",
+    "How did you decide what goes to the LLM?"
+   ],
+   "resume_bullet": "Built a hybrid regex + ML + LLM classifier that cut LLM calls sharply at the same accuracy, served with FastAPI."
+  },
+  {
+   "id": "M5",
+   "title": "Ship it to production",
+   "project": "Take your {company} support agent from Mission 3 live on Azure or AWS with Docker, CI/CD, monitoring and a public link that {company} leadership can click.",
+   "why": "Demos do not get offers. Production does. Cloud is a core requirement, especially for senior roles.",
+   "fast_track": "Already deploy services with Docker and CI/CD? Focus on cost, security and AI system design.",
+   "topics": [
+    {
+     "id": "cloud",
+     "name": "Docker, CI/CD and one cloud",
+     "skill": "cloud",
+     "learn_hours": 8,
+     "subtopics": [
+      "Docker: images vs containers, a Dockerfile, docker compose",
+      "CI/CD with GitHub Actions: lint, test, build, deploy",
+      "One cloud: Azure (App Service, Azure OpenAI) or AWS (App Runner, Bedrock)",
+      "Kubernetes basics, only for senior or platform roles"
+     ],
+     "resources": [
+      {
+       "title": "Docker tutorial for beginners",
+       "url": "https://youtu.be/_YEUMen_khg",
+       "type": "video"
+      },
+      {
+       "title": "GitHub Actions docs",
+       "url": "https://docs.github.com/actions",
+       "type": "docs"
+      },
+      {
+       "title": "Microsoft Learn: Azure training",
+       "url": "https://learn.microsoft.com/training/azure/",
+       "type": "course"
+      }
+     ],
+     "practice": "Containerize your Mission 1 API and run it with docker compose."
+    },
+    {
+     "id": "mlops",
+     "name": "MLOps, LLMOps and AI system design",
+     "skill": "mlops",
+     "learn_hours": 4,
+     "subtopics": [
+      "Experiment tracking with MLflow, model versioning",
+      "Monitoring latency and cost",
+      "AI system design: cost, latency and quality trade-offs"
+     ],
+     "resources": [
+      {
+       "title": "AI system design tutorial",
+       "url": "https://youtu.be/S6jy0T85DFs",
+       "type": "video"
+      },
+      {
+       "title": "What is MLOps?",
+       "url": "https://bit.ly/3R4uGA0",
+       "type": "video"
+      },
+      {
+       "title": "MLflow tutorial",
+       "url": "https://www.youtube.com/watch?v=6ngxBkx05Fs",
+       "type": "video"
+      }
+     ],
+     "practice": "Sketch the production design of your agent on one page."
+    },
+    {
+     "id": "cost",
+     "name": "Evaluation, latency and cost",
+     "skill": "mlops",
+     "learn_hours": 3,
+     "subtopics": [
+      "Accuracy, p95 latency and cost per request",
+      "Prompt caching and semantic caching",
+      "Routing easy requests to smaller models",
+      "Streaming, batching and fallbacks"
+     ],
+     "resources": [
+      {
+       "title": "AI system design tutorial",
+       "url": "https://youtu.be/S6jy0T85DFs",
+       "type": "video"
+      }
+     ],
+     "practice": "Report accuracy, p95 latency and cost per 1,000 requests for your agent."
+    },
+    {
+     "id": "security",
+     "name": "AI security basics",
+     "skill": "mlops",
+     "learn_hours": 3,
+     "subtopics": [
+      "Prompt injection",
+      "Sensitive data leakage",
+      "Excessive agent permissions",
+      "Securing MCP servers"
+     ],
+     "resources": [
+      {
+       "title": "OWASP Top 10 for LLM applications",
+       "url": "https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/",
+       "type": "docs"
+      }
+     ],
+     "practice": "Attack your own RAG chatbot with prompt injection, then add guards and show what they block."
+    }
+   ],
+   "build": {
+    "build_hours": 20,
+    "problem_and_dataset": "https://github.com/codebasics-all/ai-engineer-mission-map/tree/main/missions/aie-mission-5-ship-it",
+    "steps": [
+     "Containerize your Mission 3 agent and deploy it on Azure or AWS with a public link",
+     "GitHub Actions pipeline: lint, test, build, deploy",
+     "A simple logging, latency and cost dashboard",
+     "Cut cost per request by at least 30% with caching or model routing",
+     "One pull request on a \"good first issue\" in an open-source AI repo",
+     "A portfolio page on GitHub Pages that links all your projects"
+    ],
+    "stretch": "Fine-tune a small open-source model for one task and compare its cost with the API model."
+   },
+   "done_when": [
+    "Public link that stays up",
+    "Portfolio page live",
+    "LinkedIn post with the link"
+   ],
+   "interview_questions": [
+    "Walk me through git push to live.",
+    "How would you serve this to 10,000 users at the same time?",
+    "Your cloud bill doubled overnight. Where do you look first?"
+   ],
+   "resume_bullet": "Deployed AI services on Azure or AWS with Docker, GitHub Actions CI/CD and cost and latency monitoring."
+  },
+  {
+   "id": "M6",
+   "title": "Get hired",
+   "project": "Turn your 5 projects into interviews and an offer.",
+   "why": "Skills get you into the room. The way you show them gets you the offer.",
+   "fast_track": "Already interviewing? Go straight to AI system design practice.",
+   "topics": [
+    {
+     "id": "resume",
+     "name": "Resume and LinkedIn",
+     "skill": "comms",
+     "learn_hours": 3,
+     "subtopics": [
+      "A one-page resume with one quantified bullet per project",
+      "A LinkedIn post for every project you shipped",
+      "Featured section with your projects and portfolio"
+     ],
+     "resources": [
+      {
+       "title": "Resume tips and templates",
+       "url": "https://www.youtube.com/watch?v=buQSI8NLOMw",
+       "type": "video"
+      },
+      {
+       "title": "LinkedIn and ATS resume checklists (Codebasics)",
+       "url": "https://codebasics.io/resources/ai-engineer-roadmap-2026",
+       "type": "tool"
+      }
+     ],
+     "practice": "Finish the resume and get it reviewed by 2 people."
+    },
+    {
+     "id": "interview",
+     "name": "AI system design and DSA interviews",
+     "skill": "dsa",
+     "learn_hours": 8,
+     "subtopics": [
+      "AI system design: build a RAG or agent system for a business problem",
+      "DSA basics: Big O, hash maps, binary search, trees and graphs",
+      "Explaining your approach out loud",
+      "Telling the story of each project: the problem, your choices, what broke, the numbers",
+      "Mock interviews on your own projects with the Codebasics interview skill"
+     ],
+     "resources": [
+      {
+       "title": "AI system design tutorial",
+       "url": "https://youtu.be/S6jy0T85DFs",
+       "type": "video"
+      },
+      {
+       "title": "Codebasics DSA playlist",
+       "url": "https://bit.ly/3uiW2Lf",
+       "type": "video"
+      },
+      {
+       "title": "LeetCode Top Interview 150",
+       "url": "https://leetcode.com/studyplan/top-interview-150/",
+       "type": "tool"
+      },
+      {
+       "title": "Codebasics interview practice skill: mock interviews on the projects you built, graded on every answer",
+       "url": "https://github.com/codebasics-all/ai-engineer-mission-map/blob/main/skills/interview-practice/SKILL.md",
+       "type": "tool"
+      }
+     ],
+     "practice": "Run one mock interview per mission with the Codebasics interview skill and fix your weakest answers. Answer the interview questions of every mission out loud and record yourself once. Solve 15 interview problems."
+    },
+    {
+     "id": "outreach",
+     "name": "Applications and outreach",
+     "skill": "comms",
+     "learn_hours": 3,
+     "subtopics": [
+      "10 matched applications a week, not 100 random ones",
+      "A 4-line cold email: who you are, why this company, one project link, a small ask",
+      "Referrals from your network"
+     ],
+     "resources": [
+      {
+       "title": "AI engineer jobs on Naukri",
+       "url": "https://www.naukri.com/ai-engineer-jobs",
+       "type": "tool"
+      },
+      {
+       "title": "AI engineer jobs on LinkedIn",
+       "url": "https://www.linkedin.com/jobs/search/?keywords=AI%20Engineer",
+       "type": "tool"
+      }
+     ],
+     "practice": "Send 10 matched applications and 5 cold emails this week, and track every one."
+    }
+   ],
+   "build": {
+    "build_hours": 10,
+    "steps": [
+     "Resume, LinkedIn and portfolio final",
+     "3 mock interviews (one AI system design, one DSA, one project deep dive)",
+     "Applications and outreach every week until you land the offer"
+    ]
+   },
+   "done_when": [
+    "You have an offer"
+   ],
+   "resume_bullet": null
+  }
+ ],
+ "side_quests": [
+  {
+   "id": "dsa",
+   "name": "DSA practice",
+   "skill": "dsa",
+   "who": "Learners targeting big product companies. Optional for AI startups and service companies.",
+   "weekly_hours": 2,
+   "resources": [
+    {
+     "title": "Codebasics DSA playlist",
+     "url": "https://bit.ly/3uiW2Lf",
+     "type": "video"
+    },
+    {
+     "title": "LeetCode Top Interview 150",
+     "url": "https://leetcode.com/studyplan/top-interview-150/",
+     "type": "tool"
+    }
+   ]
+  },
+  {
+   "id": "linkedin",
+   "name": "LinkedIn and community",
+   "skill": "comms",
+   "who": "Everyone",
+   "weekly_hours": 1,
+   "tasks": [
+    "Comment meaningfully on 3 AI posts",
+    "Post every mission you ship",
+    "Answer questions on the Codebasics Discord"
+   ],
+   "resources": [
+    {
+     "title": "Codebasics Discord",
+     "url": "https://discord.gg/r42Kbuk",
+     "type": "tool"
+    }
+   ]
+  }
+ ],
+ "advanced": [
+  {
+   "id": "context",
+   "name": "Context engineering and harness design",
+   "subtopics": [
+    "What goes into the context window, long conversations, agent memory",
+    "Tool and instruction design"
+   ],
+   "resources": [
+    {
+     "title": "Effective context engineering for AI agents (Anthropic)",
+     "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+     "type": "article"
+    },
+    {
+     "title": "Build agents that don't break: harness engineering explained",
+     "url": "https://youtu.be/T4Xjplt-ZKs",
+     "type": "video"
+    }
+   ],
+   "practice": "Run your agent on a 50-step task without it losing track."
+  },
+  {
+   "id": "multimodal",
+   "name": "Multimodal AI",
+   "subtopics": [
+    "Voice, image and document inputs to agents"
+   ],
+   "resources": [
+    {
+     "title": "I built an AI voice agent in 30 minutes (beginner friendly)",
+     "url": "https://youtu.be/Ym6jT4Z3ydY",
+     "type": "video"
+    }
+   ],
+   "practice": "Add voice or image input to one of your agents."
+  },
+  {
+   "id": "finetune",
+   "name": "LLM fine-tuning",
+   "subtopics": [
+    "LoRA and QLoRA",
+    "When fine-tuning beats prompting or RAG"
+   ],
+   "resources": [
+    {
+     "title": "LLM fine-tuning tutorial",
+     "url": "https://youtu.be/IIvORO248Zs",
+     "type": "video"
+    }
+   ],
+   "practice": "Fine-tune a small model for one task and compare it with prompting."
+  }
+ ],
+ "specializations": [
+  {
+   "name": "Deep learning and PyTorch",
+   "when": "You want to understand or train models, not just call them",
+   "resources": [
+    {
+     "title": "Deep learning playlist",
+     "url": "https://bit.ly/3vOZ3zV",
+     "type": "video"
+    },
+    {
+     "title": "PyTorch playlist (CampusX)",
+     "url": "https://bit.ly/3K353Qg",
+     "type": "video"
+    }
+   ]
+  },
+  {
+   "name": "NLP",
+   "when": "Text classification or extraction where an LLM is too slow or costly",
+   "resources": [
+    {
+     "title": "NLP playlist",
+     "url": "https://bit.ly/3XnjfEZ",
+     "type": "video"
+    }
+   ]
+  },
+  {
+   "name": "Computer vision",
+   "when": "Image or video use cases such as retail shelves or manufacturing defects",
+   "resources": [
+    {
+     "title": "Potato disease classification project",
+     "url": "https://bit.ly/3QzkVJi",
+     "type": "video"
+    }
+   ]
+  }
+ ],
+ "live_cohort": {
+  "title": "Want all this in a structured way, with a guided tutor?",
+  "text": "Join the Codebasics live AI Engineering cohort. Same path as this mission map, taught live by Dhaval and Siddhant.",
+  "points": [
+   "22 live weekend sessions over 75 days",
+   "6 graded projects, reviewed by mentors",
+   "Mock interviews with Dhaval and Sid"
+  ],
+  "note": "Built for software engineers with 2+ years of experience. Cohort 5 starts 23 Jan 2027.",
+  "button": "Join the waitlist",
+  "url": "https://codebasics.io/waitlist/ai-engineering-bootcamp-software-engineers",
+  "bootcamp_note": "Prefer live classes, mentors and a virtual internship?",
+  "bootcamp_link_text": "See the Codebasics Gen AI and Data Science bootcamp",
+  "free_note": "This map stays free either way.",
+  "bootcamp_url": "https://codebasics.io/bootcamps/gen-ai-data-science-bootcamp-with-virtual-internship"
+ }
+}
